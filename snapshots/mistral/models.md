@@ -318,14 +318,6 @@ Low-latency coding model optimized for high-frequency completion, fill-in-the-mi
 
 Models that turn text or code into vectors for retrieval and similarity search.
 
-Mistral Multimodal Embed
-
-Mistral Multimodal Embed
-
-### Mistral Multimodal Embed
-
-Mistral Multimodal Embed is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.
-
 Codestral Embed
 
 Codestral Embed
