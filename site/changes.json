@@ -15281,5 +15281,22 @@
   "added": 4,
   "removed": 4,
   "diff": "diffs/5ddd0d2461-openai-chatgpt-pricing.diff"
+ },
+ {
+  "id": "851fdb5f33-mistral-models",
+  "v": 2,
+  "date": "2026-11-28T20:12:17Z",
+  "sha": "851fdb5f33e6f89cdf607a6240fc359ed73967d7",
+  "page": "mistral/models",
+  "vendor": "mistral",
+  "slug": "models",
+  "kind": "deprecations",
+  "url": "https://docs.mistral.ai/models",
+  "summary": "0 line(s) added, 4 removed (around \"Mistral Multimodal Embed\").",
+  "minor": false,
+  "by": "fallback",
+  "added": 0,
+  "removed": 4,
+  "diff": "diffs/851fdb5f33-mistral-models.diff"
  }
 ]

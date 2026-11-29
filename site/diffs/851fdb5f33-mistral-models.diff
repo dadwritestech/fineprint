@@ -1,0 +1,17 @@
+diff --git a/snapshots/mistral/models.md b/snapshots/mistral/models.md
+index c99220a..4b2915a 100644
+--- a/snapshots/mistral/models.md
++++ b/snapshots/mistral/models.md
+@@ -319,12 +319,4 @@ Low-latency coding model optimized for high-frequency completion, fill-in-the-mi
+ Models that turn text or code into vectors for retrieval and similarity search.
+ 
+-Mistral Multimodal Embed
+-
+-Mistral Multimodal Embed
+-
+-### Mistral Multimodal Embed
+-
+-Mistral Multimodal Embed is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval.
+-
+ Codestral Embed
+ 
