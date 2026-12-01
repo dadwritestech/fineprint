@@ -92,6 +92,16 @@ Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral int
 
 Text and multimodal models for broad reasoning, coding, tool use, and agentic tasks.
 
+Clipstral
+
+Clipstral
+
+v1.0
+
+### Clipstral
+
+Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space. Use it for cross-modal retrieval, zero-shot image and video classification, visual search, deduplication, and dataset curation. It preserves image aspect ratios, supports variable-resolution visual inputs, and has no fixed text context limit.
+
 GLM 5.3 Flash
 
 GLM 5.3 Flash
@@ -304,16 +314,6 @@ Audio and text understanding; transcribes, translates, and answers questions fro
 
 Specialized models for code generation, completion, and software engineering agents.
 
-Codestral
-
-Codestral
-
-v25.08
-
-### Codestral
-
-Low-latency coding model optimized for high-frequency completion, fill-in-the-middle, and code generation tasks.
-
 ## Embedding models
 
 Models that turn text or code into vectors for retrieval and similarity search.
@@ -424,6 +424,7 @@ Older models that have been deprecated or retired.
 
 | Model | Version | API | Deprecation | Retirement | Alternative |
 |---|---|---|---|---|---|
+| Codestral | 25.08 | codestral-2508codestral-latest | Nov 30, 2026 | Dec 31, 2026 | - |
 | Mistral Large 3 | 25.12 | mistral-large-2512 | Oct 31, 2026 | Apr 30, 2027 | Mistral Large 4 |
 | Voxtral Mini Transcribe 2 | 26.02 | voxtral-mini-2602voxtral-mini-latest | Oct 31, 2026 | Apr 30, 2027 | Voxtral Mini Transcribe 3 |
 | Voxtral Mini Transcribe Realtime | 26.02 | voxtral-mini-transcribe-realtime-2602voxtral-mini-realtime-latest | Oct 31, 2026 | Apr 30, 2027 | Voxtral Mini Transcribe Realtime 3 |
@@ -455,7 +456,6 @@ Older models that have been deprecated or retired.
 | Ministral 8B | 24.1 | ministral-8b-2410 | Dec 2, 2025 | Dec 31, 2025 | Ministral 3 (8B) |
 | OCR | 25.03 | mistral-ocr-2503 | Dec 2, 2025 | Dec 31, 2025 | OCR 4.1 |
 | Mistral Small 2.0 | 24.09 | mistral-small-2409 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
-| Codestral 25.01 | 25.01 | codestral-2501 | Nov 6, 2025 | Nov 30, 2025 | Codestral 24.05 |
 | Mistral Small 3.0 | 25.01 | mistral-small-2501 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
 | Mistral Small 3.1 | 25.03 | mistral-small-2503 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
 | Devstral Small 1.0 | 25.05 | devstral-small-2505 | Oct 31, 2025 | Nov 30, 2025 | Mistral Medium 3.5 |
@@ -465,6 +465,7 @@ Older models that have been deprecated or retired.
 | Magistral Small 1.1 | 25.07 | magistral-small-2507 | Oct 31, 2025 | Nov 30, 2025 | Mistral Small 4 |
 | Mistral Saba | 25.02 | mistral-saba-2502mistral-saba-latest | Jun 10, 2025 | Sep 30, 2025 | Mistral Small 4 |
 | Codestral Mamba 7B | 0.1 | open-codestral-mamba | Jun 6, 2025 | Jun 6, 2025 | Codestral 24.05 |
+| Codestral 24.05 | 24.05 | codestral-2405 | Dec 2, 2024 | Jun 16, 2025 | Codestral |
 | Mistral 7B 0.1 | 0.1 | - | Nov 30, 2024 | Mar 30, 2025 | Ministral 3 (8B) |
 | Mixtral 8x7B | 0.1 | open-mixtral-8x7b | Nov 30, 2024 | Mar 30, 2025 | Mistral Small 4 |
 | Mistral Medium 1.0 | 23.12 | mistral-medium-2312 | Nov 30, 2024 | Jun 16, 2025 | Mistral Medium 3.5 |
