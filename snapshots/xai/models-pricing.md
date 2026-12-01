@@ -106,7 +106,7 @@ Voice
 
 Grok Voice API
 
-## Additional Information Regarding Models
+## Additional information regarding models
 
 - No access to realtime events without search tools enabled
   - Grok has no knowledge of current events or data beyond what was present in its training data.
@@ -128,7 +128,7 @@ Grok Voice API
 
 The knowledge cut-off date of Grok 4.7 is May 2026.
 
-## Model Aliases
+## Model aliases
 
 Some models have aliases to help users automatically migrate to the next version of the same model. In general:
 
@@ -138,4 +138,4 @@ Some models have aliases to help users automatically migrate to the next version
 
 For most users, the aliased `<modelname>` or `<modelname>-latest` are recommended, as you would receive the latest features automatically.
 
-Last updated: November 25, 2026
+Last updated: November 26, 2026
