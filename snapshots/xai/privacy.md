@@ -1,5 +1,7 @@
 <!-- fineprint snapshot: xai/privacy | source: https://x.ai/legal/privacy-policy -->
 
+Privacy
+
 Last Updated: October 27, 2026 (previous version)
 
 At SpaceX Super Intelligence LLC ("SpaceXSI", "our", "us" or "we"), we value your privacy and are committed to being fair, accountable, and transparent in how we handle your personal information. Our Privacy Policy outlines how we collect, use, and disclose your personal information when you use our websites and applications (the Grok mobile app (iOS or Android) or the Grok.com website), and other SpaceXSI services (our "Service"). It also describes your privacy rights.
