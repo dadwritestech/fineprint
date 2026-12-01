@@ -1,5 +1,7 @@
 <!-- fineprint snapshot: xai/acceptable-use | source: https://x.ai/legal/acceptable-use-policy -->
 
+Usage
+
 Effective: August 14, 2026 (previous version)
 
 SpaceXSI's Acceptable Use Policy ("AUP") applies to anyone using our Service, including consumers, developers and businesses. We aim to maximize your control over how you use our Service while also ensuring that you do so in a way that is compliant with the law, responsible and safe for humanity. Our policies will evolve over time as our Service and user base change, as well as based on what we learn over time.
@@ -51,4 +53,6 @@ We report suspected child sexual abuse material to the National Center for Missi
 
 ### Report a violation
 
-You can report violative content directly from Grok by clicking/tapping the three dots and choosing "Report Issue". Alternatively, you can email SpaceXSI directly at  support@x.ai
+You can report violative content directly from Grok by clicking/tapping the three dots and choosing "Report Issue". Alternatively, you can email SpaceXSI directly at
+
+support@x.ai
