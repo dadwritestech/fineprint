@@ -1,5 +1,7 @@
 <!-- fineprint snapshot: xai/terms-of-service | source: https://x.ai/legal/terms-of-service -->
 
+Terms
+
 Last Updated: October 27, 2026 (previous version)
 
 These Terms of Service ("Terms") apply to your or others' access, interactions and/or use of Grok, Grokipedia, and SpaceXSI's other services for individuals, including associated applications, features, tools, software and websites (collectively, the "Service"). These Terms form an agreement between you and SpaceX Super Intelligence LLC ("SpaceXSI," "we," "our," or "us") when you accept these Terms or when you otherwise access, interact with, and/or use the platform. SpaceX Super Intelligence LLC is a Nevada company, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. By accessing and using our Service, you acknowledge and agree to these Terms and any other applicable terms and policies, including our Acceptable Use Policy.
