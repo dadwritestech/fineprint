@@ -111,6 +111,7 @@ Try Claude
 | Claude Slides |  |  |  |  |
 | New Claude Whiteboards (beta) |  |  |  |  |
 | Claude Code |  |  |  |  |
+| Claude for Google Workspace (beta) |  |  |  |  |
 | Claude for Microsoft 365 |  |  |  |  |
 | Claude for Microsoft Outlook |  |  |  |  |
 | Claude in Chrome |  |  |  |  |
@@ -218,7 +219,7 @@ Get Enterprise planChat about your plan
 
 Seat price + usage at API rates
 
-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
+US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
 
 All Team plan features, plus:
 
@@ -274,6 +275,7 @@ Contact sales
 | Claude Slides |  |  |  |
 | New Claude Whiteboards (beta) |  |  |  |
 | Claude Code |  |  |  |
+| Claude for Google Workspace (beta) |  |  |  |
 | Claude for Microsoft 365 |  |  |  |
 | Claude for Microsoft Outlook |  |  |  |
 | Claude in Chrome |  |  |  |
