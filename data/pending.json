@@ -1,1 +1,66 @@
-{}
+{
+ "anthropic/api-pricing": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "adb776cd599ea957a5f98a4ffc00eb81b689e9318dde943896574f101a6dac1e"
+ },
+ "anthropic/api-release-notes": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "34f72891a5265ab4672d55c43a14606b3100f4c99c5a4d6724ac08e8192a7615"
+ },
+ "anthropic/model-deprecations": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "4a1488823226b6fd0d8cc102c88c3f6230de6083a50a54f255aa3be1f65c3a90"
+ },
+ "anthropic/pricing": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "281c45c3a35f87343eb67b1c5827407321985c641d485e567e0439738a1472fb"
+ },
+ "anthropic/rate-limits": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "f535de0b2dd71db6b64d66fd1fc5816ef335592e72e2a6f39b94be1726896a4d"
+ },
+ "cursor/pricing": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "d4efa070bd41214e5b05d57eac03c0002bda4d19c32b029ad5289416d1f5ebe6"
+ },
+ "mistral/changelog": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "17720eda5c96db2939607de514f004f8d4ca571a3a717562ae04ac54d67c4668"
+ },
+ "mistral/models": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "301429261efc84ba9e71a8663e2aabb305463fcb456d204a95f6e29803585387"
+ },
+ "openai/chatgpt-pricing": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "92dee05b9d59d6a12f635aacdcb50a1312807cdab88ecc894d530ec50b57ecc5"
+ },
+ "openai/deprecations": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "dca70e0259a515d8c56d2bf992038f1fea8fbc29e17c9041cb7ef2578c7f730f"
+ },
+ "openai/rate-limits": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "fd2732e0ed82279894a9b62018863fa2adc49fb163aa7ac786584a64a6d8685b"
+ },
+ "perplexity/rate-limits": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "88b832d4c30b6b3ed3dcdb6a02088d1b4ffea531b0fcac258a7e27af64d7d28e"
+ },
+ "xai/acceptable-use": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "0ec6516898f85edb398b0ffd7d6ca470887fe7803d4b7b71e2e3bd435b566a77"
+ },
+ "xai/models-pricing": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "b62f37c5d2b7d27c8b813ee504a40ce3343cf6b3d74614bd38a553d9dd1803dc"
+ },
+ "xai/privacy": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "e92d506ac000d930431f66acbc44f9cddef3afb3a93ec643244db00f26aa1e60"
+ },
+ "xai/terms-of-service": {
+  "first_seen": "2026-12-01T02:21:54+00:00",
+  "sha256": "bde92072dadb742748c14fd63d3aa4223ac5494a692cfde9e06dde70498b7fb4"
+ }
+}
