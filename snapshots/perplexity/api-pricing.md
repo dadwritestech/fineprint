@@ -6,7 +6,7 @@ This page shows pricing information to help you understand API costs.For billing
 
 ## Orchestrator API Pricing
 
-Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model's cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
+Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model's cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026. Through December 15, 2026, the Orchestrator API bills `perplexity/deepseek-v4.1-flash` and `perplexity/glm-5.3-flash` at $0.00 per million tokens.
 
 ## Agent API Pricing
 
@@ -18,7 +18,7 @@ The Agent API charges for model tokens and tool calls. The catalog includes mode
 
 Compare model rates, cache rates, and supported service tiers.
 
-The `flex` and `priority` service tiers scale token rates by 0.5× and 2×, respectively, on models that list those tiers.  The introductory rates for `google/gemini-4-argon` and `google/gemini-4-carbon` apply through November 30, 2026. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
+The `flex` and `priority` service tiers scale token rates by 0.5× and 2×, respectively, on models that list those tiers.  The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
 
 ### Tool Pricing
 
