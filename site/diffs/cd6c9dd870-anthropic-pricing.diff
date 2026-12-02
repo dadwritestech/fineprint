@@ -1,0 +1,23 @@
+diff --git a/snapshots/anthropic/pricing.md b/snapshots/anthropic/pricing.md
+index 6b63d91..fef0906 100644
+--- a/snapshots/anthropic/pricing.md
++++ b/snapshots/anthropic/pricing.md
+@@ -112,4 +112,5 @@ Try Claude
+ | New Claude Whiteboards (beta) |  |  |  |  |
+ | Claude Code |  |  |  |  |
++| Claude for Google Workspace (beta) |  |  |  |  |
+ | Claude for Microsoft 365 |  |  |  |  |
+ | Claude for Microsoft Outlook |  |  |  |  |
+@@ -219,5 +220,5 @@ Get Enterprise planChat about your plan
+ Seat price + usage at API rates
+ 
+-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
++US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
+ 
+ All Team plan features, plus:
+@@ -275,4 +276,5 @@ Contact sales
+ | New Claude Whiteboards (beta) |  |  |  |
+ | Claude Code |  |  |  |
++| Claude for Google Workspace (beta) |  |  |  |
+ | Claude for Microsoft 365 |  |  |  |
+ | Claude for Microsoft Outlook |  |  |  |

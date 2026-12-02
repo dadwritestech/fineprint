@@ -1,0 +1,32 @@
+diff --git a/snapshots/anthropic/model-deprecations.md b/snapshots/anthropic/model-deprecations.md
+index b113feb..28fe2d1 100644
+--- a/snapshots/anthropic/model-deprecations.md
++++ b/snapshots/anthropic/model-deprecations.md
+@@ -1,5 +1,5 @@
+ <!-- fineprint snapshot: anthropic/model-deprecations | source: https://platform.claude.com/docs/en/about-claude/model-deprecations -->
+ 
+-As safer and more capable models launch, Anthropic regularly retires older ones. Applications relying on Anthropic models may need occasional updates to keep working. Impacted customers will always be notified by email and in the documentation.
++As safer and more capable models launch, Anthropic regularly retires older ones. Applications relying on Claude models might need occasional updates to keep working.
+ 
+ This page lists all API deprecations, along with recommended replacements.
+@@ -28,5 +28,5 @@ For specific instructions on migrating to the latest Claude models, see Migratio
+ ## Notifications
+ 
+-Anthropic notifies customers with active deployments for models with upcoming retirements, providing at least 60 days' notice before model retirement for publicly released models.
++Before a model retires, Anthropic announces the retirement on this page. Anthropic also emails customers with active deployments of that model on the Claude API. If you use a cloud platform, even one that Anthropic operates, check which retirement dates apply to you instead of relying on an email. For publicly released models, Anthropic gives at least 60 days' notice before retirement.
+ 
+ ## Auditing model usage
+@@ -81,5 +81,5 @@ Current and recently retired models are listed in the following table with their
+ | `claude-sonnet-5` | Active | N/A | Not sooner than June 30, 2027 |
+ | `claude-sonnet-4-6` | Active | N/A | Not sooner than February 17, 2027 |
+-| `claude-sonnet-4-5-20250929` | Deprecated | September 30, 2026 | November 30, 2026 |
++| `claude-sonnet-4-5-20250929` | Retired | September 30, 2026 | November 30, 2026 |
+ | `claude-sonnet-4-20250514` | Retired | April 14, 2026 | June 15, 2026 |
+ | `claude-3-7-sonnet-20250219` | Retired | October 28, 2025 | February 19, 2026 |
+@@ -109,4 +109,6 @@ If you use a platform other than the Claude API, see Overview for which dates ap
+ ### 2026-09-30: Claude Sonnet 4.5 model
+ 
++This model was retired on Anthropic-operated platforms on November 30, 2026. It is available as a deprecated model on Amazon Bedrock (`bedrock-runtime`).
++
+ On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API.
+ 
