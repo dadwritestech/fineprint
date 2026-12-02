@@ -25,6 +25,15 @@ Your usage tier also determines which Orchestrator models you can call. Orchestr
 
 Requests rejected with a `429` are not billed.
 
+While the $0.00 rates apply to `perplexity/deepseek-v4.1-flash` and `perplexity/glm-5.3-flash`, each API organization has these token limits on the two models:
+
+| Model | TPM (Tokens per Minute) | TPH (Tokens per Hour) |
+|---|---|---|
+| `perplexity/deepseek-v4.1-flash` | 1,000,000 | 5,000,000 |
+| `perplexity/glm-5.3-flash` | 1,000,000 | 5,000,000 |
+
+The limits for `perplexity/glm-5.3-flash` also apply to Agent API requests. Each model has its own limits, and cached input tokens count toward them. When your organization reaches a limit, requests to that model return `429`. The API does not bill these requests, and usage of the model does not move to paid rates.
+
 ## Agent API Rate Limits
 
 Two kinds of limits apply to Agent API requests, and a request must pass both:
@@ -70,7 +79,7 @@ Token limits apply per organization and per model. Each model has its own budget
 | Tier 4 | 13,000,000 | 780,000,000 |
 | Tier 5 | 16,000,000 | 960,000,000 |
 
-Token usage includes all input tokens (uncached, cached, and cache write) and all output tokens, including reasoning tokens. A request can make several model calls while it uses tools, including helper models used inside tools such as `fetch_url` content extraction and `sandbox`. All of them count toward the limit for the model you requested. Which model's budget: if you set `models`, the budget is the first entry's; otherwise it is `model`'s. Tokens used by fallback models are charged to that budget. If you name only an effort level, usage counts against a budget keyed on the effort level name you send (an alias such as `pro-search` has a separate budget from `low`). If you name only a profile, the budget is the one for the profile's first model. Before a request starts: if you are over a token limit, the API returns `429` and does not start the request. The `Retry-After` header gives the number of seconds to wait, and the message says which limit you hit:
+During the $0.00 Orchestrator API promotion for `perplexity/glm-5.3-flash`, the limits for that model are 1,000,000 TPM and 5,000,000 TPH on all tiers. See Orchestrator API Rate Limits. Token usage includes all input tokens (uncached, cached, and cache write) and all output tokens, including reasoning tokens. A request can make several model calls while it uses tools, including helper models used inside tools such as `fetch_url` content extraction and `sandbox`. All of them count toward the limit for the model you requested. Which model's budget: if you set `models`, the budget is the first entry's; otherwise it is `model`'s. Tokens used by fallback models are charged to that budget. If you name only an effort level, usage counts against a budget keyed on the effort level name you send (an alias such as `pro-search` has a separate budget from `low`). If you name only a profile, the budget is the one for the profile's first model. Before a request starts: if you are over a token limit, the API returns `429` and does not start the request. The `Retry-After` header gives the number of seconds to wait, and the message says which limit you hit:
 
 ```
 {"error":{"message":"Token rate limit exceeded (TPM). Retry after the Retry-After interval.","type":"token_rate_limit_exceeded","code":429}}
@@ -204,11 +213,10 @@ Search API and Context API requests with `snapshot_as_of` do not use the limits 
 
 | Tier | Search API (`POST /search`) | Context API (`POST /v1/context`) |
 |---|---|---|
-| Tier 0 | 1 request per second | 1 request per second |
-| Tiers 1–5 | 50 requests in total | 50 requests in total |
+| Tiers 0–5 | 50 requests in total | 50 requests in total |
 
 - A request uses 1 unit, also when it has more than one query or URL.
-- On Tiers 1–5, the limit is a total, not a rate.
+- The limit is a total, not a rate.
 - Over the limit, the request fails with `429` and error type `request_rate_limit_exceeded`. After you use all 50 requests, retrying does not help.
 - Responses include the `x-ratelimit-limit`, `x-ratelimit-remaining`, `x-ratelimit-used`, and `x-ratelimit-reset` headers. Read `x-ratelimit-remaining` to see how many requests you have left.
 
