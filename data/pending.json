@@ -1,34 +1,30 @@
 {
- "anthropic/api-pricing": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "52366377268de626917fc2dd858f8e80da36346b66873372a8593d2a9e002091"
- },
  "anthropic/api-release-notes": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "5ccac8e39b1be1d5f5a8c2ae83a6ea23a9dd4af76a9b9d616a1bf93b651e9322"
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "b29a140fb011a466dea6f55b82d5e3d3ed002834a026dea881c3b6db4b0f7642"
  },
- "github-copilot/product-terms": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "3a005186d6453a0f60a3e344d059311b43efe8a4d3ed125aa2bfb30fe98f913c"
+ "google/genai-use-policy": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "33917b77ea64d1d9443cab0c2629a6472fb82a1290ae5fa27509cd6de5621fd7"
  },
- "groq/models": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "79acdecedda4c02b3353ebbb33499db9e8209abde97663d8255e4f9cf1bbd561"
+ "mistral/models": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "0d518716392d5840719d9c44e979653c5689b7da6334cf5b0802804165bcf8fe"
  },
- "openai/api-pricing": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "f09c4f96a48c8aad8098c0373fecd22fb54e30053d4875b1d09726ae37810e11"
+ "mistral/terms": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "153560c25a4f47ae1716eb6d4aa95e3ca70d4afb89b0073a90c4e9bfe50863d1"
  },
- "openai/deprecations": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "f0fec600b61b712b53a93aad5bcf2c4ac411bb39bd27ef69c377bbca0e692e12"
+ "mistral/usage-policy": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "63a84ba78848e43440a43a5e1f48f6847140598eac316f5868a380afd3af9fdd"
  },
- "perplexity/api-pricing": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "691daf320429e813de38546dbdb0c5f9c24e1a8acc962d1ccb1419045384c092"
+ "openai/chatgpt-pricing": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "4c33b008722c67505cf641dd6ad07148d011effb8e2da3ab8511290a9e5963fa"
  },
- "perplexity/rate-limits": {
-  "first_seen": "2026-12-02T02:48:31+00:00",
-  "sha256": "f7cf32b9e7db7c69043be3400d9008f3b65a6e9c13e4348b39802ccadbf13552"
+ "openai/rate-limits": {
+  "first_seen": "2026-12-03T07:37:09+00:00",
+  "sha256": "baca7d4968a5cd64c4325a090ad0b1b7bb26993a31c90249befcb82702f27c12"
  }
 }
