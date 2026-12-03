@@ -1,6 +1,6 @@
 <!-- fineprint snapshot: mistral/usage-policy | source: https://legal.mistral.ai/terms/usage-policy -->
 
-TermsAI ModelsAI Systems
+TermsAI ModelsAI SystemsMarking and Detection
 
 ## Scope
 
