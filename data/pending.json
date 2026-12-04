@@ -1,30 +1,30 @@
 {
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "b29a140fb011a466dea6f55b82d5e3d3ed002834a026dea881c3b6db4b0f7642"
+ "anthropic/api-pricing": {
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "11329d4e2a678eda9aa000dc8658d97e9af37fc7dcf579f3ccf89bf5ac31b3e9"
  },
- "google/genai-use-policy": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "33917b77ea64d1d9443cab0c2629a6472fb82a1290ae5fa27509cd6de5621fd7"
+ "anthropic/api-release-notes": {
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "156fc4d33abccac6fede90bd4af20c256d415268ab66e1e6993ff2e3ce5543c0"
+ },
+ "anthropic/rate-limits": {
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "9bc751ded42ee1b00c508292e6ceac23c3601e32c393aa9e8dbdb1a11ba39310"
+ },
+ "mistral/changelog": {
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "386d09d87ba83f30fb27ec27ad99238a0e5654f6c512361f21df6f694de1fbf2"
  },
  "mistral/models": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "0d518716392d5840719d9c44e979653c5689b7da6334cf5b0802804165bcf8fe"
- },
- "mistral/terms": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "153560c25a4f47ae1716eb6d4aa95e3ca70d4afb89b0073a90c4e9bfe50863d1"
- },
- "mistral/usage-policy": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "63a84ba78848e43440a43a5e1f48f6847140598eac316f5868a380afd3af9fdd"
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "e3fcefdbb12b66080640d2912dd23fa5a4b567e7ec3901fcf19d2da41a5bb51f"
  },
  "openai/chatgpt-pricing": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "4c33b008722c67505cf641dd6ad07148d011effb8e2da3ab8511290a9e5963fa"
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "576fc39fcee8d539d7a870ebb549bc111212f0a16097f7bd6d853fb7d51c2933"
  },
- "openai/rate-limits": {
-  "first_seen": "2026-12-03T07:37:09+00:00",
-  "sha256": "baca7d4968a5cd64c4325a090ad0b1b7bb26993a31c90249befcb82702f27c12"
+ "perplexity/rate-limits": {
+  "first_seen": "2026-12-04T07:59:25+00:00",
+  "sha256": "b1f7ec777a46908a5308a86f3295d16370b1c49d649dedebf382ff45e09e1121"
  }
 }

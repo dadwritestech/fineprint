@@ -1,0 +1,38 @@
+diff --git a/snapshots/openai/rate-limits.md b/snapshots/openai/rate-limits.md
+index 43310a7..08340de 100644
+--- a/snapshots/openai/rate-limits.md
++++ b/snapshots/openai/rate-limits.md
+@@ -28,4 +28,6 @@ Other important things worth noting:
+ - Vector store ingestion is also rate limited per vector store ID. `/vector_stores/{vector_store_id}/files` and `/vector_stores/{vector_store_id}/file_batches` share a limit of 300 requests per minute for each vector store. For larger ingests, prefer `/vector_stores/{vector_store_id}/file_batches`.
+ 
++To receive notifications about sustained utilization near a request or token limit, configure an approaching rate limit alert. These alerts monitor the enforced quota, including usage shared by multiple models.
++
+ ## Usage tiers
+ 
+@@ -308,6 +310,6 @@ response = response_with_backoff(
+     model="gpt-6-luna",
+     input="Say hello in one sentence.",
+-    reasoning={"effort": "none"},
+-    max_output_tokens=64,
++    reasoning={"effort": "low"},
++    max_output_tokens=2048,
+ )
+ print(response.output_text)
+@@ -780,6 +782,6 @@ response = response_with_backoff(
+     model="gpt-6-luna",
+     input="Say hello in one sentence.",
+-    reasoning={"effort": "none"},
+-    max_output_tokens=64,
++    reasoning={"effort": "low"},
++    max_output_tokens=2048,
+ )
+ print(response.output_text)
+@@ -1371,6 +1373,6 @@ response = response_with_backoff(
+     model="gpt-6-luna",
+     input="Say hello in one sentence.",
+-    reasoning={"effort": "none"},
+-    max_output_tokens=64,
++    reasoning={"effort": "low"},
++    max_output_tokens=2048,
+ )
+ print(response.output_text)

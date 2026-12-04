@@ -1,0 +1,15 @@
+diff --git a/snapshots/google/genai-use-policy.md b/snapshots/google/genai-use-policy.md
+index 21ce21a..83b5b1e 100644
+--- a/snapshots/google/genai-use-policy.md
++++ b/snapshots/google/genai-use-policy.md
+@@ -3,7 +3,9 @@
+ ## Privacy & Terms
+ 
++Note: We are updating the Generative AI Prohibited Use Policy on January 5, 2027. See a preview of the updated policy.
++
+ # Generative AI Prohibited Use Policy
+ 
+-Last Modified: December 17, 2024
++Last Modified: December 17, 2024 | Archived versions
+ 
+ Generative AI models can help you explore, learn, and create. We expect you to engage with them in a responsible, legal, and safe manner. The following restrictions apply to your interactions with generative AI in the Google products and services that refer to this policy.

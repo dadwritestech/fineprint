@@ -1,0 +1,11 @@
+diff --git a/snapshots/mistral/usage-policy.md b/snapshots/mistral/usage-policy.md
+index 74c184b..e3e41e1 100644
+--- a/snapshots/mistral/usage-policy.md
++++ b/snapshots/mistral/usage-policy.md
+@@ -1,5 +1,5 @@
+ <!-- fineprint snapshot: mistral/usage-policy | source: https://legal.mistral.ai/terms/usage-policy -->
+ 
+-TermsAI ModelsAI Systems
++TermsAI ModelsAI SystemsMarking and Detection
+ 
+ ## Scope
