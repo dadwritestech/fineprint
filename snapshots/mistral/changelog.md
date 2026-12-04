@@ -7,6 +7,22 @@
 
 The latest updates, improvements, and fixes from Mistral AI.
 
+December 3, 2026
+
+Vibe Work
+
+Vibe Slides: generate, refine and deliver PowerPoint decks in Vibe Work
+
+Learn more
+
+December 3, 2026
+
+Studio
+
+Workflows SDK v4
+
+Learn more
+
 October 30, 2026
 
 Studio
