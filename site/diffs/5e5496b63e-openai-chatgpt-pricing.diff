@@ -1,0 +1,71 @@
+diff --git a/snapshots/openai/chatgpt-pricing.md b/snapshots/openai/chatgpt-pricing.md
+index 611f2c7..6010bde 100644
+--- a/snapshots/openai/chatgpt-pricing.md
++++ b/snapshots/openai/chatgpt-pricing.md
+@@ -21,5 +21,5 @@ See pricing for our individual, business, and enterprise plans.
+ ### Free
+ 
+-Intelligence for everyday tasks
++Best for trying out ChatGPT
+ 
+ / month
+@@ -40,5 +40,5 @@ Have an existing plan? See billing help Unlimited text chats subject to abuse gu
+ ### Go
+ 
+-Expanded access
++Best for longer conversations
+ 
+ / month
+@@ -58,5 +58,5 @@ This plan may include ads. Learn more Unlimited text chats subject to abuse guar
+ ### Plus
+ 
+-Do more with advanced intelligence
++Best for advanced work and productivity
+ 
+ / month
+@@ -67,4 +67,5 @@ Everything in Go and:
+ 
+ - Advanced reasoning models with GPT-6.2
++- Dots, your proactive assistant
+ - Expanded messages and uploads
+ - More complex and accurate image creation
+@@ -73,12 +74,13 @@ Everything in Go and:
+ - Projects, scheduled tasks, and custom GPTs
+ - Expanded Codex usage
+-- Expanded access to ChatGPT Work on desktop, web, and mobile
+ - Early access to new features
+ 
+-Limits apply
++Limits apply.
++
++Dots include extended usage for a limited time.
+ 
+ ### Pro
+ 
+-Maximize your productivity
++Best for research and coding
+ 
+ From
+@@ -92,6 +94,6 @@ Everything in Plus and:
+ - Your choice of 3 usage tiers
+ - Pro reasoning powered by GPT-6 Astra
+-- Longer Codex and ChatGPT Work sessions
+-- Dot, your always-on agent
++- Longer ChatGPT and Codex sessions.
++- Dots that can take on more
+ - Unlimited and faster image creation
+ - Maximum deep research
+@@ -103,4 +105,6 @@ Everything in Plus and:
+ Unlimited subject to abuse guardrails. Learn more
+ 
++Dots include extended usage for a limited time.
++
+ #### Trusted by teams at
+ 
+@@ -167,6 +171,4 @@ Get Pro
+ ### Features
+ 
+-###### ChatGPT Work
+-
+ ###### Codex
+ 

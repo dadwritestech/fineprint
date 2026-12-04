@@ -1,0 +1,19 @@
+diff --git a/snapshots/perplexity/rate-limits.md b/snapshots/perplexity/rate-limits.md
+index a450d75..7663c70 100644
+--- a/snapshots/perplexity/rate-limits.md
++++ b/snapshots/perplexity/rate-limits.md
+@@ -33,5 +33,13 @@ While the $0.00 rates apply to `perplexity/deepseek-v4.1-flash` and `perplexity/
+ | `perplexity/glm-5.3-flash` | 1,000,000 | 5,000,000 |
+ 
+-The limits for `perplexity/glm-5.3-flash` also apply to Agent API requests. Each model has its own limits, and cached input tokens count toward them. When your organization reaches a limit, requests to that model return `429`. The API does not bill these requests, and usage of the model does not move to paid rates.
++The limits for `perplexity/glm-5.3-flash` also apply to Agent API requests. Each model has its own limits, and cached input tokens count toward them. When your organization reaches a limit, requests to that model return `429`. The API does not bill these requests, and usage of the model does not move to paid rates. Which `429` did you get? To tell these `429` responses apart, read `error.message` in the body:
++
++| `error.message` | Cause |
++|---|---|
++| `Request rate limit exceeded, please try again later.` | Request limit |
++| `Token rate limit exceeded, please try again later.` | Token limit (TPM or TPH) |
++| `upstream model is overloaded, please try again later` | The model is overloaded, or no deployment could serve the request |
++
++The error `type` does not identify the limit. For the request limit and the token limits, `type` is `rate_limit_error` on `/chat/completions` and `/messages`, and `too_many_requests` on `/responses`. The token limit message does not tell you which limit you reached, TPM or TPH. The `Retry-After` header gives the number of seconds to wait. Do not retry before that time.
+ 
+ ## Agent API Rate Limits

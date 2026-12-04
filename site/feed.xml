@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Fri, 04 Dec 2026 08:03:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:00:12 +0000</lastBuildDate>
+<item><title>Anthropic api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/a009e88098-anthropic-api-pricing.html</link>
+<guid isPermaLink="false">a009e88098-anthropic-api-pricing</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>anthropic</category><category>pricing</category>
+<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/a009e88098-anthropic-api-pricing.diff . Page: https://platform.claude.com/docs/en/about-claude/pricing</description></item>
+<item><title>Anthropic rate-limits: 3 line(s) added, 3 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/cccf1ea2d1-anthropic-rate-limits.html</link>
+<guid isPermaLink="false">cccf1ea2d1-anthropic-rate-limits</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>anthropic</category><category>limits</category>
+<description>3 line(s) added, 3 removed. (+3/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/cccf1ea2d1-anthropic-rate-limits.diff . Page: https://platform.claude.com/docs/en/api/rate-limits</description></item>
+<item><title>Mistral changelog: 8 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/1392442fd2-mistral-changelog.html</link>
+<guid isPermaLink="false">1392442fd2-mistral-changelog</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>mistral</category><category>changelog</category>
+<description>8 line(s) added, 0 removed. (+8/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/1392442fd2-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
+<item><title>Mistral models: 38 line(s) added, 100 removed (around &quot;GLM-5.4&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/071c2fe655-mistral-models.html</link>
+<guid isPermaLink="false">071c2fe655-mistral-models</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>mistral</category><category>deprecations</category>
+<description>38 line(s) added, 100 removed (around &quot;GLM-5.4&quot;). (+38/-100 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/071c2fe655-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
+<item><title>OpenAI chatgpt-pricing: 10 line(s) added, 9 removed (around &quot;ChatGPT Work&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/5e5496b63e-openai-chatgpt-pricing.html</link>
+<guid isPermaLink="false">5e5496b63e-openai-chatgpt-pricing</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>10 line(s) added, 9 removed (around &quot;ChatGPT Work&quot;). (+10/-9 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/5e5496b63e-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
+<item><title>Perplexity rate-limits: 7 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/9b24e67270-perplexity-rate-limits.html</link>
+<guid isPermaLink="false">9b24e67270-perplexity-rate-limits</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
+<category>perplexity</category><category>limits</category>
+<description>7 line(s) added, 1 removed. (+7/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/9b24e67270-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
 <item><title>Google Gemini genai-use-policy: 2 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/735429930f-google-genai-use-policy.html</link>
 <guid isPermaLink="false">735429930f-google-genai-use-policy</guid><pubDate>Thu, 03 Dec 2026 07:37:09 +0000</pubDate>
 <category>google</category><category>policy</category>
@@ -218,28 +242,4 @@
 <guid isPermaLink="false">4466be101e-deepseek-api-pricing</guid><pubDate>Fri, 20 Nov 2026 07:24:24 +0000</pubDate>
 <category>deepseek</category><category>pricing</category>
 <description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/4466be101e-deepseek-api-pricing.diff . Page: https://api-docs.deepseek.com/quick_start/pricing</description></item>
-<item><title>Perplexity rate-limits: 9 line(s) added, 9 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/a32d819dcd-perplexity-rate-limits.html</link>
-<guid isPermaLink="false">a32d819dcd-perplexity-rate-limits</guid><pubDate>Fri, 20 Nov 2026 07:24:24 +0000</pubDate>
-<category>perplexity</category><category>limits</category>
-<description>9 line(s) added, 9 removed. (+9/-9 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/a32d819dcd-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
-<item><title>Mistral pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/527b138852-mistral-pricing.html</link>
-<guid isPermaLink="false">527b138852-mistral-pricing</guid><pubDate>Thu, 19 Nov 2026 20:43:00 +0000</pubDate>
-<category>mistral</category><category>pricing</category>
-<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/527b138852-mistral-pricing.diff . Page: https://mistral.ai/pricing</description></item>
-<item><title>OpenAI api-pricing: 5 line(s) added, 4 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/db839a9533-openai-api-pricing.html</link>
-<guid isPermaLink="false">db839a9533-openai-api-pricing</guid><pubDate>Thu, 19 Nov 2026 20:43:00 +0000</pubDate>
-<category>openai</category><category>pricing</category>
-<description>5 line(s) added, 4 removed. (+5/-4 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/db839a9533-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
-<item><title>Anthropic api-pricing: 12 line(s) added, 4 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/72d11660e0-anthropic-api-pricing.html</link>
-<guid isPermaLink="false">72d11660e0-anthropic-api-pricing</guid><pubDate>Thu, 19 Nov 2026 07:32:09 +0000</pubDate>
-<category>anthropic</category><category>pricing</category>
-<description>12 line(s) added, 4 removed. (+12/-4 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/72d11660e0-anthropic-api-pricing.diff . Page: https://platform.claude.com/docs/en/about-claude/pricing</description></item>
-<item><title>Anthropic rate-limits: 7 line(s) added, 6 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/0a773bb1c0-anthropic-rate-limits.html</link>
-<guid isPermaLink="false">0a773bb1c0-anthropic-rate-limits</guid><pubDate>Thu, 19 Nov 2026 07:32:09 +0000</pubDate>
-<category>anthropic</category><category>limits</category>
-<description>7 line(s) added, 6 removed. (+7/-6 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/0a773bb1c0-anthropic-rate-limits.diff . Page: https://platform.claude.com/docs/en/api/rate-limits</description></item>
-<item><title>DeepSeek api-pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/2b4dc5a0bc-deepseek-api-pricing.html</link>
-<guid isPermaLink="false">2b4dc5a0bc-deepseek-api-pricing</guid><pubDate>Thu, 19 Nov 2026 07:32:09 +0000</pubDate>
-<category>deepseek</category><category>pricing</category>
-<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/2b4dc5a0bc-deepseek-api-pricing.diff . Page: https://api-docs.deepseek.com/quick_start/pricing</description></item>
 </channel></rss>
