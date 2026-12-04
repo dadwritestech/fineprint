@@ -20,7 +20,7 @@ See pricing for our individual, business, and enterprise plans.
 
 ### Free
 
-Intelligence for everyday tasks
+Best for trying out ChatGPT
 
 / month
 
@@ -39,7 +39,7 @@ Have an existing plan? See billing help Unlimited text chats subject to abuse gu
 
 ### Go
 
-Expanded access
+Best for longer conversations
 
 / month
 
@@ -57,7 +57,7 @@ This plan may include ads. Learn more Unlimited text chats subject to abuse guar
 
 ### Plus
 
-Do more with advanced intelligence
+Best for advanced work and productivity
 
 / month
 
@@ -66,20 +66,22 @@ Get Plus
 Everything in Go and:
 
 - Advanced reasoning models with GPT-6.2
+- Dots, your proactive assistant
 - Expanded messages and uploads
 - More complex and accurate image creation
 - Expanded deep research
 - Expanded memory and context
 - Projects, scheduled tasks, and custom GPTs
 - Expanded Codex usage
-- Expanded access to ChatGPT Work on desktop, web, and mobile
 - Early access to new features
 
-Limits apply
+Limits apply.
+
+Dots include extended usage for a limited time.
 
 ### Pro
 
-Maximize your productivity
+Best for research and coding
 
 From
 
@@ -91,8 +93,8 @@ Everything in Plus and:
 
 - Your choice of 3 usage tiers
 - Pro reasoning powered by GPT-6 Astra
-- Longer Codex and ChatGPT Work sessions
-- Dot, your always-on agent
+- Longer ChatGPT and Codex sessions.
+- Dots that can take on more
 - Unlimited and faster image creation
 - Maximum deep research
 - Maximum memory and context
@@ -101,6 +103,8 @@ Everything in Plus and:
 - Up to in monthly API credits to build your own apps and agents.****
 
 Unlimited subject to abuse guardrails. Learn more
+
+Dots include extended usage for a limited time.
 
 #### Trusted by teams at
 
@@ -165,8 +169,6 @@ Get Pro
 ###### Regular quality & speed updates as models improve
 
 ### Features
-
-###### ChatGPT Work
 
 ###### Codex
 
