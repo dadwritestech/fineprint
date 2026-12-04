@@ -14,9 +14,7 @@ DeepSeek V4.1 Flash 1017
 
 v4.1-flash-1017
 
-### DeepSeek V4.1 Flash 1017
-
-DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs. Ideal for long-context coding and agentic workflows. The model is served without Mistral modifications.
+A third-party open weight model from DeepSeek with text and image inputs and a 1M-token context window, optimized for long-context coding and agentic workflows.
 
 GLM 5.3 Flash
 
@@ -24,9 +22,7 @@ GLM 5.3 Flash
 
 v5.3-flash
 
-### GLM 5.3 Flash
-
-Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model. Built for developer agent workflows, visual coding, and complex tool-use tasks. The model is served without Mistral modifications.
+A third-party multimodal model from Z.ai with a 1M-token context window, optimized for agentic workflows and visual coding.
 
 Voxtral Mini Transcribe 3
 
@@ -34,9 +30,7 @@ Voxtral Mini Transcribe 3
 
 v3.0
 
-### Voxtral Mini Transcribe 3
-
-Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages.
+State-of-the-art low-latency speech transcription and diarization.
 
 Voxtral Mini TTS 3
 
@@ -44,9 +38,7 @@ Voxtral Mini TTS 3
 
 v3.0
 
-### Voxtral Mini TTS 3
-
-State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects
+State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
 
 Mistral Large 4
 
@@ -54,9 +46,7 @@ Mistral Large 4
 
 v26.10
 
-### Mistral Large 4
-
-Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.
+Our most capable model for agentic coding and cybersecurity.
 
 GLM 5.3
 
@@ -64,9 +54,7 @@ GLM 5.3
 
 v5.3
 
-### GLM 5.3
-
-Third-party model specializing in long-context agentic workflows and coding.
+A third-party open weight text model from Z.ai with a 1M-token context window.
 
 OCR 4.1
 
@@ -74,9 +62,7 @@ OCR 4.1
 
 v4.1
 
-### OCR 4.1
-
-Our latest OCR service with paragraph-level bounding boxes, structural block labels, and block-level confidence scores.
+The world's best document extraction and understanding model.
 
 Mistral Small 4
 
@@ -84,105 +70,71 @@ Mistral Small 4
 
 v26.03
 
-### Mistral Small 4
-
-Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.
+Hybrid model unifying instruct, reasoning, and coding in a single efficient model.
 
 ## Generalist models
 
 Text and multimodal models for broad reasoning, coding, tool use, and agentic tasks.
 
-Clipstral
+GLM-5.4
+
+### GLM-5.4
+
+GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.
 
 Clipstral
-
-v1.0
 
 ### Clipstral
 
-Mistral Multimodal Embed, also known as Clipstral, is a 1.24B-parameter open-weight model that embeds images, videos, and multilingual text into a shared 1,024-dimensional space. Use it for cross-modal retrieval, zero-shot image and video classification, visual search, deduplication, and dataset curation. It preserves image aspect ratios, supports variable-resolution visual inputs, and has no fixed text context limit.
+Open-weight embeddings for images, videos, and multilingual text in one shared space.
 
 GLM 5.3 Flash
-
-GLM 5.3 Flash
-
-v5.3-flash
 
 ### GLM 5.3 Flash
 
-Z.AI's GLM 5.3 Flash is a multimodal 320B-parameter (18B active) Mixture-of-Experts model. Built for developer agent workflows, visual coding, and complex tool-use tasks. The model is served without Mistral modifications.
+A third-party multimodal model from Z.ai with a 1M-token context window, optimized for agentic workflows and visual coding.
 
 DeepSeek V4.1 Flash 1017
-
-DeepSeek V4.1 Flash 1017
-
-v4.1-flash-1017
 
 ### DeepSeek V4.1 Flash 1017
 
-DeepSeek V4.1 Flash 1017 is a third-party open weight model from DeepSeek, hosted by Mistral, with support for text and image inputs. Ideal for long-context coding and agentic workflows. The model is served without Mistral modifications.
+A third-party open weight model from DeepSeek with text and image inputs and a 1M-token context window, optimized for long-context coding and agentic workflows.
 
 GLM 5.3
-
-GLM 5.3
-
-v5.3
 
 ### GLM 5.3
 
-Third-party model specializing in long-context agentic workflows and coding.
+A third-party open weight text model from Z.ai with a 1M-token context window.
 
 Mistral Small 4
-
-Mistral Small 4
-
-v26.03
 
 ### Mistral Small 4
 
-Hybrid instruct and reasoning MoE; unifies Instruct, Magistral, and Devstral into one model with multimodal input.
+Hybrid model unifying instruct, reasoning, and coding in a single efficient model.
 
 Mistral Large 4
-
-Mistral Large 4
-
-v26.10
 
 ### Mistral Large 4
 
-Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages.
+Our most capable model for agentic coding and cybersecurity.
 
 Ministral 3 (14B)
-
-Ministral 3 (14B)
-
-v25.12
 
 ### Ministral 3 (14B)
 
-Best-in-class frontier AI to the edge.
+A powerful model offering best-in-class text and vision capabilities.
 
 Ministral 3 (8B)
-
-Ministral 3 (8B)
-
-v25.12
 
 ### Ministral 3 (8B)
 
-Best-in-class frontier AI to the edge.
+A powerful and efficient model offering best-in-class text and vision capabilities.
 
 Ministral 3 (3B)
-
-Ministral 3 (3B)
-
-v25.12
 
 ### Ministral 3 (3B)
 
-Best-in-class frontier AI to the edge.
-
-Mistral Next
+A tiny and efficient model offering best-in-class text and vision capabilities.
 
 Mistral Next
 
@@ -192,23 +144,15 @@ A prototype model, designed to be brief and concise.
 
 Timestral
 
-Timestral
-
 ### Timestral
 
 Mistral's time-series foundation models. State-of-the-art probabilistic forecasts, 5M–209M params, runs on CPU.
 
 Ministral 3
 
-Ministral 3
-
-v3
-
 ### Ministral 3
 
 Cascade Distillation for compact models; base, instruct and reasoning variants with image understanding.
-
-Mistral 7B
 
 Mistral 7B
 
@@ -218,13 +162,9 @@ A 7B transformer model, fast-deployed and easily customisable.
 
 Magistral Small
 
-Magistral Small
-
 ### Magistral Small
 
 Thinking model excelling in domain-specific, transparent, and multilingual reasoning.
-
-Magistral Medium
 
 Magistral Medium
 
@@ -238,23 +178,15 @@ Models for document understanding, text extraction, and structured OCR outputs.
 
 OCR 4.1
 
-OCR 4.1
-
-v4.1
-
 ### OCR 4.1
 
-Our latest OCR service with paragraph-level bounding boxes, structural block labels, and block-level confidence scores.
+The world's best document extraction and understanding model.
 
 OCR 3
-
-OCR 3
-
-v25.12
 
 ### OCR 3
 
-The world's best document extraction and understanding model.
+Our OCR service powering our Document AI stack. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.
 
 ## Audio models
 
@@ -262,53 +194,33 @@ Models for speech transcription, realtime transcription, and speech generation.
 
 Voxtral Mini Transcribe 3
 
-Voxtral Mini Transcribe 3
-
-v3.0
-
 ### Voxtral Mini Transcribe 3
 
-Efficient, low-latency speech transcription model. Supports multilingual transcription, diarization and context biasing in over 50 languages.
+State-of-the-art low-latency speech transcription and diarization.
 
 Voxtral Mini Transcribe Realtime 3
-
-Voxtral Mini Transcribe Realtime 3
-
-v3.0
 
 ### Voxtral Mini Transcribe Realtime 3
 
-A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages.
+Realtime transcription model for agentic use-cases with configurable latency and turn detection.
 
 Voxtral Small Transcribe 3
-
-Voxtral Small Transcribe 3
-
-v3.0
 
 ### Voxtral Small Transcribe 3
 
-Highest accuracy speech transcription model. State-of-the-art multilingual transcription and diarization, with support for over 50 languages and context biasing.
+Flagship transcription and diarization model with SOTA accuracy.
 
 Voxtral Mini TTS 3
-
-Voxtral Mini TTS 3
-
-v3.0
 
 ### Voxtral Mini TTS 3
 
-State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects
+State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
 
 Voxtral Small
-
-Voxtral Small
-
-v25.07
 
 ### Voxtral Small
 
-Audio and text understanding; transcribes, translates, and answers questions from speech with text output.
+Our first model with audio input capabilities for instruct use cases.
 
 ## Code models
 
@@ -320,23 +232,15 @@ Models that turn text or code into vectors for retrieval and similarity search.
 
 Codestral Embed
 
-Codestral Embed
-
-v25.05
-
 ### Codestral Embed
 
-State-of-the-art embeddings for code and natural language queries.
+Our state-of-the-art semantic for extracting representation of code extracts
 
 Mistral Embed
-
-Mistral Embed
-
-v23.12
 
 ### Mistral Embed
 
-State-of-the-art semantic model for extracting representation of text extracts.
+A general-purpose text embedding model for retrieval and similarity search.
 
 ## Moderation and safety models
 
@@ -344,23 +248,15 @@ Models for safety filtering, moderation, and policy checks.
 
 Mistral Moderation 2
 
-Mistral Moderation 2
-
-v26.03
-
 ### Mistral Moderation 2
 
-A classifier service for text content moderation.
+Our latest moderation model with 128k context window and jailbreaking detection.
 
 Shieldstral
-
-Shieldstral
-
-v1.0
 
 ### Shieldstral
 
-Text and image safety classification against a supplied policy.
+Compact multimodal moderation model for text and image safety classification.
 
 ## Time series models
 
@@ -368,55 +264,35 @@ Models for zero-shot time series forecasting with covariate support and probabil
 
 Timestral 1.0 209M
 
-Timestral 1.0 209M
-
-v1.0
-
 ### Timestral 1.0 209M
 
-Timestral 1.0 209M is a time series foundation model for zero-shot forecasting. It ranks first among pretrained and zero-shot models on GIFT-Eval, TIME, and fev-bench, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
 
 Timestral 1.0 123M
-
-Timestral 1.0 123M
-
-v1.0
 
 ### Timestral 1.0 123M
 
-Timestral 1.0 123M is a time series foundation model for zero-shot forecasting. Part of the Timestral family, it offers a balance of forecast accuracy and efficiency, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
 
 Timestral 1.0 28M
-
-Timestral 1.0 28M
-
-v1.0
 
 ### Timestral 1.0 28M
 
-Timestral 1.0 28M is a time series foundation model for zero-shot forecasting. Part of the Timestral family, it is optimised for low-latency forecasting, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
 
 Timestral 1.0 5M
-
-Timestral 1.0 5M
-
-v1.0
 
 ### Timestral 1.0 5M
 
-Timestral 1.0 5M is a time series foundation model for zero-shot forecasting. The smallest model in the Timestral family, it delivers fast, lightweight forecasts, with support for contexts up to 32K timesteps, past-only and known-future covariates, and probabilistic quantile outputs.
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
 
 ## Other specialist
 
 Mathstral 7B
 
-Mathstral 7B
-
-v0.1
-
 ### Mathstral 7B
 
-A math dedicated model for research purposes under an open license.
+A math dedicated model for research purposes.
 
 ## Deprecated & retired models
 
