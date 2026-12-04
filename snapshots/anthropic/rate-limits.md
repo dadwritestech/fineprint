@@ -14,7 +14,7 @@ The API enforces service-configured limits at the organization level, but you ca
 - Limits are designed to prevent API abuse, while minimizing impact on common customer usage patterns.
 - Limits are defined by usage tier. Organizations are placed on a tier automatically based on usage history and account standing and can move to a higher tier over time as they use the API.
 - New organizations and organizations with limited usage history may start in the Evaluation tier, with limits below the standard limits shown on this page while account history is established. These starting limits are part of how Anthropic prevents fraud and abuse, and they increase automatically as your organization builds usage history.
-- Limits are set at the organization level. You can see your organization's tier and current limits on the Rate limits page (`platform.claude.com/usage/limits`) in the Claude Console. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, that page shows Custom tier for every organization, whatever its usage tier.
+- Limits are set at the organization level. You can see your organization's tier and current limits on the Rate limits page (`platform.claude.com/spending/rate-limits`) in the Claude Console. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, that page shows Custom tier for every organization, whatever its usage tier.
 - You might hit rate limits over shorter time intervals. For instance, a rate of 60 requests per minute (RPM) might be enforced as 1 request per second. Short bursts of requests can exceed the limit and trigger rate limit errors.
 - The following limits are the standard limits for each tier. If you need higher limits, see Requesting higher limits.
 - The API uses the token bucket algorithm to do rate limiting. This means that your capacity is continuously replenished up to your maximum limit, rather than being reset at fixed intervals.
@@ -24,7 +24,7 @@ The API enforces service-configured limits at the organization level, but you ca
 
 Claude Platform on AWS: The same monthly spend caps apply, and requests stop at the cap in the same way. Billing and tier increases work differently; see Spend limits on Claude Platform on AWS.
 
-Each of the Start, Build, and Scale tiers carries a monthly spend cap. The cap is the maximum your organization can spend on the API each calendar month. You can view your organization's monthly spend cap and set your own limit under Spend limits in the Claude Console (`platform.claude.com/settings/spend-limits`).
+Each of the Start, Build, and Scale tiers carries a monthly spend cap. The cap is the maximum your organization can spend on the API each calendar month. You can view your organization's monthly spend cap and set your own limit under Spend limits in the Claude Console (`platform.claude.com/spending/spend-limits`).
 
 | Usage tier | Monthly spend cap |
 |---|---|
@@ -59,7 +59,7 @@ Once you reach your tier's spend cap, API usage pauses until 00:00 UTC on the fi
 You can also set your own spend limit below your tier's cap to control costs:
 
 1. ### Navigate to your spend limits
-  Go to Spend limits in the Claude Console (`platform.claude.com/settings/spend-limits`).
+  Go to Spend limits in the Claude Console (`platform.claude.com/spending/spend-limits`).
 2. ### Open the spend limit editor
   Next to your organization's Monthly spend limit, click Adjust limit or Set limit.
 3. ### Adjust your spend limit
