@@ -15808,5 +15808,22 @@
   "added": 23,
   "removed": 13,
   "diff": "diffs/ec64020214-anthropic-api-release-notes.diff"
+ },
+ {
+  "id": "fc80669e36-openai-api-pricing",
+  "v": 2,
+  "date": "2026-12-05T07:56:43Z",
+  "sha": "fc80669e367f43f2d6719c531591c6c0a5051781",
+  "page": "openai/api-pricing",
+  "vendor": "openai",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://developers.openai.com/api/docs/pricing",
+  "summary": "1 line(s) added, 0 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 1,
+  "removed": 0,
+  "diff": "diffs/fc80669e36-openai-api-pricing.diff"
  }
 ]

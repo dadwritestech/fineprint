@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Sat, 05 Dec 2026 08:01:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 20:40:48 +0000</lastBuildDate>
+<item><title>OpenAI api-pricing: 1 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/fc80669e36-openai-api-pricing.html</link>
+<guid isPermaLink="false">fc80669e36-openai-api-pricing</guid><pubDate>Sat, 05 Dec 2026 07:56:43 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>1 line(s) added, 0 removed. (+1/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/fc80669e36-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
 <item><title>Anthropic api-release-notes: 23 line(s) added, 13 removed (around &quot;December 4, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/ec64020214-anthropic-api-release-notes.html</link>
 <guid isPermaLink="false">ec64020214-anthropic-api-release-notes</guid><pubDate>Fri, 04 Dec 2026 20:55:51 +0000</pubDate>
 <category>anthropic</category><category>changelog</category>
@@ -238,8 +242,4 @@
 <guid isPermaLink="false">ad8c9bb539-mistral-pricing</guid><pubDate>Fri, 20 Nov 2026 20:27:30 +0000</pubDate>
 <category>mistral</category><category>pricing</category>
 <description>1 line(s) added, 3 removed. (+1/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/ad8c9bb539-mistral-pricing.diff . Page: https://mistral.ai/pricing</description></item>
-<item><title>Perplexity api-pricing: 27 line(s) added, 16 removed (around &quot;View Agent API Model Pricing&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/23b465fbe8-perplexity-api-pricing.html</link>
-<guid isPermaLink="false">23b465fbe8-perplexity-api-pricing</guid><pubDate>Fri, 20 Nov 2026 20:27:30 +0000</pubDate>
-<category>perplexity</category><category>pricing</category>
-<description>27 line(s) added, 16 removed (around &quot;View Agent API Model Pricing&quot;). (+27/-16 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/23b465fbe8-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
 </channel></rss>

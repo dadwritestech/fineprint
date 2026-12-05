@@ -1,6 +1,14 @@
 {
- "openai/api-pricing": {
-  "first_seen": "2026-12-05T07:56:43+00:00",
-  "sha256": "635fc1374b71cbf62e7292dede6a484fe57b289f659571abea18fcead150a807"
+ "mistral/pricing": {
+  "first_seen": "2026-12-05T20:36:27+00:00",
+  "sha256": "91e256b5a3999f6d8a1095db3c2afa834e072e816ae3fe235ea94f6facdd0d71"
+ },
+ "openai/chatgpt-pricing": {
+  "first_seen": "2026-12-05T20:36:27+00:00",
+  "sha256": "ae65508b8f5b1b5c075d6891b2775eff4f2ac89ec250cdd8b4436011cc4cb115"
+ },
+ "perplexity/api-pricing": {
+  "first_seen": "2026-12-05T20:36:27+00:00",
+  "sha256": "bc4ba5b0a5a862589e9ca46523d6796644180de752e2d790dc7830d2f623af77"
  }
 }
