@@ -109,7 +109,7 @@ Contact Sales
 | Connectors (beta) |  |  |  |  |
 | Custom MCP connectors (beta) |  |  |  |  |
 | Canvas |  |  |  |  |
-| Project folders |  | Up to 1,000 | Up to 1,000 |  |
+| Project folders | 2 | 100 | 100 |  |
 | Image generation |  | Up to 40x free | Up to 40x free |  |
 | Verified news |  |  |  |  |
 | Coding features. |  |  |  |  |
