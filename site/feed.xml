@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Fri, 04 Dec 2026 21:00:12 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:01:04 +0000</lastBuildDate>
+<item><title>Anthropic api-release-notes: 23 line(s) added, 13 removed (around &quot;December 4, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/ec64020214-anthropic-api-release-notes.html</link>
+<guid isPermaLink="false">ec64020214-anthropic-api-release-notes</guid><pubDate>Fri, 04 Dec 2026 20:55:51 +0000</pubDate>
+<category>anthropic</category><category>changelog</category>
+<description>23 line(s) added, 13 removed (around &quot;December 4, 2026&quot;). (+23/-13 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/ec64020214-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
 <item><title>Anthropic api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/a009e88098-anthropic-api-pricing.html</link>
 <guid isPermaLink="false">a009e88098-anthropic-api-pricing</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
 <category>anthropic</category><category>pricing</category>
@@ -238,8 +242,4 @@
 <guid isPermaLink="false">23b465fbe8-perplexity-api-pricing</guid><pubDate>Fri, 20 Nov 2026 20:27:30 +0000</pubDate>
 <category>perplexity</category><category>pricing</category>
 <description>27 line(s) added, 16 removed (around &quot;View Agent API Model Pricing&quot;). (+27/-16 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/23b465fbe8-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
-<item><title>DeepSeek api-pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/4466be101e-deepseek-api-pricing.html</link>
-<guid isPermaLink="false">4466be101e-deepseek-api-pricing</guid><pubDate>Fri, 20 Nov 2026 07:24:24 +0000</pubDate>
-<category>deepseek</category><category>pricing</category>
-<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/4466be101e-deepseek-api-pricing.diff . Page: https://api-docs.deepseek.com/quick_start/pricing</description></item>
 </channel></rss>

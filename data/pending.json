@@ -1,6 +1,6 @@
 {
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-04T20:55:51+00:00",
-  "sha256": "062dbca13cc47586af7b0538e69031b907d7658c2156370dfe5ec8b01b94be70"
+ "openai/api-pricing": {
+  "first_seen": "2026-12-05T07:56:43+00:00",
+  "sha256": "635fc1374b71cbf62e7292dede6a484fe57b289f659571abea18fcead150a807"
  }
 }
