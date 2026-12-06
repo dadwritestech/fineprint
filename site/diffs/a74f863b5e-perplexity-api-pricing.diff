@@ -1,0 +1,11 @@
+diff --git a/snapshots/perplexity/api-pricing.md b/snapshots/perplexity/api-pricing.md
+index b30b360..41b8309 100644
+--- a/snapshots/perplexity/api-pricing.md
++++ b/snapshots/perplexity/api-pricing.md
+@@ -78,5 +78,5 @@ The Context API returns the content of web pages you already have URLs for. It c
+ Billing unit: each URL in a successful `POST /v1/context` response whose `status.type` is `ok` or `not_modified`, whatever `formats` asks for. Highlights and metadata-only requests with `"formats": []` are billed the same way. URLs that fail are free, including invalid, blocked, empty, and timed-out URLs.
+ 
+-Context API cost without `criteria` = billable URLs (`ok` or `not_modified`) ÷ 1,000 × $1.00. With `criteria`, scoring is billed as Decisions API input tokens on top of the per-URL price: the page text plus your questions, for each scored page. The response reports the count as `usage.criteria.input_tokens`. To estimate your cost, open the calculator and enter the URLs you expect to fetch per month. Each successful response reports the billed URL count in `usage.fetched_urls` and its list-price cost in `usage.cost.total_cost`, before any account-specific discounts, credits, or adjustments.
++Context API cost without `criteria` = billable URLs (`ok` or `not_modified`) ÷ 1,000 × $1.00. With `criteria`, scoring is billed as Decisions API input tokens on top of the per-URL price: the page text plus your questions, for each scored page whose `status.type` is `ok`. The response reports the count as `usage.criteria.input_tokens`. To estimate your cost, open the calculator and enter the URLs you expect to fetch per month. Each successful response reports the billed URL count in `usage.fetched_urls` and the request's list-price cost in `usage.cost.total_cost`, before any account-specific discounts, credits, or adjustments. With `criteria`, this cost includes the list price of the scoring tokens.
+ 
+ ## Embeddings API Pricing

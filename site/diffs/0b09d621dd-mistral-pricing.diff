@@ -1,0 +1,11 @@
+diff --git a/snapshots/mistral/pricing.md b/snapshots/mistral/pricing.md
+index 1f44b09..9bece9c 100644
+--- a/snapshots/mistral/pricing.md
++++ b/snapshots/mistral/pricing.md
+@@ -110,5 +110,5 @@ Contact Sales
+ | Custom MCP connectors (beta) |  |  |  |  |
+ | Canvas |  |  |  |  |
+-| Project folders |  | Up to 1,000 | Up to 1,000 |  |
++| Project folders | 2 | 100 | 100 |  |
+ | Image generation |  | Up to 40x free | Up to 40x free |  |
+ | Verified news |  |  |  |  |
