@@ -1,1 +1,6 @@
-{}
+{
+ "openai/chatgpt-pricing": {
+  "first_seen": "2026-12-07T08:24:29+00:00",
+  "sha256": "576fc39fcee8d539d7a870ebb549bc111212f0a16097f7bd6d853fb7d51c2933"
+ }
+}
