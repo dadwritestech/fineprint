@@ -8,6 +8,12 @@ For release notes on Claude Apps, see the Release notes for Claude Apps in the C
 
 For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` repository.
 
+### December 8, 2026
+
+- Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management.
+- Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization's security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than `limit` activities, so keep paging until `has_more` is `false`. See Activities copied to each organization.
+- We've launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access.
+
 ### December 4, 2026
 
 - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
@@ -199,6 +205,7 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 - We've launched Claude Sonnet 5.5 (`claude-sonnet-5-5`). It's available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. For its context window, output limits, and prices, see the Claude Sonnet 5.5 model page.
 - Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send `thinking: {"type": "between_tools"}` instead of `"disabled"`, at `high` effort or below. Forced tool use (`tool_choice` types `any` and `tool`) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier `computer_20251124` computer use tool isn't accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See What's new in Claude Sonnet 5.5 for each change and the Claude Sonnet 5.5 migration guide for before-and-after requests. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5.
 - Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren't affected. See Thinking blocks stay with the account that produced them.
+- The Compliance API Activity Feed now records a `system_actor` on memory activities from Anthropic's bulk migration off the legacy memory experience. The actor's `service` is `memory-migration`. These memory activities used to have a `user_actor` for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object.
 
 ### September 24, 2026
 
