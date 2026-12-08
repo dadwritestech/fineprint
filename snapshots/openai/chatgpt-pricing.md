@@ -1,14 +1,14 @@
 <!-- fineprint snapshot: openai/chatgpt-pricing | source: https://openai.com/chatgpt/pricing/ -->
 
-### Get 2× usage and fast mode
+### Dots are available on ChatGPT Business
 
-Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.
+Dots are always-on agents that understand your priorities and proactively move work forward.
 
 Get started
 
-### Get 2× usage and fast mode
+### Dots are available on ChatGPT Business
 
-Sign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.
+Dots are always-on agents that understand your priorities and proactively move work forward.
 
 Get started
 
@@ -20,7 +20,7 @@ See pricing for our individual, business, and enterprise plans.
 
 ### Free
 
-Intelligence for everyday tasks
+Best for trying out ChatGPT
 
 / month
 
@@ -39,7 +39,7 @@ Have an existing plan? See billing help Unlimited text chats subject to abuse gu
 
 ### Go
 
-Expanded access
+Best for longer conversations
 
 / month
 
@@ -57,7 +57,7 @@ This plan may include ads. Learn more Unlimited text chats subject to abuse guar
 
 ### Plus
 
-Do more with advanced intelligence
+Best for advanced work and productivity
 
 / month
 
@@ -81,7 +81,7 @@ Dots include extended usage for a limited time.
 
 ### Pro
 
-Maximize your productivity
+Best for research and coding
 
 From
 
@@ -135,6 +135,8 @@ Get Pro
 ###### Access on web, iOS, Android
 
 ### Models
+
+###### GPT-6.2 Sol
 
 ###### GPT-6.1 Sol
 
