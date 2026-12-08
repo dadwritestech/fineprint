@@ -1,18 +1,18 @@
 {
- "mistral/changelog": {
-  "first_seen": "2026-12-08T02:11:01+00:00",
-  "sha256": "82578d730648e2d6da7ea079df90c485e963f306f81bff61ef5494b2dba53c23"
+ "anthropic/api-release-notes": {
+  "first_seen": "2026-12-08T18:39:24+00:00",
+  "sha256": "d08abc245ba6a62c6cee7a41219065e588b0470d8a7fd52bcff68eb1b07d3ff1"
+ },
+ "anthropic/usage-policy": {
+  "first_seen": "2026-12-08T18:39:24+00:00",
+  "sha256": "f479745f474883b6b726c2879a2b8608a7109a5fcf065e2b45d1d7439c1d4b8b"
+ },
+ "mistral/models": {
+  "first_seen": "2026-12-08T18:39:24+00:00",
+  "sha256": "f0d2a0042a168ae8df47afead917ea06c57ce7ff61a2ec70c6b453274012b409"
  },
  "openai/chatgpt-pricing": {
-  "first_seen": "2026-12-08T02:11:01+00:00",
-  "sha256": "c2f6c1b260b897297bf24cce18c303c1246758316883a97ba620be9fa3b85ddd"
- },
- "perplexity/api-pricing": {
-  "first_seen": "2026-12-08T02:11:01+00:00",
-  "sha256": "781e7deb06a6220c56eb4bb7dfc7505a7e4c520fc897ac3c8efac2258dcc07e7"
- },
- "xai/models-pricing": {
-  "first_seen": "2026-12-08T02:11:01+00:00",
-  "sha256": "bb99429028721717545c5bcbefe9478f76d34494dd7cce466462c27912b7e332"
+  "first_seen": "2026-12-08T18:39:24+00:00",
+  "sha256": "46fc10ae7fcf17e4cc546592d41cfaaf6de0ccd85b93487da2df159bbee9f2b1"
  }
 }

@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Tue, 08 Dec 2026 02:15:23 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:43:44 +0000</lastBuildDate>
+<item><title>Mistral changelog: 52 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/ff497f6c03-mistral-changelog.html</link>
+<guid isPermaLink="false">ff497f6c03-mistral-changelog</guid><pubDate>Tue, 08 Dec 2026 02:11:01 +0000</pubDate>
+<category>mistral</category><category>changelog</category>
+<description>52 line(s) added, 0 removed. (+52/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/ff497f6c03-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
+<item><title>Perplexity api-pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/793bd849e4-perplexity-api-pricing.html</link>
+<guid isPermaLink="false">793bd849e4-perplexity-api-pricing</guid><pubDate>Tue, 08 Dec 2026 02:11:01 +0000</pubDate>
+<category>perplexity</category><category>pricing</category>
+<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/793bd849e4-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
+<item><title>xAI models-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/0440e06d69-xai-models-pricing.html</link>
+<guid isPermaLink="false">0440e06d69-xai-models-pricing</guid><pubDate>Tue, 08 Dec 2026 02:11:01 +0000</pubDate>
+<category>xai</category><category>pricing</category>
+<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/0440e06d69-xai-models-pricing.diff . Page: https://docs.x.ai/developers/models</description></item>
 <item><title>Mistral pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/0b09d621dd-mistral-pricing.html</link>
 <guid isPermaLink="false">0b09d621dd-mistral-pricing</guid><pubDate>Sat, 05 Dec 2026 20:36:27 +0000</pubDate>
 <category>mistral</category><category>pricing</category>
@@ -230,16 +242,4 @@
 <guid isPermaLink="false">ace7d70b39-mistral-pricing</guid><pubDate>Mon, 23 Nov 2026 23:58:21 +0000</pubDate>
 <category>mistral</category><category>pricing</category>
 <description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/ace7d70b39-mistral-pricing.diff . Page: https://mistral.ai/pricing</description></item>
-<item><title>Perplexity api-pricing: 2 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/ca86a09af8-perplexity-api-pricing.html</link>
-<guid isPermaLink="false">ca86a09af8-perplexity-api-pricing</guid><pubDate>Mon, 23 Nov 2026 23:58:21 +0000</pubDate>
-<category>perplexity</category><category>pricing</category>
-<description>2 line(s) added, 1 removed. (+2/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/ca86a09af8-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
-<item><title>Perplexity rate-limits: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/88d253c159-perplexity-rate-limits.html</link>
-<guid isPermaLink="false">88d253c159-perplexity-rate-limits</guid><pubDate>Mon, 23 Nov 2026 23:58:21 +0000</pubDate>
-<category>perplexity</category><category>limits</category>
-<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/88d253c159-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
-<item><title>Anthropic api-release-notes: 1 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/dc25df7759-anthropic-api-release-notes.html</link>
-<guid isPermaLink="false">dc25df7759-anthropic-api-release-notes</guid><pubDate>Sun, 22 Nov 2026 06:57:51 +0000</pubDate>
-<category>anthropic</category><category>changelog</category>
-<description>1 line(s) added, 0 removed. (+1/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/dc25df7759-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
 </channel></rss>
