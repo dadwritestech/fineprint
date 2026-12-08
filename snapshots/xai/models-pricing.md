@@ -124,7 +124,7 @@ Grok Voice API
 - Batch API
   - Not every model accepts Batch API requests. See Details on each model page.
 - Encrypted reasoning
-  - On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. See Encrypted reasoning content.
+  - On the Responses API, Grok reasoning models always return `reasoning.encrypted_content`, even when `include` does not list it. Non-reasoning models do not return `encrypted_content`. Even though `encrypted_content` is enabled by default, it is still recommended to explicitly add `reasoning.encrypted_content` to the `include` list. See Encrypted reasoning content.
 
 The knowledge cut-off date of Grok 4.7 is May 2026.
 
@@ -138,4 +138,4 @@ Some models have aliases to help users automatically migrate to the next version
 
 For most users, the aliased `<modelname>` or `<modelname>-latest` are recommended, as you would receive the latest features automatically.
 
-Last updated: November 26, 2026
+Last updated: December 7, 2026
