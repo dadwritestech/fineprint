@@ -1,6 +1,18 @@
 {
+ "mistral/changelog": {
+  "first_seen": "2026-12-08T02:11:01+00:00",
+  "sha256": "82578d730648e2d6da7ea079df90c485e963f306f81bff61ef5494b2dba53c23"
+ },
  "openai/chatgpt-pricing": {
-  "first_seen": "2026-12-07T08:24:29+00:00",
-  "sha256": "576fc39fcee8d539d7a870ebb549bc111212f0a16097f7bd6d853fb7d51c2933"
+  "first_seen": "2026-12-08T02:11:01+00:00",
+  "sha256": "c2f6c1b260b897297bf24cce18c303c1246758316883a97ba620be9fa3b85ddd"
+ },
+ "perplexity/api-pricing": {
+  "first_seen": "2026-12-08T02:11:01+00:00",
+  "sha256": "781e7deb06a6220c56eb4bb7dfc7505a7e4c520fc897ac3c8efac2258dcc07e7"
+ },
+ "xai/models-pricing": {
+  "first_seen": "2026-12-08T02:11:01+00:00",
+  "sha256": "bb99429028721717545c5bcbefe9478f76d34494dd7cce466462c27912b7e332"
  }
 }
