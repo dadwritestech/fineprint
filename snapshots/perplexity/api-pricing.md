@@ -46,7 +46,7 @@ Most tool costs are per invocation. `sandbox` is billed per started 20-minute bl
 
 Billing unit: Search API charges for each successful `POST /search` request, not for each query in the request. A successful request containing an array of up to five queries is one billing unit. Invalid requests, rate-limited requests, and upstream failures are not billed. A successful response is billed even when it returns no results. There are no additional token-based charges.
 
-Search API cost = successful requests ÷ 1,000 × the price per 1K requests.
+Search API cost = successful requests ÷ 1,000 × the price per 1K requests. The amount of page text set by `max_tokens_per_page` does not change the price.
 
 | Request | Billing units | Cost |
 |---|---|---|
