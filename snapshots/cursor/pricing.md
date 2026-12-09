@@ -56,19 +56,21 @@ Enterprise
 
 ## Need a custom plan?
 
+Contact Sales
+
 Talk to our sales team about custom rate limits, dedicated infrastructure, SSO, compliance requirements, and volume pricing for your organization.
 
 Contact Sales
 
-- Custom rate limits
+- ### Custom rate limits
   Tailored throughput for your workload.
-- Dedicated support
+- ### Dedicated support
   Named account team and onboarding.
-- SSO & SCIM
+- ### SSO & SCIM
   Bring your identity provider.
-- Data residency
+- ### Data residency
   Control where your data lives.
-- Volume pricing
+- ### Volume pricing
   Discounts at scale.
 
 FAQ
