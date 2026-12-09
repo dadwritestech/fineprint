@@ -1,0 +1,18 @@
+diff --git a/snapshots/anthropic/usage-policy.md b/snapshots/anthropic/usage-policy.md
+index b212583..27745f0 100644
+--- a/snapshots/anthropic/usage-policy.md
++++ b/snapshots/anthropic/usage-policy.md
+@@ -57,4 +57,13 @@ This includes using our products or services to:
+ This section does not prohibit security research, testing, or tool development conducted on systems you own or operate, with the authorization of the system owner, or within the scope of an authorized bug bounty program or vulnerability disclosure policy, provided the activity complies with applicable law. For work covered by our real-time cyber safeguards, users may apply for adjusted access through our Cyber Verification Program.
+ 
++### Do Not Develop Cryptographic Attacks
++
++This includes using our products or services to:
++
++- Develop novel or improved methods to break widely used cryptography deployed in real-world systems, including legacy or deprecated schemes
++- Develop novel or improved techniques for solving the mathematical problems that widely deployed cryptography relies on for its security
++
++This section does not prohibit learning about, teaching, or explaining published work, using or implementing cryptography, designing new cryptographic schemes, or unrelated mathematical research, provided these activities are not used for the purposes prohibited above.
++
+ ### Do Not Develop or Design Weapons
+ 

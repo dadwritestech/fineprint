@@ -1,0 +1,21 @@
+diff --git a/snapshots/mistral/models.md b/snapshots/mistral/models.md
+index d82ed48..023ce69 100644
+--- a/snapshots/mistral/models.md
++++ b/snapshots/mistral/models.md
+@@ -143,4 +143,10 @@ Mistral Next
+ A prototype model, designed to be brief and concise.
+ 
++Crashstral
++
++### Crashstral
++
++Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes. It produces node displacement, von Mises stress and plastic strain predictions to help engineers explore and compare vehicle designs faster. Crashtral complements validated simulation and physical testing; it is not intended for certification or homologation.
++
+ Timestral
+ 
+@@ -333,4 +339,5 @@ Older models that have been deprecated or retired.
+ | OCR | 25.03 | mistral-ocr-2503 | Dec 2, 2025 | Dec 31, 2025 | OCR 4.1 |
+ | Mistral Small 2.0 | 24.09 | mistral-small-2409 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
++| Codestral 25.01 | 25.01 | codestral-2501 | Nov 6, 2025 | Nov 30, 2025 | Codestral |
+ | Mistral Small 3.0 | 25.01 | mistral-small-2501 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
+ | Mistral Small 3.1 | 25.03 | mistral-small-2503 | Nov 6, 2025 | Nov 30, 2025 | Mistral Small 4 |
