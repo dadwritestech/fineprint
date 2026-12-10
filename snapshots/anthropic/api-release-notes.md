@@ -8,6 +8,24 @@ For release notes on Claude Apps, see the Release notes for Claude Apps in the C
 
 For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` repository.
 
+### December 10, 2026
+
+- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags.
+- The API emits `anthropic.messages.create` spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests' prompts and replies. To turn off these spans for a batch, send its create request with a `traceparent` header with the sampled flag off.
+
+### December 9, 2026
+
+- We've added permission policies to custom tools in Claude Managed Agents. Use `auto` to have the server check each call or `always_ask` to approve each one yourself. In your application, run only the calls that are allowed. API responses now show `always_allow` on custom tools with no policy, so update `ant` before your next `ant apply`. See Custom tools.
+- You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.
+- We've launched async tools on the Messages API. Your application can now answer a slow tool call right away with a `tool_result` block whose `status` is `"running"`. Claude keeps working, and you send the tool's result when it's ready. Declare the new wait tool in `tools`, and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its `capabilities.async_tools.supported` value from the Models API. To get the types, update to the latest version of the SDK.
+- A Compliance Access Key with the `read:compliance_org_data` scope can now read your organization's connectors and connector requests through the Admin API's Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.
+- The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).
+- We've launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set `async_tools` to `{"type": "enabled"}` when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.
+- API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the `ant` CLI as an admin, or use a service account's `org:admin` token. With a sign-in or a token, leave `ANTHROPIC_API_KEY` unset. See Admin API and CLI.
+- Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.
+- You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent's running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
+- We've added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
+
 ### December 8, 2026
 
 - Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management.
@@ -20,6 +38,7 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 
 ### December 3, 2026
 
+- The Compliance API's remote session list can now return only the sessions with activity since a given time: use `order_by=updated_at` with `updated_at.gte` or `updated_at.gt`. See Poll for sessions with new activity.
 - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address `anthropics/anthropic`.
 
 ### December 1, 2026
