@@ -2,6 +2,8 @@
 
 #### Key Information
 
+Get started
+
 # Models
 
 View as Markdown
@@ -82,29 +84,13 @@ Read docsTry in playground
 
 Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For everything else, including code, use Grok 4.7. It is the most capable model we've built.
 
-Use case
-
-Model
-
-Code
-
-Grok 4.7
-
-Chat
-
-Grok 4.7
-
-Images
-
-Image 2.0
-
-Videos
-
-Video 1.5
-
-Voice
-
-Grok Voice API
+| Use case | Model |
+|---|---|
+| Code | Grok 4.7 |
+| Chat | Grok 4.7 |
+| Images | Image 2.0 |
+| Videos | Video 1.5 |
+| Voice | Grok Voice API |
 
 ## Additional information regarding models
 
@@ -137,5 +123,3 @@ Some models have aliases to help users automatically migrate to the next version
 - `<modelname>-<date>` refers directly to a specific model release. This will not be updated and is for workflows that demand consistency.
 
 For most users, the aliased `<modelname>` or `<modelname>-latest` are recommended, as you would receive the latest features automatically.
-
-Last updated: December 7, 2026
