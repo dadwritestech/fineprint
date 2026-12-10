@@ -15995,5 +15995,22 @@
   "added": 9,
   "removed": 8,
   "diff": "diffs/de30fd49bc-openai-chatgpt-pricing.diff"
+ },
+ {
+  "id": "d624481b62-cursor-pricing",
+  "v": 2,
+  "date": "2026-12-09T11:34:35Z",
+  "sha": "d624481b628e89c5d8ae6bf7c15e08ea5affd8b6",
+  "page": "cursor/pricing",
+  "vendor": "cursor",
+  "slug": "pricing",
+  "kind": "pricing",
+  "url": "https://cursor.com/pricing",
+  "summary": "6 line(s) added, 5 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 6,
+  "removed": 5,
+  "diff": "diffs/d624481b62-cursor-pricing.diff"
  }
 ]

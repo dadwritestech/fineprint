@@ -1,0 +1,29 @@
+diff --git a/snapshots/cursor/pricing.md b/snapshots/cursor/pricing.md
+index 0e82443..5e3c81b 100644
+--- a/snapshots/cursor/pricing.md
++++ b/snapshots/cursor/pricing.md
+@@ -57,17 +57,19 @@ Enterprise
+ ## Need a custom plan?
+ 
++Contact Sales
++
+ Talk to our sales team about custom rate limits, dedicated infrastructure, SSO, compliance requirements, and volume pricing for your organization.
+ 
+ Contact Sales
+ 
+-- Custom rate limits
++- ### Custom rate limits
+   Tailored throughput for your workload.
+-- Dedicated support
++- ### Dedicated support
+   Named account team and onboarding.
+-- SSO & SCIM
++- ### SSO & SCIM
+   Bring your identity provider.
+-- Data residency
++- ### Data residency
+   Control where your data lives.
+-- Volume pricing
++- ### Volume pricing
+   Discounts at scale.
+ 
