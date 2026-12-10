@@ -1,22 +1,30 @@
 {
  "anthropic/api-pricing": {
-  "first_seen": "2026-12-10T03:13:12+00:00",
-  "sha256": "dcc4c1ec6affccf7c06938c08ea3b26ef20118a4155810385e697215d2a126a5"
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "c3eb472a84fad715b15fc8ad0e1940f2b1f0cc755621e851f431801537a0781c"
  },
  "anthropic/api-release-notes": {
-  "first_seen": "2026-12-10T03:13:12+00:00",
-  "sha256": "dc5dc52bd591f6726e7e624288db279d4b59d32dfd57f88a99c19d2b9a63921d"
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "9e30bda7bf645a25346f5c7d74f13b135eb28516e02104166636dcebe6c49c4a"
  },
- "mistral/pricing": {
-  "first_seen": "2026-12-10T03:13:12+00:00",
-  "sha256": "c847495d0ac8a8d51320a927e526ca2a25d21e0a9ec44bd30bec3809121ac068"
+ "anthropic/pricing": {
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "6d069c16381904b9f71fc1135f995a0856acc4f3daf50e7a66dc782dd97a46f1"
+ },
+ "anthropic/privacy": {
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "40ffaf365016c8cadcd4ae4a17ccc9a15ecc3b60208f96ce353305fc1136c146"
+ },
+ "mistral/models": {
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "e3c2326173b67c20a4e85f33e9c2c991116c03f7008534200f76a3f9efeedd2f"
  },
  "openai/chatgpt-pricing": {
-  "first_seen": "2026-12-10T03:13:12+00:00",
-  "sha256": "a266cb7ab6b37b45802cbbf7e3914684c80d53d7d72aff1d28e2fda8fd36dae4"
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "2e7e888902816be201fc4b8b6fa583ed12e1c4d4fe8cb9fca48f47a3b903b0b3"
  },
- "xai/models-pricing": {
-  "first_seen": "2026-12-10T03:13:12+00:00",
-  "sha256": "c4159c9af0de9cb9d96079e32b080628bc4c31b634f26394b0173580bb6eb701"
+ "openai/deprecations": {
+  "first_seen": "2026-12-10T22:56:07+00:00",
+  "sha256": "e81ce25a9addc6bf24842772548166181abe8c53a997556aed1aa2decc5eeb79"
  }
 }

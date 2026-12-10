@@ -1,0 +1,47 @@
+diff --git a/snapshots/mistral/pricing.md b/snapshots/mistral/pricing.md
+index 9bece9c..ac57dde 100644
+--- a/snapshots/mistral/pricing.md
++++ b/snapshots/mistral/pricing.md
+@@ -20,6 +20,4 @@ Popular
+ Pro
+ 
+-Education plan
+-
+ Full access to Vibe for all-day coding and long-running tasks.
+ 
+@@ -32,6 +30,4 @@ Excluding taxes
+ Including taxes
+ 
+-I'm a student
+-
+ - More access and usage.
+ - More messages and web searches.
+@@ -42,11 +38,4 @@ I'm a student
+ - Chat and email support.
+ 
+-- More access and usage.
+-- More messages and web searches.
+-- Get more complex tasks done.
+-- All-day coding in the CLI, IDE, or on web.
+-- More image generations.
+-- Chat and email support.
+-
+ Get Pro
+ 
+@@ -90,4 +79,10 @@ Private deployments powered by custom models, UI, and tools.
+ Contact Sales
+ 
++## API Pricing
++
++Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
++
++View API pricing
++
+ |  | FreeStart Free | ProGet Pro | TeamGet Team | EnterpriseContact Sales |
+ |---|---|---|---|---|
+@@ -152,5 +147,3 @@ Pro has higher ceilings compared to Free (e.g. up to 40x more image generations)
+ Yes, you can self-host our models anywhere. Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and production use.
+ 
+-Verified students can get Mistral Pro for $5.99 / month (normally $14.99).
+-
+ Yes, the Mistral Enterprise plan includes custom SLAs, dedicated support, and private deployments. Contact us for more details.

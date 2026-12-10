@@ -16012,5 +16012,39 @@
   "added": 6,
   "removed": 5,
   "diff": "diffs/d624481b62-cursor-pricing.diff"
+ },
+ {
+  "id": "3c3ea2f290-mistral-pricing",
+  "v": 2,
+  "date": "2026-12-10T03:13:12Z",
+  "sha": "3c3ea2f290500505c6415ab61aa1f0f16060223d",
+  "page": "mistral/pricing",
+  "vendor": "mistral",
+  "slug": "pricing",
+  "kind": "pricing",
+  "url": "https://mistral.ai/pricing",
+  "summary": "3 line(s) added, 9 removed (around \"API Pricing\").",
+  "minor": false,
+  "by": "fallback",
+  "added": 3,
+  "removed": 9,
+  "diff": "diffs/3c3ea2f290-mistral-pricing.diff"
+ },
+ {
+  "id": "890d7737a2-xai-models-pricing",
+  "v": 2,
+  "date": "2026-12-10T03:13:12Z",
+  "sha": "890d7737a23c1ffe0d86f56780211cf5e342fa8c",
+  "page": "xai/models-pricing",
+  "vendor": "xai",
+  "slug": "models-pricing",
+  "kind": "pricing",
+  "url": "https://docs.x.ai/developers/models",
+  "summary": "8 line(s) added, 13 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 8,
+  "removed": 13,
+  "diff": "diffs/890d7737a2-xai-models-pricing.diff"
  }
 ]
