@@ -228,10 +228,6 @@ Voxtral Small
 
 Our first model with audio input capabilities for instruct use cases.
 
-## Code models
-
-Specialized models for code generation, completion, and software engineering agents.
-
 ## Embedding models
 
 Models that turn text or code into vectors for retrieval and similarity search.
