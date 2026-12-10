@@ -1,17 +1,5 @@
 <!-- fineprint snapshot: openai/chatgpt-pricing | source: https://openai.com/chatgpt/pricing/ -->
 
-### Dots are available on ChatGPT Business
-
-Dots are always-on agents that understand your priorities and proactively move work forward.
-
-Get started
-
-### Dots are available on ChatGPT Business
-
-Dots are always-on agents that understand your priorities and proactively move work forward.
-
-Get started
-
 ChatGPT
 
 # Pricing
@@ -20,7 +8,7 @@ See pricing for our individual, business, and enterprise plans.
 
 ### Free
 
-Best for trying out ChatGPT
+Intelligence for everyday tasks
 
 / month
 
@@ -39,7 +27,7 @@ Have an existing plan? See billing help Unlimited text chats subject to abuse gu
 
 ### Go
 
-Best for longer conversations
+Expanded access
 
 / month
 
@@ -57,7 +45,7 @@ This plan may include ads. Learn more Unlimited text chats subject to abuse guar
 
 ### Plus
 
-Best for advanced work and productivity
+Do more with advanced intelligence
 
 / month
 
@@ -81,7 +69,7 @@ Dots include extended usage for a limited time.
 
 ### Pro
 
-Best for research and coding
+Maximize your productivity
 
 From
 
