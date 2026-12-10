@@ -19,8 +19,6 @@ Popular
 
 Pro
 
-Education plan
-
 Full access to Vibe for all-day coding and long-running tasks.
 
 $14.99
@@ -31,21 +29,12 @@ Excluding taxes
 
 Including taxes
 
-I'm a student
-
 - More access and usage.
 - More messages and web searches.
 - Faster responses.
 - All-day coding in the CLI, IDE, or on web.
 - Generate spreadsheets and slides.
 - Better image generation and editing.
-- Chat and email support.
-
-- More access and usage.
-- More messages and web searches.
-- Get more complex tasks done.
-- All-day coding in the CLI, IDE, or on web.
-- More image generations.
 - Chat and email support.
 
 Get Pro
@@ -88,6 +77,12 @@ Private deployments powered by custom models, UI, and tools.
 - White label.
 
 Contact Sales
+
+## API Pricing
+
+Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
+
+View API pricing
 
 |  | FreeStart Free | ProGet Pro | TeamGet Team | EnterpriseContact Sales |
 |---|---|---|---|---|
@@ -150,7 +145,5 @@ The Free plan is ideal for getting started with the Vibe or Studio. Mistral Pro 
 Pro has higher ceilings compared to Free (e.g. up to 40x more image generations). Team and Enterprise plans have even higher allowances on certain features. For example, Flash answers: 200 / day on Team vs. 150 / day on Pro.
 
 Yes, you can self-host our models anywhere. Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and production use.
-
-Verified students can get Mistral Pro for $5.99 / month (normally $14.99).
 
 Yes, the Mistral Enterprise plan includes custom SLAs, dedicated support, and private deployments. Contact us for more details.
