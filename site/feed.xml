@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Thu, 10 Dec 2026 23:00:29 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:20:46 +0000</lastBuildDate>
+<item><title>Anthropic api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/f390c4cd3e-anthropic-api-pricing.html</link>
+<guid isPermaLink="false">f390c4cd3e-anthropic-api-pricing</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
+<category>anthropic</category><category>pricing</category>
+<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/f390c4cd3e-anthropic-api-pricing.diff . Page: https://platform.claude.com/docs/en/about-claude/pricing</description></item>
+<item><title>Anthropic api-release-notes: 15 line(s) added, 0 removed (around &quot;December 10, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/0e86e5088f-anthropic-api-release-notes.html</link>
+<guid isPermaLink="false">0e86e5088f-anthropic-api-release-notes</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
+<category>anthropic</category><category>changelog</category>
+<description>15 line(s) added, 0 removed (around &quot;December 10, 2026&quot;). (+15/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/0e86e5088f-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
+<item><title>Anthropic privacy: 5 line(s) added, 5 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/d42381588d-anthropic-privacy.html</link>
+<guid isPermaLink="false">d42381588d-anthropic-privacy</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
+<category>anthropic</category><category>privacy</category>
+<description>5 line(s) added, 5 removed. (+5/-5 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/d42381588d-anthropic-privacy.diff . Page: https://www.anthropic.com/legal/privacy</description></item>
+<item><title>Mistral models: 0 line(s) added, 2 removed (around &quot;Code models&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/4f355d4a47-mistral-models.html</link>
+<guid isPermaLink="false">4f355d4a47-mistral-models</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
+<category>mistral</category><category>deprecations</category>
+<description>0 line(s) added, 2 removed (around &quot;Code models&quot;). (+0/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/4f355d4a47-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
+<item><title>OpenAI chatgpt-pricing: 4 line(s) added, 10 removed (around &quot;Dots are available on ChatGPT Business&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/6d0e1ad403-openai-chatgpt-pricing.html</link>
+<guid isPermaLink="false">6d0e1ad403-openai-chatgpt-pricing</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>4 line(s) added, 10 removed (around &quot;Dots are available on ChatGPT Business&quot;). (+4/-10 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/6d0e1ad403-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
 <item><title>Mistral pricing: 3 line(s) added, 9 removed (around &quot;API Pricing&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/3c3ea2f290-mistral-pricing.html</link>
 <guid isPermaLink="false">3c3ea2f290-mistral-pricing</guid><pubDate>Thu, 10 Dec 2026 03:13:12 +0000</pubDate>
 <category>mistral</category><category>pricing</category>
@@ -222,24 +242,4 @@
 <guid isPermaLink="false">33d489130e-mistral-models</guid><pubDate>Wed, 25 Nov 2026 17:00:43 +0000</pubDate>
 <category>mistral</category><category>deprecations</category>
 <description>48 line(s) added, 30 removed (around &quot;Voxtral Mini TTS 3&quot;). (+48/-30 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/33d489130e-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
-<item><title>Anthropic api-pricing: 7 line(s) added, 8 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/7d92fd85df-anthropic-api-pricing.html</link>
-<guid isPermaLink="false">7d92fd85df-anthropic-api-pricing</guid><pubDate>Wed, 25 Nov 2026 08:43:53 +0000</pubDate>
-<category>anthropic</category><category>pricing</category>
-<description>7 line(s) added, 8 removed. (+7/-8 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7d92fd85df-anthropic-api-pricing.diff . Page: https://platform.claude.com/docs/en/about-claude/pricing</description></item>
-<item><title>Anthropic api-release-notes: 28 line(s) added, 0 removed (around &quot;November 20, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/67c5b77942-anthropic-api-release-notes.html</link>
-<guid isPermaLink="false">67c5b77942-anthropic-api-release-notes</guid><pubDate>Wed, 25 Nov 2026 08:43:53 +0000</pubDate>
-<category>anthropic</category><category>changelog</category>
-<description>28 line(s) added, 0 removed (around &quot;November 20, 2026&quot;). (+28/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/67c5b77942-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
-<item><title>Anthropic model-deprecations: 4 line(s) added, 5 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/c63c1b7ec9-anthropic-model-deprecations.html</link>
-<guid isPermaLink="false">c63c1b7ec9-anthropic-model-deprecations</guid><pubDate>Wed, 25 Nov 2026 08:43:53 +0000</pubDate>
-<category>anthropic</category><category>deprecations</category>
-<description>4 line(s) added, 5 removed. (+4/-5 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/c63c1b7ec9-anthropic-model-deprecations.diff . Page: https://platform.claude.com/docs/en/about-claude/model-deprecations</description></item>
-<item><title>Anthropic rate-limits: 3 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/937086c6fb-anthropic-rate-limits.html</link>
-<guid isPermaLink="false">937086c6fb-anthropic-rate-limits</guid><pubDate>Wed, 25 Nov 2026 08:43:53 +0000</pubDate>
-<category>anthropic</category><category>limits</category>
-<description>3 line(s) added, 2 removed. (+3/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/937086c6fb-anthropic-rate-limits.diff . Page: https://platform.claude.com/docs/en/api/rate-limits</description></item>
-<item><title>OpenAI deprecations: 6 line(s) added, 6 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/d9d782fbb5-openai-deprecations.html</link>
-<guid isPermaLink="false">d9d782fbb5-openai-deprecations</guid><pubDate>Wed, 25 Nov 2026 08:43:53 +0000</pubDate>
-<category>openai</category><category>deprecations</category>
-<description>6 line(s) added, 6 removed. (+6/-6 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/d9d782fbb5-openai-deprecations.diff . Page: https://developers.openai.com/api/docs/deprecations</description></item>
 </channel></rss>

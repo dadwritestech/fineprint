@@ -1,0 +1,13 @@
+diff --git a/snapshots/mistral/models.md b/snapshots/mistral/models.md
+index 023ce69..35d98be 100644
+--- a/snapshots/mistral/models.md
++++ b/snapshots/mistral/models.md
+@@ -229,8 +229,4 @@ Voxtral Small
+ Our first model with audio input capabilities for instruct use cases.
+ 
+-## Code models
+-
+-Specialized models for code generation, completion, and software engineering agents.
+-
+ ## Embedding models
+ 
