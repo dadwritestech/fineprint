@@ -11,16 +11,14 @@ Standard
 |  | Prompt caching |  |  |  |  |
 |---|---|---|---|---|---|
 | Model | Input | Output | Cached input | 30m write | 12h write |
-| gpt-6.2-astra | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
+| gpt-6.3-astra | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
 | gpt-6.2-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |
-| gpt-6-astra | $10.00 | $50.00 | $1.00 | $12.50 | $25.00 |
-| gpt-6.1-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |
+| gpt-6.1-terra | $1.00 | $5.00 | $0.05 | $1.25 | $2.50 |
+| gpt-6-luna | $0.10 | $0.50 | $0.01 | $0.125 | $0.25 |
 
-For GPT‑6.2 Astra, GPT‑6.2 Sol, GPT‑6.1 Terra, and GPT‑6 Luna, model token rates for eligible background requests are 30% below Standard for the 2‑hour completion window and 40% below Standard for the 8‑hour completion window.
+For GPT‑6.3 Astra, GPT‑6.2 Astra, GPT‑6.2 Sol, GPT‑6.1 Terra, and GPT‑6 Luna, model token rates for eligible background requests are 30% below Standard for the 2‑hour completion window and 40% below Standard for the 8‑hour completion window.
 
-Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. FedRAMP endpoints are also charged a 10% uplift. Priority processing was renamed Fast mode on July 30, 2026.
-
-Requests processed with Private Inference incur a 40% uplift on the model's standard token rates. For access, contact your OpenAI account team.
+Regional processing (data residency) adds 10% for models released on or after March 5, 2026. FedRAMP adds 10%. For GPT‑6.3 Astra, the total premium is 10% when both apply. Private Inference (alpha) adds 40% to standard token rates and uses confidential computing to help protect prompts and responses during processing.
 
 Prices per 1M tokens unless noted.
 
@@ -37,6 +35,8 @@ Standard
 
 For image generation cost estimates, use the calculator in the image generation guide.
 
+OpenAI bills image generation API usage separately from your ChatGPT subscription. Check whether you can claim API credits.
+
 | Model | Active rate | Standby rate |
 |---|---|---|
 | gpt-live-1.1 | $0.05 / minute | $0.02 / minute |
@@ -52,10 +52,18 @@ GPT-Live bills voice sessions per second.
 | Text | $0.60 | $2.40 | $0.06 |  |
 | Image | $0.80 | - | $0.08 |  |
 
-| Model | Use case | Input | Output | Estimated cost |
+| Model | Details | Input | Output | Estimated cost |
 |---|---|---|---|---|
 | gpt-realtime-translate | Live translation | - | - | $0.034 / minute |
 | gpt-live-transcribe | Live transcription | - | - | $0.017 / minute |
+| gpt-audio-1.5 | Audio | $32.00 | $64.00 | - |
+| Text | $2.50 | $10.00 | - |  |
+
+| Model | Modality | Input | Cached input |
+|---|---|---|---|
+| gpt-6.3-astra | Audio | $8.00 | $0.40 |
+
+Audio understanding uses about 600 tokens of context per minute. OpenAI bills 20 input tokens per second, or 1,200 per minute. This count already includes the 2× audio multiplier. Prices are per 1M tokens at the Standard rate for short context.
 
 Speed
 
@@ -71,14 +79,11 @@ Standard
 | CyberTrusted Access: Daybreak | gpt-6-cyber | $20.00 | $100.00 | $2.00 | $25.00 | $50.00 |
 | Life SciencesTrusted Access: Rosalind | gpt-6-rosalind | $10.00 | $50.00 | $1.00 | $12.50 | $25.00 |
 | Legal model configurations | gpt-6.2-astra-law | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
-| gpt-6-astra-law | $10.00 | $50.00 | $1.00 | - | - |  |
-| Healthcare model configurations | gpt-6.2-astra-healthcare | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
-| gpt-6.2-sol-healthcare | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |  |
-| gpt-6-astra-healthcare | $10.00 | $50.00 | $1.00 | - | - |  |
-| gpt-6.1-sol-healthcare | $2.00 | $10.00 | $0.10 | - | - |  |
+| Healthcare model configurations | gpt-6.3-astra-healthcare | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
+| gpt-6.2-astra-healthcare | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |  |
 | ChatGPT | chat-latest | $5.00 | $30.00 | $0.50 | - | - |
 
-GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, GPT-6.2 Astra Healthcare, GPT-6.2 Sol Healthcare, GPT-6 Astra Healthcare, and GPT-6.1 Sol Healthcare promotional pricing is available at least through December 31, 2026.  Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. For standalone FedRAMP endpoints, GPT-6 Rosalind rates are 10% above the corresponding global rates.
+For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.  Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. For standalone FedRAMP endpoints, GPT-6 Rosalind rates are 10% above the corresponding global rates.
 
 | Tool | Details | Pricing |
 |---|---|---|
@@ -86,6 +91,7 @@ GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, GPT-6.2 Astra Health
 | Web search preview (reasoning models) | $10.00 / 1k calls + Search content tokens billed at model rates. |  |
 | Web search preview (other models) | $25.00 / 1k calls + Search content tokens are free. |  |
 | Containers | Hosted Shell and Code Interpreter | 1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per 20-minute session per container |
+| Video understanding | Frames and audio | Model input rates No additional fee per call |
 | File search | Storage | $0.10 / GB per day 1 GB free |
 | Tool call | $2.50 / 1k calls |  |
 | Agent Kit | ChatKit file and image upload storage | $0.10 / GB-day 1 GB free |
@@ -94,11 +100,14 @@ Tokens used for built-in tools are billed at the chosen model's per-token rates.
 
 Web search content tokens are tokens retrieved from the search index and fed to the model alongside your prompt to generate an answer. For `gpt-4o-mini` and `gpt-4.1-mini` with the non-preview web search tool, search content tokens are billed as a fixed block of 8,000 input tokens per call.
 
+For video understanding, you pay for the frames and audio the model processes. To estimate the cost, use the number and resolution of the frames and the duration of the audio. Count repeated reads of the same segment.
+
 File search tool call pricing applies to the Responses API only. Container pricing includes Hosted Shell and Code Interpreter. Eligible container sessions will be billed by the minute, with a 5-minute minimum per session.
 
-OpenAI models on Amazon Bedrock and Microsoft Azure are billed through those services.
+OpenAI models on Amazon Bedrock, Google Cloud Vertex AI, and Microsoft Azure are billed through those services.
 
 - Amazon Bedrock pricing
+- Google Vertex pricing
 - Microsoft Azure pricing
 
 Prices per 1M tokens.
