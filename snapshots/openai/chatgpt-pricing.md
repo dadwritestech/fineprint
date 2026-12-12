@@ -53,7 +53,7 @@ Get Plus
 
 Everything in Go and:
 
-- Advanced reasoning models with GPT-6.2
+- Advanced reasoning models with GPT-6.3
 - Dots, your proactive assistant
 - Expanded messages and uploads
 - More complex and accurate image creation
@@ -124,9 +124,15 @@ Get Pro
 
 ### Models
 
+###### GPT-6.3 Astra
+
+###### GPT-6.2 Astra
+
 ###### GPT-6.2 Sol
 
 ###### GPT-6.1 Sol
+
+###### GPT-6.1 Terra
 
 ###### GPT-6 Astra
 
@@ -160,6 +166,8 @@ Get Pro
 
 ### Features
 
+###### ChatGPT Work
+
 ###### Codex
 
 ###### Dots
@@ -181,6 +189,8 @@ Get Pro
 ###### Memory
 
 ###### Search
+
+###### Canvas
 
 ###### Code edits on macOS
 
@@ -234,7 +244,7 @@ Get Pro
 
 Get Free
 
-*Usage must be reasonable and comply with our policies. Usage refers to Chat limits.
+*Usage must be reasonable and comply with our policies
 
 **Enterprise and Business can purchase credits for more access
 
