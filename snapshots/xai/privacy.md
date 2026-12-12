@@ -2,7 +2,7 @@
 
 Privacy
 
-Last Updated: October 27, 2026 (previous version)
+Last Updated: December 11, 2026 (previous version)
 
 At SpaceX Super Intelligence LLC ("SpaceXSI", "our", "us" or "we"), we value your privacy and are committed to being fair, accountable, and transparent in how we handle your personal information. Our Privacy Policy outlines how we collect, use, and disclose your personal information when you use our websites and applications (the Grok mobile app (iOS or Android) or the Grok.com website), and other SpaceXSI services (our "Service"). It also describes your privacy rights.
 
@@ -42,7 +42,7 @@ We may collect personal information from you and about you. Some examples of the
 - Technical Data: Technical data includes information such as your IP address, device type, country from which you access, analytics information, browser type and version, browser plug-in types and versions, and operating system. This may also include information about your use of the Service and how you interact with the Service, including the types of content you view or engage with, the features you use, pages you view and your Grok conversation history.
   - How we may collect it: Automatically when you use or interact with the Service, including through analytics tools.
   - How we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research; to communicate with you; to ensure the security and integrity of our Service; for legal purposes.
-  - How we may disclose it: To our contracted service providers; in connection with business transfers, for legal purposes; and to our related companies.
+  - How we may disclose it: To our contracted service providers; in connection with business transfers, for legal purposes; to our related companies; and to Anysphere, Inc. ("Anysphere") as described in section 4.
 - Location data: We may determine the general area from which your device accesses our Services based on information like its IP address. Also, you may choose to provide more precise location information, such as your address, your device's GPS location, or location information from third-party services that you use. We obtain your consent prior to collecting precise location information.
   - How we may collect it: Directly from you or from third-party services that you use.
   - How we may use it: To provide, analyze, and maintain our Service; to provide support and assistance in relation to our Service; to develop and improve our Service and to conduct research; to communicate with you; to ensure the security and integrity of our Service; for legal purposes.
@@ -60,6 +60,8 @@ We may collect personal information from you and about you. Some examples of the
 - Deliver relevant content and targeted advertising;
 - Monitor, evaluate and optimize the use and operation of our Site and applications; and
 - Analyze traffic on our sites and on third-party sites.
+
+If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, as described in section 4.
 
 For details about our use of cookies, please read our Cookie Policy.
 
@@ -84,6 +86,7 @@ We may disclose your personal information to others. Below, you will find exampl
 - In connection with business transfers: In connection with or during negotiation of any merger, financing, acquisition, bankruptcy, dissolution, transaction, or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets to another company. If required by applicable laws, we will use reasonable efforts to notify you of any transfer of personal information to an unaffiliated third-party.
 - For legal purposes: To (i) comply with laws or to respond to lawful requests and legal process, (ii) protect the rights and property of SpaceXSI and our agents, customers, and others, including to enforce our agreements, policies, and terms of service, (iii) to protect against legal liability, or (iv) to protect the personal safety of SpaceXSI, its customers, or any person.
 - To our related companies: To our related companies to the extent such sharing is necessary to fulfill a request you have submitted via our Service or for customer management, customer support, technical operations, or the purposes described above.
+- To Anysphere: If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, which operates the app's sign-in on cursor.com, so that we and Anysphere can measure which visits and ads lead to Grok Bot downloads and sign-ins to the app. Depending on where you are located, these cookies are on only after you accept them, or are on until you turn them off. You can turn them off at any time in your cookie settings (see our Cookie Policy), and we then stop sharing the identifier in this way. We also do not share the identifier in this way if your browser sends a "Do Not Track" or Global Privacy Control signal (see section 9). Anysphere's privacy policy applies to its handling of the identifier. To ask about, access, or delete this information, you can contact us as described in section 12 or contact Anysphere as described in its privacy policy.
 - To third-parties with which you interact or share information: Certain features may allow you to share information with third-parties, such as through the X platform. Information you share with third-parties is governed by that third-party's terms and policies.
 
 We retain your personal information where we have an ongoing legitimate business need to do so. In certain circumstances, we will retain your information for legal reasons after our contractual relationship has ended. The specific retention periods depend on the nature of the information and why it is collected and processed and the nature of the legal requirement. For example, we may retain your personal information:
@@ -92,6 +95,8 @@ We retain your personal information where we have an ongoing legitimate business
 - To address and resolve requests and complaints (e.g., if there is an ongoing complaint about you);
 - To protect the safety, security, and integrity of our business and the Service, as well as to protect our rights and property and those of others (e.g., if we detect misuse of our Service or otherwise detect unusual activity on your account or in your interactions with us); and
 - For litigation, regulatory or other legal matters (e.g., we would retain your information if there was an ongoing legal claim and the information was relevant to the claim).
+
+Where a visitor identifier is shared with Anysphere as described in section 4, Anysphere may keep it in a cookie on cursor.com for up to 7 days. If you sign in to the Grok Bot desktop app in that time, Anysphere may record the identifier against the account you sign in with; Anysphere's privacy policy applies to how long it keeps that record. Turning the advertising or analytics cookies off on grok.com stops further sharing as described in section 4. It does not remove an identifier that has already been shared: the cookie on cursor.com remains for up to 7 days, Anysphere may still record the identifier if you sign in to the app in that time, and a record that has already been made is not removed. To stop Anysphere using the identifier on cursor.com, turn off Performance or Targeting cookies there, or have your browser send a "Do Not Track" or Global Privacy Control signal.
 
 The length of time we retain data may depend on the features or settings you use. For example, when Private Chat is turned on, conversations will not appear in your conversation history and your conversations will be deleted from SpaceXSI systems within 30 days unless it is necessary that they be kept longer for legal, compliance, or safety purposes. Further, if you choose to delete any or all of your conversations or if you choose to delete your account, we will delete the data within 30 days unless it is necessary to retain the data for legal, compliance, or safety purposes.
 
@@ -121,7 +126,7 @@ Appeals: If we refuse to take action on a request within a reasonable period of 
 
 For more information on your rights with respect to data we use to train our models, please read our Consumer FAQs.
 
-Do Not Track: Please note that because the effect of "Do Not Track" signals remains unclear, and because there continues to be no consistent industry understanding of how to respond to such a signal, we do not alter our privacy practices when we detect a "Do Not Track" signal from your browser.
+Do Not Track and Global Privacy Control: Please note that because the effect of "Do Not Track" signals remains unclear, and because there continues to be no consistent industry understanding of how to respond to such a signal, we do not commit to changing our privacy practices in general when we detect a "Do Not Track" signal from your browser. When your browser sends a "Do Not Track" or Global Privacy Control signal, we do not share your visitor identifier with Anysphere in the way described in section 4.
 
 We may update our Privacy Policy from time to time. When we do, we will publish an updated version and effective date on this page, unless another type of notice is required by applicable law. If you use the Service after any changes to the Privacy Policy have been posted, all of the changes made will apply to your use of the Service.
 
