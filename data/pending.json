@@ -1,14 +1,30 @@
 {
+ "anthropic/api-release-notes": {
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "a31fe61b98b1801a49cf59881ab785a0bcb02af4ad11007cfe0cfefa7e3f8818"
+ },
  "anthropic/pricing": {
-  "first_seen": "2026-12-11T15:16:26+00:00",
-  "sha256": "f893a7b4a7880c0eccf3cff990e03b214d259df6815e5813135eb6d07df26505"
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "6d069c16381904b9f71fc1135f995a0856acc4f3daf50e7a66dc782dd97a46f1"
+ },
+ "openai/api-pricing": {
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "e6c9d9ce4bd211b84b6e31f1187d9a07872747ed6bb3610fa89b5d3fa669d3c2"
+ },
+ "openai/chatgpt-pricing": {
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "5d91c85536beba35bd6c1da49e5e67cc349b7e604572609b8dfc99ab4a41b07d"
  },
  "openai/deprecations": {
-  "first_seen": "2026-12-11T15:16:26+00:00",
-  "sha256": "2b97391ea4e0216cb602d6b2923f595516574e706148ef8c43eab13627c2e1bc"
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "2658995aff7add6d2413e9bb06a9dcddcd0752a612cd7c45a864e29116d2164c"
  },
  "openai/rate-limits": {
-  "first_seen": "2026-12-11T15:16:26+00:00",
-  "sha256": "860ea858682b819aad39a967488d73fc0b620ec910e4c722c888dc18ca99d43f"
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "1658e21bdd06ed73b7c00a776015f230765a4263a14233f7749e90bc7ee0625b"
+ },
+ "xai/privacy": {
+  "first_seen": "2026-12-12T09:40:58+00:00",
+  "sha256": "bf03cb9c58d655b7614504ec74bb1b1fae35c9225065936846727429530a9d6b"
  }
 }
