@@ -4,11 +4,13 @@
 
 As we launch safer and more capable models, we regularly retire older models. Software relying on OpenAI models may need occasional updates to keep working. Impacted customers will always be notified by email and in our documentation.
 
-Each model has one of three lifecycle states.
+These lifecycle states describe a model's availability through the OpenAI API. A retirement notice that covers only ChatGPT or Codex doesn't set an API shutdown date.
 
 - Active. You can use the model through the API. OpenAI hasn't announced its retirement.
 - Deprecated. OpenAI has announced the model's retirement. You can still use it until its shutdown date.
 - Shutdown. The model no longer accepts requests through the standard API.
+
+In Upcoming deprecations and Past deprecations, look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI.
 
 For deprecation notice periods and help migrating to a replacement model, see the deprecation policy and migration guidance below.
 
@@ -27,10 +29,10 @@ See feature and endpoint deprecations for other upcoming API shutdowns.
 | Jan 6, 2027 | `tts-1` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
 | Jan 6, 2027 | `tts-1-hd` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
 | Jan 6, 2027 | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
-| Jan 14, 2027 | GPT-4o (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`) | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
-| Jan 14, 2027 | GPT-4o mini (`gpt-4o-mini-2024-07-18`) | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
-| Jan 14, 2027 | GPT-4.1 (`gpt-4.1-2025-04-14`) | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
-| Jan 14, 2027 | GPT-4.1 mini (`gpt-4.1-mini-2025-04-14`) | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
+| Jan 14, 2027 | `gpt-4o`, `gpt-4o-2024-08-06`, `gpt-4o-2024-11-20` | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
+| Jan 14, 2027 | `gpt-4o-mini`, `gpt-4o-mini-2024-07-18` | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
+| Jan 14, 2027 | `gpt-4.1`, `gpt-4.1-2025-04-14` | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
+| Jan 14, 2027 | `gpt-4.1-mini`, `gpt-4.1-mini-2025-04-14` | Deprecated | `gpt-6-luna` | Oct 14, 2026 |
 | Jan 20, 2027 | `gpt-realtime`, `gpt-realtime-2025-08-28` | Deprecated | `gpt-realtime-2.1` | Jul 20, 2026 |
 | Jan 20, 2027 | `gpt-audio`, `gpt-audio-2025-08-28` | Deprecated | `gpt-audio-1.5` | Jul 20, 2026 |
 | Jan 20, 2027 | `gpt-4o-audio` | Deprecated | `gpt-audio-1.5` | Jul 20, 2026 |
@@ -60,7 +62,7 @@ For speech migrations, see the Realtime API guide, the GPT-Live guide, and the t
 
 | Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date |
 |---|---|---|---|---|
-| Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline. | May 7, 2026 |
+| Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline. | May 7, 2026 |
 | Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority` | Deprecated | The same models with EU data residency and Standard processing (`service_tier: default`), or the GPT-6.2 model family. | Nov 18, 2026 |
 | Feb 26, 2027 | `/v1/audio/translations` | Deprecated | `/v1/realtime/translations` | Aug 26, 2026 |
 
@@ -79,25 +81,47 @@ These notice periods give customers time to evaluate recommended replacement mod
 ## Best practices
 
 - Check the documentation regularly for model deprecation updates.
-- To monitor model shutdowns programmatically, call the List models endpoint (`GET /v1/models`) and check each model's optional `shutdown_date` field. The field is also available from the Retrieve a model endpoint.
+- In CI, retrieve each model by its exact ID or list models. Check `shutdown_date` for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations. A value of `null` means OpenAI hasn't announced a shutdown date.
 
 ## Migration guidance
 
+Check which parameters and tools the recommended replacement supports.
+
+- For `gpt-6.2-sol`, check the API and model parameters.
+- For `gpt-6.1-terra` or `gpt-6-luna`, follow the migration quickstart.
 - In Codex, invoke the OpenAI Docs skill with `$openai-docs` and ask it to migrate your project to the recommended replacement.
-- See the GPT-6 migration guide.
-- Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.
+
+Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.
 
 ## Update to OpenAI's self-serve fine-tuning
 
-We previously announced January 6, 2027, as the cutoff for creating new self-serve fine-tuning jobs. We're moving that cutoff up to December 15, 2026.
+On December 15, 2026, OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
 
-You can continue to run inference on each existing fine-tuned model until OpenAI retires its underlying base model.
+Before December 15, submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
+
+Save the job and file IDs together so you know which files each job used or produced.
+
+1. List your jobs. While `has_more` is `true`, pass the last job's `id` as `after` to get the next page. If you only need one job and know its ID, retrieve that job instead.
+2. Save one record per job with `id`, `model` (the base model), `fine_tuned_model`, `training_file`, `validation_file`, and the full `result_files` array. The `fine_tuned_model` and `validation_file` fields can be `null`, and `result_files` can be empty.
+3. If you use checkpoint models, list the job's checkpoints and save each `fine_tuned_model_checkpoint` with the job's `id`. To get the next page, pass the last checkpoint's `id` as `after`.
+4. Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
+
+The following endpoints under `/v1/fine_tuning` will shut down on December 15.
+
+| Endpoint | What changes |
+|---|---|
+| `/jobs` and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID. |
+| `/checkpoints/{fine_tuned_model_checkpoint}/permissions` and its subpaths | Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place. |
+| `/alpha/graders/run` and `/alpha/graders/validate` | You can no longer run or validate standalone fine-tuning graders. |
+| `/model_limits` | You can no longer retrieve training limits through the API. |
+
+Use `GET /v1/models` to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
 
 | Date | Update |
 |---|---|
 | May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one. |
 | July 2, 2026 | Organizations that haven't run inference on a fine-tuned model in the past 60 days can no longer create training jobs. |
-| Dec 15, 2026 | Starting on this date, no organization can create new self-serve fine-tuning jobs. |
+| Dec 15, 2026 | The self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard are no longer available. |
 
 | Shutdown date | Affected model or feature | Listed replacement | Notice date |
 |---|---|---|---|
