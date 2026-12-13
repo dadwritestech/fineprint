@@ -41,7 +41,7 @@ OpenAI bills image generation API usage separately from your ChatGPT subscriptio
 |---|---|---|
 | gpt-live-1.1 | $0.05 / minute | $0.02 / minute |
 
-GPT-Live bills voice sessions per second.
+GPT-Live bills voice sessions per second. To estimate the total cost, add any backend model and tool charges separately.
 
 | Model | Modality | Input | Output | Cached input |
 |---|---|---|---|---|
