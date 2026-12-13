@@ -1,0 +1,13 @@
+diff --git a/snapshots/anthropic/api-release-notes.md b/snapshots/anthropic/api-release-notes.md
+index 82f6328..ec1948d 100644
+--- a/snapshots/anthropic/api-release-notes.md
++++ b/snapshots/anthropic/api-release-notes.md
+@@ -9,4 +9,8 @@ For release notes on Claude Apps, see the Release notes for Claude Apps in the C
+ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` repository.
+ 
++### December 11, 2026
++
++- The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.
++
+ ### December 10, 2026
+ 

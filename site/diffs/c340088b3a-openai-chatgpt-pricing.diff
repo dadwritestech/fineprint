@@ -1,0 +1,47 @@
+diff --git a/snapshots/openai/chatgpt-pricing.md b/snapshots/openai/chatgpt-pricing.md
+index 3e4b8f3..7a579ad 100644
+--- a/snapshots/openai/chatgpt-pricing.md
++++ b/snapshots/openai/chatgpt-pricing.md
+@@ -54,5 +54,5 @@ Get Plus
+ Everything in Go and:
+ 
+-- Advanced reasoning models with GPT-6.2
++- Advanced reasoning models with GPT-6.3
+ - Dots, your proactive assistant
+ - Expanded messages and uploads
+@@ -125,8 +125,14 @@ Get Pro
+ ### Models
+ 
++###### GPT-6.3 Astra
++
++###### GPT-6.2 Astra
++
+ ###### GPT-6.2 Sol
+ 
+ ###### GPT-6.1 Sol
+ 
++###### GPT-6.1 Terra
++
+ ###### GPT-6 Astra
+ 
+@@ -161,4 +167,6 @@ Get Pro
+ ### Features
+ 
++###### ChatGPT Work
++
+ ###### Codex
+ 
+@@ -183,4 +191,6 @@ Get Pro
+ ###### Search
+ 
++###### Canvas
++
+ ###### Code edits on macOS
+ 
+@@ -235,5 +245,5 @@ Get Pro
+ Get Free
+ 
+-*Usage must be reasonable and comply with our policies. Usage refers to Chat limits.
++*Usage must be reasonable and comply with our policies
+ 
+ **Enterprise and Business can purchase credits for more access

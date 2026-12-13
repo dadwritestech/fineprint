@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Sat, 12 Dec 2026 09:45:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:38:58 +0000</lastBuildDate>
+<item><title>Anthropic api-release-notes: 2 line(s) added, 0 removed (around &quot;December 11, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/91e7122ff9-anthropic-api-release-notes.html</link>
+<guid isPermaLink="false">91e7122ff9-anthropic-api-release-notes</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
+<category>anthropic</category><category>changelog</category>
+<description>2 line(s) added, 0 removed (around &quot;December 11, 2026&quot;). (+2/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/91e7122ff9-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
+<item><title>OpenAI api-pricing: 20 line(s) added, 14 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/2ac674cd73-openai-api-pricing.html</link>
+<guid isPermaLink="false">2ac674cd73-openai-api-pricing</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>20 line(s) added, 14 removed. (+20/-14 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/2ac674cd73-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
+<item><title>OpenAI chatgpt-pricing: 7 line(s) added, 2 removed (around &quot;GPT-6.3 Astra&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/c340088b3a-openai-chatgpt-pricing.html</link>
+<guid isPermaLink="false">c340088b3a-openai-chatgpt-pricing</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>7 line(s) added, 2 removed (around &quot;GPT-6.3 Astra&quot;). (+7/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/c340088b3a-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
+<item><title>OpenAI rate-limits: 162 line(s) added, 1402 removed (around &quot;Handle a 429 after SDK retries&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/1feaf74d62-openai-rate-limits.html</link>
+<guid isPermaLink="false">1feaf74d62-openai-rate-limits</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
+<category>openai</category><category>limits</category>
+<description>162 line(s) added, 1402 removed (around &quot;Handle a 429 after SDK retries&quot;). (+162/-1402 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/1feaf74d62-openai-rate-limits.diff . Page: https://developers.openai.com/api/docs/guides/rate-limits</description></item>
+<item><title>xAI privacy: 6 line(s) added, 3 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/dd853da15a-xai-privacy.html</link>
+<guid isPermaLink="false">dd853da15a-xai-privacy</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
+<category>xai</category><category>privacy</category>
+<description>6 line(s) added, 3 removed. (+6/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/dd853da15a-xai-privacy.diff . Page: https://x.ai/legal/privacy-policy</description></item>
 <item><title>Anthropic api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/f390c4cd3e-anthropic-api-pricing.html</link>
 <guid isPermaLink="false">f390c4cd3e-anthropic-api-pricing</guid><pubDate>Thu, 10 Dec 2026 22:56:07 +0000</pubDate>
 <category>anthropic</category><category>pricing</category>
@@ -222,24 +242,4 @@
 <guid isPermaLink="false">e3838e4208-perplexity-rate-limits</guid><pubDate>Thu, 26 Nov 2026 21:39:21 +0000</pubDate>
 <category>perplexity</category><category>limits</category>
 <description>14 line(s) added, 1 removed (around &quot;Time Machine Limits&quot;). (+14/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/e3838e4208-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
-<item><title>xAI models-pricing: 7 line(s) added, 5 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/6c868eaa26-xai-models-pricing.html</link>
-<guid isPermaLink="false">6c868eaa26-xai-models-pricing</guid><pubDate>Thu, 26 Nov 2026 21:39:21 +0000</pubDate>
-<category>xai</category><category>pricing</category>
-<description>7 line(s) added, 5 removed. (+7/-5 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/6c868eaa26-xai-models-pricing.diff . Page: https://docs.x.ai/developers/models</description></item>
-<item><title>Mistral changelog: 312 line(s) added, 226 removed (around &quot;October 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/961dcab700-mistral-changelog.html</link>
-<guid isPermaLink="false">961dcab700-mistral-changelog</guid><pubDate>Thu, 26 Nov 2026 08:28:48 +0000</pubDate>
-<category>mistral</category><category>changelog</category>
-<description>312 line(s) added, 226 removed (around &quot;October 2026&quot;). (+312/-226 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/961dcab700-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
-<item><title>Mistral models: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/2268283e71-mistral-models.html</link>
-<guid isPermaLink="false">2268283e71-mistral-models</guid><pubDate>Thu, 26 Nov 2026 08:28:48 +0000</pubDate>
-<category>mistral</category><category>deprecations</category>
-<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/2268283e71-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
-<item><title>OpenAI chatgpt-pricing: 14 line(s) added, 12 removed (around &quot;Get 2× usage and fast mode&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/39d439121b-openai-chatgpt-pricing.html</link>
-<guid isPermaLink="false">39d439121b-openai-chatgpt-pricing</guid><pubDate>Wed, 25 Nov 2026 21:45:48 +0000</pubDate>
-<category>openai</category><category>pricing</category>
-<description>14 line(s) added, 12 removed (around &quot;Get 2× usage and fast mode&quot;). (+14/-12 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/39d439121b-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
-<item><title>Mistral models: 48 line(s) added, 30 removed (around &quot;Voxtral Mini TTS 3&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/33d489130e-mistral-models.html</link>
-<guid isPermaLink="false">33d489130e-mistral-models</guid><pubDate>Wed, 25 Nov 2026 17:00:43 +0000</pubDate>
-<category>mistral</category><category>deprecations</category>
-<description>48 line(s) added, 30 removed (around &quot;Voxtral Mini TTS 3&quot;). (+48/-30 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/33d489130e-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
 </channel></rss>
