@@ -16216,5 +16216,39 @@
   "added": 6,
   "removed": 3,
   "diff": "diffs/dd853da15a-xai-privacy.diff"
+ },
+ {
+  "id": "c641d80efd-anthropic-pricing",
+  "v": 2,
+  "date": "2026-12-13T04:34:37Z",
+  "sha": "c641d80efd0c1d940644085199e552cfaa68e9da",
+  "page": "anthropic/pricing",
+  "vendor": "anthropic",
+  "slug": "pricing",
+  "kind": "pricing",
+  "url": "https://claude.com/pricing",
+  "summary": "8 line(s) added, 2 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 8,
+  "removed": 2,
+  "diff": "diffs/c641d80efd-anthropic-pricing.diff"
+ },
+ {
+  "id": "0822794235-openai-deprecations",
+  "v": 2,
+  "date": "2026-12-13T04:34:37Z",
+  "sha": "082279423573c04d087b1fbfc01132a503fe790f",
+  "page": "openai/deprecations",
+  "vendor": "openai",
+  "slug": "deprecations",
+  "kind": "deprecations",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "summary": "28 line(s) added, 12 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 28,
+  "removed": 12,
+  "diff": "diffs/0822794235-openai-deprecations.diff"
  }
 ]

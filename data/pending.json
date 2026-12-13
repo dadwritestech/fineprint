@@ -1,10 +1,6 @@
 {
- "anthropic/pricing": {
-  "first_seen": "2026-12-13T04:34:37+00:00",
-  "sha256": "f893a7b4a7880c0eccf3cff990e03b214d259df6815e5813135eb6d07df26505"
- },
- "openai/deprecations": {
-  "first_seen": "2026-12-13T04:34:37+00:00",
-  "sha256": "ba09ac43458ce5da21c166b08ef10e02b5c0fd65a4b97285dad6562dd56d9cfc"
+ "openai/api-pricing": {
+  "first_seen": "2026-12-13T21:48:27+00:00",
+  "sha256": "c95420715a99be8e8914e9526c507ff9f42c117c1f345534eb9c70fc491df945"
  }
 }
