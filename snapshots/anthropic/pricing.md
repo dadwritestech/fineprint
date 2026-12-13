@@ -35,6 +35,7 @@ Everything in Free, plus:
 - Hand off and schedule tasks
 - Claude Data, plus Sheets and Whiteboards (beta)
 - Claude Code
+- Claude Duet§
 - Claude Science
 - Projects
 - More Claude models
@@ -78,6 +79,8 @@ Everything in Max, plus:
 
 ‡No 5-hour limit for verified accounts.
 
+§Claude Duet availability depends on your billing country.
+
 Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
 
 Free
@@ -111,6 +114,7 @@ Try Claude
 | Claude Slides |  |  |  |  |
 | New Claude Whiteboards (beta) |  |  |  |  |
 | Claude Code |  |  |  |  |
+| New Claude Duet |  |  |  |  |
 | Claude for Google Workspace (beta) |  |  |  |  |
 | Claude for Microsoft 365 |  |  |  |  |
 | Claude for Microsoft Outlook |  |  |  |  |
@@ -197,7 +201,7 @@ $100
 
 Per seat / month if billed annually. $125 if billed monthly.
 
-- Claude Code and Claude Cowork
+- Claude Code and Claude Duet§
 - Claude Design, Slides, and Docs
 - Claude Data, plus Motion, Sheets, and Whiteboards (beta)
 - Claude Science
@@ -213,7 +217,7 @@ Per seat / month if billed annually. $125 if billed monthly.
 
 ### Enterprise
 
-For large businesses operating at scale
+For teams of 20+ with security or compliance needs
 
 Get Enterprise planChat about your plan
 
@@ -233,6 +237,9 @@ All Team plan features, plus:
 - IP allowlisting
 - HIPAA-ready offering available
 - Claude Security (beta)
+- Claude Duet (private beta, on request)§
+
+§Claude Duet availability depends on your billing country.
 
 Usage limits apply. Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
 
@@ -275,6 +282,7 @@ Contact sales
 | Claude Slides |  |  |  |
 | New Claude Whiteboards (beta) |  |  |  |
 | Claude Code |  |  |  |
+| New Claude Duet |  | Private beta | Private beta |
 | Claude for Google Workspace (beta) |  |  |  |
 | Claude for Microsoft 365 |  |  |  |
 | Claude for Microsoft Outlook |  |  |  |
