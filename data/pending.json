@@ -1,6 +1,22 @@
 {
- "openai/api-pricing": {
-  "first_seen": "2026-12-13T21:48:27+00:00",
-  "sha256": "c95420715a99be8e8914e9526c507ff9f42c117c1f345534eb9c70fc491df945"
+ "deepseek/api-pricing": {
+  "first_seen": "2026-12-14T14:19:45+00:00",
+  "sha256": "79c3ca43a6c9f082a871e65c995cb7d3a8e59d5ce0d78c4f999a664ed0653ded"
+ },
+ "deepseek/news": {
+  "first_seen": "2026-12-14T14:19:45+00:00",
+  "sha256": "8f89310cb5df6db97c944f8514be4e396720730bb904cc66dbe50467012b9b04"
+ },
+ "github-copilot/plans": {
+  "first_seen": "2026-12-14T14:19:45+00:00",
+  "sha256": "dfe92a33034a4f0bad391e048c5f4f3db7c35bba8ce4883e110424fa6cf3ca5d"
+ },
+ "groq/rate-limits": {
+  "first_seen": "2026-12-14T14:19:45+00:00",
+  "sha256": "2ee15ed41ea67fe608b780e98fcc328aea28764e0f79d0499dbf22d2ec526ed7"
+ },
+ "openai/deprecations": {
+  "first_seen": "2026-12-14T14:19:45+00:00",
+  "sha256": "4006a6c1b35fb5e0e5f43831960dd3e4f681d0c682f42018c5886721708b0c8f"
  }
 }
