@@ -10,6 +10,8 @@ See pricing for our individual, business, and enterprise plans.
 
 Intelligence for everyday tasks
 
+$0
+
 / month
 
 Get Free
@@ -20,14 +22,15 @@ Get Free
 - Limited voice chats
 - Limited deep research
 - Limited memory and context
-- Limited Codex access
-- Limited ChatGPT Work access on desktop
+- Limited Codex access on desktop
 
 Have an existing plan? See billing help Unlimited text chats subject to abuse guardrails. Learn more
 
 ### Go
 
 Expanded access
+
+$8
 
 / month
 
@@ -47,6 +50,8 @@ This plan may include ads. Learn more Unlimited text chats subject to abuse guar
 
 Do more with advanced intelligence
 
+$20
+
 / month
 
 Get Plus
@@ -59,9 +64,9 @@ Everything in Go and:
 - More complex and accurate image creation
 - Expanded deep research
 - Expanded memory and context
-- Projects, scheduled tasks, and custom GPTs
-- Expanded Codex usage
-- Early access to new features
+- Expanded projects and scheduled tasks
+- Expanded access to Codex on desktop, web, and mobile
+- Agentic actions across apps and files
 
 Limits apply.
 
@@ -73,6 +78,8 @@ Maximize your productivity
 
 From
 
+$100
+
 / month
 
 Get Pro
@@ -80,23 +87,24 @@ Get Pro
 Everything in Plus and:
 
 - Your choice of 3 usage tiers
-- Pro reasoning powered by GPT-6 Astra
-- Longer ChatGPT and Codex sessions.
+- More weekly usage than Plus
+- Our most capable frontier Pro model
+- Longer ChatGPT and Codex sessions
 - Dots that can take on more
-- Unlimited and faster image creation
+- Faster image creation
 - Maximum deep research
 - Maximum memory and context
-- Expanded projects, tasks, and custom GPTs
-- Research preview of new features
-- Up to in monthly API credits to build your own apps and agents.****
+- Early access to new tools and models
+- Up to $500 in monthly API credits to build your own apps and agents.****
+- Skydive to use your computer at the speed of thought
 
 Unlimited subject to abuse guardrails. Learn more
 
 Dots include extended usage for a limited time.
 
-#### Trusted by teams at
+## Trusted by teams at
 
-#### Compare features across plans
+## Compare features across plans
 
 Free
 
@@ -116,131 +124,273 @@ Get Pro
 
 ### Essentials
 
-###### Everyday text chats
+Everyday text chats
 
-###### Chat history
+Unlimited*
 
-###### Access on web, iOS, Android
+Unlimited*
+
+Unlimited*
+
+Unlimited*
+
+Chat history
+
+Unlimited*
+
+Unlimited*
+
+Unlimited*
+
+Unlimited*
+
+Access on web, iOS, Android
 
 ### Models
 
-###### GPT-6.3 Astra
+GPT-6.3 Astra
 
-###### GPT-6.2 Astra
+Expanded
 
-###### GPT-6.2 Sol
+GPT-6.2 Astra
 
-###### GPT-6.1 Sol
+Expanded
 
-###### GPT-6.1 Terra
+GPT-6.2 Sol
 
-###### GPT-6 Astra
+Expanded
 
-###### GPT-6 Sol
+GPT-6.1 Sol
 
-###### GPT-6 Luna
+Expanded
 
-###### GPT-5.6 Sol
+GPT-6.1 Terra
 
-###### GPT-5.6 Sol Pro
+Expanded
 
-###### GPT-5.6 Terra
+GPT-6 Astra
 
-###### GPT-5.6 Luna
+Expanded
 
-###### GPT-5 Thinking Mini
+GPT-6 Sol
 
-###### Legacy models
+Expanded
 
-###### Response times
+GPT-6 Luna
 
-###### GPT Instant total context window
+Expanded
 
-###### GPT Instant input maximum***
+GPT-5.6 Sol
 
-###### GPT Reasoning total context window
+Unlimited*
 
-###### GPT Reasoning input maximum***
+GPT-5.6 Sol Pro
 
-###### Regular quality & speed updates as models improve
+GPT-5.6 Terra
+
+Limited access in Work and Codex on desktop
+
+Limited access in Work and Codex on desktop
+
+Unlimited*
+
+GPT-5.6 Luna
+
+Unlimited*
+
+GPT-5 Thinking Mini
+
+Expanded
+
+Unlimited*
+
+Legacy models
+
+Response times
+
+Limited on bandwidth & availability
+
+Limited on bandwidth & availability
+
+Fast
+
+Ultrafast
+
+GPT Instant total context window
+
+27K
+
+54K
+
+54K
+
+128K
+
+GPT Instant input maximum***
+
+~12 pages of text
+
+~40 pages of text
+
+~40 pages of text
+
+~250 pages of text
+
+GPT Reasoning total context window
+
+Varies
+
+256K
+
+256K
+
+400K
+
+GPT Reasoning input maximum***
+
+Varies
+
+~320 pages of text
+
+~320 pages of text
+
+~680 pages of text
+
+Regular quality & speed updates as models improve
 
 ### Features
 
-###### ChatGPT Work
+Codex
 
-###### Codex
+Limited
 
-###### Dots
+Limited
 
-###### Plugins
+Expanded
 
-###### ChatGPT Space
+Dots
 
-###### Health
+Plugins
 
-###### Finances
+ChatGPT Space
 
-###### Voice
+Health
 
-###### Voice with video
+Finances
 
-###### Skills
+Voice
 
-###### Memory
+Expanded
 
-###### Search
+Expanded
 
-###### Canvas
+Expanded
 
-###### Code edits on macOS
+Voice with video
 
-###### File uploads
+Skills
 
-###### Projects
+Memory
 
-###### Scheduled tasks
+Limited
 
-###### Sites
+Expanded
 
-###### Built-in browser
+Expanded
 
-###### Data analysis
+Search
 
-###### Vision
+Canvas
 
-###### Excel, Word, PowerPoint, and Google Sheets extensions
+Code edits on macOS
 
-###### Developer mode (beta)
+File uploads
 
-###### Discover & use Plugins
+Limited
 
-###### Create & share Plugins
+Projects
 
-###### Share Plugins with your workspace
+Scheduled tasks
 
-###### Opportunities to test new features
+Sites
 
-###### Image generation
+Built-in browser
 
-###### Image generation with Thinking
+Data analysis
 
-###### Interactive tables and charts
+Limited
 
-###### Deep research
+Vision
 
-###### Apps for deep research
+Limited
 
-###### Study mode
+Excel, Word, PowerPoint, and Google Sheets extensions
 
-###### Memory with past chats
+Limited
 
-###### Memory sources
+Limited
 
-###### Monthly API credits
+Expanded
+
+Developer mode (beta)
+
+Discover & use Plugins
+
+Create & share Plugins
+
+Share Plugins with your workspace
+
+Opportunities to test new features
+
+Image generation
+
+Limited
+
+Image generation with Thinking
+
+Interactive tables and charts
+
+Deep research
+
+Limited
+
+Limited
+
+Apps for deep research
+
+Limited
+
+Limited
+
+Study mode
+
+Memory with past chats
+
+Limited
+
+Expanded
+
+Expanded
+
+Memory sources
+
+Monthly API credits
+
+$100 with Pro 100, $200 with Pro 200, or $500 with Pro 500.****
+
+Skydive
 
 ### Privacy
 
-###### Content is used to train our models
+Content is used to train our models
+
+Opt-out availableLearn more
+
+Opt-out availableLearn more
+
+Opt-out availableLearn more
+
+Opt-out availableLearn more
 
 Get Free
 
@@ -252,6 +402,6 @@ Get Free
 
 ****Activation and eligibility requirements apply. First grant is prorated. Unused credits expire at the end of the applicable billing cycle. Annual Business plans receive credits annually. The API credit benefit is subject to change or discontinuation, including credit amounts and future renewals. More information available here.
 
-### FAQ
+## FAQ
 
 The free version of ChatGPT is available to everyone. Paid plans (Go, Plus, Business, and Enterprise) are priced per user per month. We offer monthly plans for Go, Plus and Business and annual plans for Business and Enterprise.
