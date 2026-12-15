@@ -51,6 +51,8 @@ Get started
 - $70 monthly total credits for Pro+
 - Access to Copilot Fusion Standard, High, and Max
 
+Best value
+
 ### Max
 
 For sustained, high-volume agent workflows with GitHub Copilot.
@@ -64,8 +66,6 @@ Get started
 - Priority access to new models and features
 - 2.9x+ included usage than Pro+
 - $200 monthly total credits for Max
-
-Best value
 
 GitHub Copilot is available on your favorite platforms:
 
@@ -502,6 +502,7 @@ Free
 - OpenAI GPT-6.1 Terra
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
+- OpenAI GPT-6.3 Astra
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
@@ -544,6 +545,7 @@ Pro
 - OpenAI GPT-6.1 Terra
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
+- OpenAI GPT-6.3 Astra
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
@@ -586,6 +588,7 @@ Pro+
 - OpenAI GPT-6.1 Terra
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
+- OpenAI GPT-6.3 Astra
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
@@ -628,6 +631,7 @@ Max
 - OpenAI GPT-6.1 Terra
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
+- OpenAI GPT-6.3 Astra
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
@@ -749,11 +753,11 @@ Need human help? Let's define how to propel your team into a new era.
 
 Contact sales
 
-### Frequently asked questions
+## Frequently asked questions
 
-#### General
+## General
 
-#### What is GitHub Copilot?
+### What is GitHub Copilot?
 
 GitHub Copilot is an AI coding agent that helps you write, understand, and ship software. It helps you across every step of the software development lifecycle including exploring your codebase, planning your project, automating your workflows, reviewing your changes, and resolving merge conflicts.
 
@@ -765,19 +769,19 @@ Because Copilot is built into GitHub, it works within the development workflow y
 
 A change can start as an issue, be picked up by an agent, return as a pull request, get reviewed for quality and security, and be merged. You and Copilot work on it in the same place, with the same context, instead of moving code into separate tools and back again.
 
-#### What languages, IDEs, and surfaces does GitHub Copilot support?
+### What languages, IDEs, and surfaces does GitHub Copilot support?
 
 GitHub Copilot is trained on all languages that appear in public repositories.
 
 GitHub Copilot is available in multiple IDEs including Visual Studio Code, Visual Studio, JetBrains IDEs, XCode, Vim, Neovim, Zed, and Eclipse. GitHub Copilot is also available in the terminal/CLI, through the GitHub Copilot desktop app, on the web, on mobile, in Slack, and in Teams. You can easily start working on one surface and continue the same session on another. Learn more here.
 
-#### How can I get started using GitHub Copilot?
+### How can I get started using GitHub Copilot?
 
 You can find a plethora of resources on GitHub Docs including quickstart guides for multiple surfaces and best practices. Our community has built Awesome GitHub Copilot to share reusable agents, skills, instructions, hooks, and tools built by developers to help you ship faster with Copilot. You can also find tutorials and YouTube videos to help you get started today!
 
-#### Plans & pricing
+## Plans & pricing
 
-#### What are GitHub AI Credits?
+### What are GitHub AI Credits?
 
 GitHub AI Credits are how you pay for AI usage in GitHub Copilot. Every plan includes a monthly allowance: 1 AI credit = $0.01 USD.
 
@@ -785,11 +789,11 @@ You use credits when you chat with Copilot and work with agents. Code completion
 
 How many credits an interaction uses depends on the model you choose and the complexity of the task. A quick question to a lightweight model costs a fraction of a credit. A longer agent session on a frontier model across many files costs more.
 
-#### What are the differences between the Free, Pro, Pro+, Max, Business, and Enterprise plans?
+### What are the differences between the Free, Pro, Pro+, Max, Business, and Enterprise plans?
 
 GitHub Copilot has multiple offerings for organizations and individual developers. Key differences between the plans include total GitHub AI Credits and available models. To see more information and a comparison chart between plans, please see our plans & pricing page.
 
-#### What happens when I hit my usage limit?
+### What happens when I hit my usage limit?
 
 When you've used your monthly allowance, you have a few options:
 
@@ -801,13 +805,13 @@ On GitHub Copilot Business and GitHub Copilot Enterprise, admins set usage limit
 
 You can track your usage and reset date in your Copilot settings, with alerts at 75%, 90%, and 100% of any configured budget.
 
-#### What is included in GitHub Copilot Free?
+### What is included in GitHub Copilot Free?
 
 GitHub Copilot Free users are limited to 2,000 completions and access to entry level models per month. If you're on the Free plan, you can upgrade to Pro through your Copilot settings page or directly on the Copilot marketing page.
 
-#### Privacy
+## Privacy
 
-#### What personal data does GitHub Copilot process?
+### What personal data does GitHub Copilot process?
 
 GitHub Copilot processes personal data based on how Copilot is accessed and used: whether via GitHub.com, mobile app, extensions, or one of various IDE extensions, or through features like suggestions for the command line interface (CLI), IDE code completions, or personalized chat on GitHub.com. The types of personal data processed may include:
 
@@ -816,7 +820,7 @@ GitHub Copilot processes personal data based on how Copilot is accessed and used
 - Suggestions: These are the AI-generated code lines or chat responses provided to users based on their prompts.
 - Feedback Data: This comprises real-time user feedback, including reactions (e.g., thumbs up/down) and optional comments, along with feedback from support tickets.
 
-#### How does GitHub use the Copilot data from Business and Enterprise Subscribers?
+### How does GitHub use the Copilot data from Business and Enterprise Subscribers?
 
 How GitHub uses Copilot data depends on how the user accesses Copilot and for what purpose. GitHub generally uses personal data to:
 
@@ -834,7 +838,7 @@ These practices are outlined in GitHub's Data Protection Agreement (DPA), which 
 
 To learn more, read more at our Copilot Trust Center.
 
-#### How does GitHub use the Copilot data from Individual (Free/Pro/Pro+) Subscribers?
+### How does GitHub use the Copilot data from Individual (Free/Pro/Pro+) Subscribers?
 
 GitHub uses the Copilot data from Individual subscribers for all the operational purposes described above for Business/Enterprise subscribers.
 
@@ -844,21 +848,21 @@ Individual subscribers can opt out of having their data used for AI model traini
 
 For details on GitHub's data processing activities as a controller, particularly for Copilot Free, Copilot Pro, and Copilot Pro customers, refer to the GitHub Terms of Service and the GitHub Privacy Statement.
 
-#### Does GitHub Copilot support compliance with the GDPR and other data protection laws?
+### Does GitHub Copilot support compliance with the GDPR and other data protection laws?
 
 Yes. GitHub and customers can enter a Data Protection Agreement that supports compliance with the GDPR and similar legislation.
 
-#### Does GitHub Copilot ever output personal data?
+### Does GitHub Copilot ever output personal data?
 
 While we've designed GitHub Copilot with privacy in mind, the expansive definition of personal data under legislation like the EU's General Data Protection Regulation (GDPR) means we can't guarantee it will never output such data. The Large Language Model (LLM) powering GitHub Copilot was trained on public code and there were instances in our tests where the tool made suggestions resembling personal data. These suggestions were typically synthesized and not tied to real individuals.
 
-#### How does Copilot allow users to access, alter or delete personal data?
+### How does Copilot allow users to access, alter or delete personal data?
 
 These actions are available to Copilot users as described in the GitHub Privacy Statement.
 
-#### Responsible AI
+## Responsible AI
 
-#### What are the intellectual property considerations when using GitHub Copilot?
+### What are the intellectual property considerations when using GitHub Copilot?
 
 The primary IP considerations for GitHub Copilot relate to copyright. The model that powers Copilot is trained on a broad collection of publicly accessible code, which may include copyrighted code, and Copilot's suggestions (in rare instances) may resemble the code its model was trained on. Here's some basic information you should know about these considerations:
 
@@ -868,7 +872,7 @@ Our experience shows that matching suggestions are most likely to occur in two s
 
 In Copilot, you can opt whether to allow Copilot to suggest code completions that match publicly available code on GitHub.com. For more information, see "Configuring GitHub Copilot settings on GitHub.com". If you have allowed suggestions that match public code, GitHub Copilot can provide you with details about the matching code when you accept such suggestions. Matching code does not necessarily mean copyright infringement, so it is ultimately up to the user to determine whether to use the suggestion, and what and who to attribute (along with other license compliance) in appropriate circumstances.
 
-#### Does GitHub Copilot include a filtering mechanism to mitigate risk?
+### Does GitHub Copilot include a filtering mechanism to mitigate risk?
 
 Yes, GitHub Copilot does include an optional code referencing filter to detect and suppress certain suggestions that match public code on GitHub.
 
@@ -880,11 +884,11 @@ GitHub Copilot also includes filters to block offensive language in the prompts 
 
 In addition to off-topic, harmful, and offensive output filters, GitHub Copilot also scans the outputs for vulnerable code.
 
-#### Can GitHub Copilot introduce insecure code in its suggestions?
+### Can GitHub Copilot introduce insecure code in its suggestions?
 
 Public code may contain insecure coding patterns, bugs, or references to outdated APIs or idioms. When GitHub Copilot synthesizes code suggestions based on this data, it can also synthesize code that contains these undesirable patterns. Copilot has filters in place that either block or notify users of insecure code patterns that are detected in Copilot suggestions. These filters target the most common vulnerable coding patterns, including hardcoded credentials, SQL injections, and path injections. Additionally, in recent years we've provided tools such as GitHub Advanced Security, GitHub Actions, Dependabot, and CodeQL to open source projects to help improve code quality. Of course, you should always use GitHub Copilot together with good testing and code review practices and security tools, as well as your own judgment.
 
-#### Is GitHub Copilot intended to fully automate code generation and replace developers?
+### Is GitHub Copilot intended to fully automate code generation and replace developers?
 
 No. GitHub Copilot is a tool intended to make developers more efficient. It's not intended to replace developers.
 
@@ -892,17 +896,17 @@ Developers should use exactly the same sorts of safeguards and diligence with Co
 
 Practices such as rigorous functionality testing, code scanning, security testing, etc. should continue policies with Copilot's suggestions. Moreover, you should make sure your code editor or editor does not automatically compile or run generated code before you review it.
 
-#### Does GitHub Copilot support accessibility features?
+### Does GitHub Copilot support accessibility features?
 
 We are conducting internal testing of GitHub Copilot's ease of use by developers with disabilities and working to ensure that GitHub Copilot is accessible to all developers. Learn more about accessibility at GitHub and view our detailed documentation on various accessibility topics and features, including instructions for using our products with screen readers and other assistive technologies at our GitHub Accessibility website.
 
-#### Will GitHub Copilot work as well using languages other than English?
+### Will GitHub Copilot work as well using languages other than English?
 
 Given public sources are predominantly in English, GitHub Copilot will likely work less well in scenarios where natural language prompts provided by the developer are not in English and/or are grammatically incorrect. Therefore, non-English speakers might experience a lower quality of service.
 
 ### General
 
-#### What is GitHub Copilot?
+### What is GitHub Copilot?
 
 GitHub Copilot is an AI coding agent that helps you write, understand, and ship software. It helps you across every step of the software development lifecycle including exploring your codebase, planning your project, automating your workflows, reviewing your changes, and resolving merge conflicts.
 
@@ -914,19 +918,19 @@ Because Copilot is built into GitHub, it works within the development workflow y
 
 A change can start as an issue, be picked up by an agent, return as a pull request, get reviewed for quality and security, and be merged. You and Copilot work on it in the same place, with the same context, instead of moving code into separate tools and back again.
 
-#### What languages, IDEs, and surfaces does GitHub Copilot support?
+### What languages, IDEs, and surfaces does GitHub Copilot support?
 
 GitHub Copilot is trained on all languages that appear in public repositories.
 
 GitHub Copilot is available in multiple IDEs including Visual Studio Code, Visual Studio, JetBrains IDEs, XCode, Vim, Neovim, Zed, and Eclipse. GitHub Copilot is also available in the terminal/CLI, through the GitHub Copilot desktop app, on the web, on mobile, in Slack, and in Teams. You can easily start working on one surface and continue the same session on another. Learn more here.
 
-#### How can I get started using GitHub Copilot?
+### How can I get started using GitHub Copilot?
 
 You can find a plethora of resources on GitHub Docs including quickstart guides for multiple surfaces and best practices. Our community has built Awesome GitHub Copilot to share reusable agents, skills, instructions, hooks, and tools built by developers to help you ship faster with Copilot. You can also find tutorials and YouTube videos to help you get started today!
 
 ### Plans & pricing
 
-#### What are GitHub AI Credits?
+### What are GitHub AI Credits?
 
 GitHub AI Credits are how you pay for AI usage in GitHub Copilot. Every plan includes a monthly allowance: 1 AI credit = $0.01 USD.
 
@@ -934,11 +938,11 @@ You use credits when you chat with Copilot and work with agents. Code completion
 
 How many credits an interaction uses depends on the model you choose and the complexity of the task. A quick question to a lightweight model costs a fraction of a credit. A longer agent session on a frontier model across many files costs more.
 
-#### What are the differences between the Free, Pro, Pro+, Max, Business, and Enterprise plans?
+### What are the differences between the Free, Pro, Pro+, Max, Business, and Enterprise plans?
 
 GitHub Copilot has multiple offerings for organizations and individual developers. Key differences between the plans include total GitHub AI Credits and available models. To see more information and a comparison chart between plans, please see our plans & pricing page.
 
-#### What happens when I hit my usage limit?
+### What happens when I hit my usage limit?
 
 When you've used your monthly allowance, you have a few options:
 
@@ -950,13 +954,13 @@ On GitHub Copilot Business and GitHub Copilot Enterprise, admins set usage limit
 
 You can track your usage and reset date in your Copilot settings, with alerts at 75%, 90%, and 100% of any configured budget.
 
-#### What is included in GitHub Copilot Free?
+### What is included in GitHub Copilot Free?
 
 GitHub Copilot Free users are limited to 2,000 completions and access to entry level models per month. If you're on the Free plan, you can upgrade to Pro through your Copilot settings page or directly on the Copilot marketing page.
 
 ### Privacy
 
-#### What personal data does GitHub Copilot process?
+### What personal data does GitHub Copilot process?
 
 GitHub Copilot processes personal data based on how Copilot is accessed and used: whether via GitHub.com, mobile app, extensions, or one of various IDE extensions, or through features like suggestions for the command line interface (CLI), IDE code completions, or personalized chat on GitHub.com. The types of personal data processed may include:
 
@@ -965,7 +969,7 @@ GitHub Copilot processes personal data based on how Copilot is accessed and used
 - Suggestions: These are the AI-generated code lines or chat responses provided to users based on their prompts.
 - Feedback Data: This comprises real-time user feedback, including reactions (e.g., thumbs up/down) and optional comments, along with feedback from support tickets.
 
-#### How does GitHub use the Copilot data from Business and Enterprise Subscribers?
+### How does GitHub use the Copilot data from Business and Enterprise Subscribers?
 
 How GitHub uses Copilot data depends on how the user accesses Copilot and for what purpose. GitHub generally uses personal data to:
 
@@ -983,7 +987,7 @@ These practices are outlined in GitHub's Data Protection Agreement (DPA), which 
 
 To learn more, read more at our Copilot Trust Center.
 
-#### How does GitHub use the Copilot data from Individual (Free/Pro/Pro+) Subscribers?
+### How does GitHub use the Copilot data from Individual (Free/Pro/Pro+) Subscribers?
 
 GitHub uses the Copilot data from Individual subscribers for all the operational purposes described above for Business/Enterprise subscribers.
 
@@ -993,21 +997,21 @@ Individual subscribers can opt out of having their data used for AI model traini
 
 For details on GitHub's data processing activities as a controller, particularly for Copilot Free, Copilot Pro, and Copilot Pro customers, refer to the GitHub Terms of Service and the GitHub Privacy Statement.
 
-#### Does GitHub Copilot support compliance with the GDPR and other data protection laws?
+### Does GitHub Copilot support compliance with the GDPR and other data protection laws?
 
 Yes. GitHub and customers can enter a Data Protection Agreement that supports compliance with the GDPR and similar legislation.
 
-#### Does GitHub Copilot ever output personal data?
+### Does GitHub Copilot ever output personal data?
 
 While we've designed GitHub Copilot with privacy in mind, the expansive definition of personal data under legislation like the EU's General Data Protection Regulation (GDPR) means we can't guarantee it will never output such data. The Large Language Model (LLM) powering GitHub Copilot was trained on public code and there were instances in our tests where the tool made suggestions resembling personal data. These suggestions were typically synthesized and not tied to real individuals.
 
-#### How does Copilot allow users to access, alter or delete personal data?
+### How does Copilot allow users to access, alter or delete personal data?
 
 These actions are available to Copilot users as described in the GitHub Privacy Statement.
 
 ### Responsible AI
 
-#### What are the intellectual property considerations when using GitHub Copilot?
+### What are the intellectual property considerations when using GitHub Copilot?
 
 The primary IP considerations for GitHub Copilot relate to copyright. The model that powers Copilot is trained on a broad collection of publicly accessible code, which may include copyrighted code, and Copilot's suggestions (in rare instances) may resemble the code its model was trained on. Here's some basic information you should know about these considerations:
 
@@ -1017,7 +1021,7 @@ Our experience shows that matching suggestions are most likely to occur in two s
 
 In Copilot, you can opt whether to allow Copilot to suggest code completions that match publicly available code on GitHub.com. For more information, see "Configuring GitHub Copilot settings on GitHub.com". If you have allowed suggestions that match public code, GitHub Copilot can provide you with details about the matching code when you accept such suggestions. Matching code does not necessarily mean copyright infringement, so it is ultimately up to the user to determine whether to use the suggestion, and what and who to attribute (along with other license compliance) in appropriate circumstances.
 
-#### Does GitHub Copilot include a filtering mechanism to mitigate risk?
+### Does GitHub Copilot include a filtering mechanism to mitigate risk?
 
 Yes, GitHub Copilot does include an optional code referencing filter to detect and suppress certain suggestions that match public code on GitHub.
 
@@ -1029,11 +1033,11 @@ GitHub Copilot also includes filters to block offensive language in the prompts 
 
 In addition to off-topic, harmful, and offensive output filters, GitHub Copilot also scans the outputs for vulnerable code.
 
-#### Can GitHub Copilot introduce insecure code in its suggestions?
+### Can GitHub Copilot introduce insecure code in its suggestions?
 
 Public code may contain insecure coding patterns, bugs, or references to outdated APIs or idioms. When GitHub Copilot synthesizes code suggestions based on this data, it can also synthesize code that contains these undesirable patterns. Copilot has filters in place that either block or notify users of insecure code patterns that are detected in Copilot suggestions. These filters target the most common vulnerable coding patterns, including hardcoded credentials, SQL injections, and path injections. Additionally, in recent years we've provided tools such as GitHub Advanced Security, GitHub Actions, Dependabot, and CodeQL to open source projects to help improve code quality. Of course, you should always use GitHub Copilot together with good testing and code review practices and security tools, as well as your own judgment.
 
-#### Is GitHub Copilot intended to fully automate code generation and replace developers?
+### Is GitHub Copilot intended to fully automate code generation and replace developers?
 
 No. GitHub Copilot is a tool intended to make developers more efficient. It's not intended to replace developers.
 
@@ -1041,10 +1045,10 @@ Developers should use exactly the same sorts of safeguards and diligence with Co
 
 Practices such as rigorous functionality testing, code scanning, security testing, etc. should continue policies with Copilot's suggestions. Moreover, you should make sure your code editor or editor does not automatically compile or run generated code before you review it.
 
-#### Does GitHub Copilot support accessibility features?
+### Does GitHub Copilot support accessibility features?
 
 We are conducting internal testing of GitHub Copilot's ease of use by developers with disabilities and working to ensure that GitHub Copilot is accessible to all developers. Learn more about accessibility at GitHub and view our detailed documentation on various accessibility topics and features, including instructions for using our products with screen readers and other assistive technologies at our GitHub Accessibility website.
 
-#### Will GitHub Copilot work as well using languages other than English?
+### Will GitHub Copilot work as well using languages other than English?
 
 Given public sources are predominantly in English, GitHub Copilot will likely work less well in scenarios where natural language prompts provided by the developer are not in English and/or are grammatically incorrect. Therefore, non-English speakers might experience a lower quality of service.
