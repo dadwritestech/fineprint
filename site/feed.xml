@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Mon, 14 Dec 2026 14:24:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 14:05:56 +0000</lastBuildDate>
+<item><title>DeepSeek api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/f2f2e5cafa-deepseek-api-pricing.html</link>
+<guid isPermaLink="false">f2f2e5cafa-deepseek-api-pricing</guid><pubDate>Mon, 14 Dec 2026 14:19:45 +0000</pubDate>
+<category>deepseek</category><category>pricing</category>
+<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/f2f2e5cafa-deepseek-api-pricing.diff . Page: https://api-docs.deepseek.com/quick_start/pricing</description></item>
+<item><title>Groq rate-limits: 8 line(s) added, 8 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/0b16d590f4-groq-rate-limits.html</link>
+<guid isPermaLink="false">0b16d590f4-groq-rate-limits</guid><pubDate>Mon, 14 Dec 2026 14:19:45 +0000</pubDate>
+<category>groq</category><category>limits</category>
+<description>8 line(s) added, 8 removed. (+8/-8 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/0b16d590f4-groq-rate-limits.diff . Page: https://console.groq.com/docs/rate-limits</description></item>
 <item><title>OpenAI api-pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/8bb62fdc3e-openai-api-pricing.html</link>
 <guid isPermaLink="false">8bb62fdc3e-openai-api-pricing</guid><pubDate>Sun, 13 Dec 2026 21:48:27 +0000</pubDate>
 <category>openai</category><category>pricing</category>
@@ -234,12 +242,4 @@
 <guid isPermaLink="false">851fdb5f33-mistral-models</guid><pubDate>Sat, 28 Nov 2026 20:12:17 +0000</pubDate>
 <category>mistral</category><category>deprecations</category>
 <description>0 line(s) added, 4 removed (around &quot;Mistral Multimodal Embed&quot;). (+0/-4 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/851fdb5f33-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
-<item><title>Mistral changelog: 34 line(s) added, 34 removed (around &quot;Secrets Manager — store and inject secrets in Studio&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/b06d635e20-mistral-changelog.html</link>
-<guid isPermaLink="false">b06d635e20-mistral-changelog</guid><pubDate>Fri, 27 Nov 2026 21:23:59 +0000</pubDate>
-<category>mistral</category><category>changelog</category>
-<description>34 line(s) added, 34 removed (around &quot;Secrets Manager — store and inject secrets in Studio&quot;). (+34/-34 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/b06d635e20-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
-<item><title>Mistral pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/6fba3dbaac-mistral-pricing.html</link>
-<guid isPermaLink="false">6fba3dbaac-mistral-pricing</guid><pubDate>Fri, 27 Nov 2026 21:23:59 +0000</pubDate>
-<category>mistral</category><category>pricing</category>
-<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/6fba3dbaac-mistral-pricing.diff . Page: https://mistral.ai/pricing</description></item>
 </channel></rss>

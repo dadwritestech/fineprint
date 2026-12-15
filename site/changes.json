@@ -16267,5 +16267,39 @@
   "added": 1,
   "removed": 1,
   "diff": "diffs/8bb62fdc3e-openai-api-pricing.diff"
+ },
+ {
+  "id": "f2f2e5cafa-deepseek-api-pricing",
+  "v": 2,
+  "date": "2026-12-14T14:19:45Z",
+  "sha": "f2f2e5cafaeca0a1cbebfc6a0feedfd15529317e",
+  "page": "deepseek/api-pricing",
+  "vendor": "deepseek",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://api-docs.deepseek.com/quick_start/pricing",
+  "summary": "2 line(s) added, 2 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 2,
+  "removed": 2,
+  "diff": "diffs/f2f2e5cafa-deepseek-api-pricing.diff"
+ },
+ {
+  "id": "0b16d590f4-groq-rate-limits",
+  "v": 2,
+  "date": "2026-12-14T14:19:45Z",
+  "sha": "0b16d590f4ab22f8906a929c46864b542f5bbbc4",
+  "page": "groq/rate-limits",
+  "vendor": "groq",
+  "slug": "rate-limits",
+  "kind": "limits",
+  "url": "https://console.groq.com/docs/rate-limits",
+  "summary": "8 line(s) added, 8 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 8,
+  "removed": 8,
+  "diff": "diffs/0b16d590f4-groq-rate-limits.diff"
  }
 ]
