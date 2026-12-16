@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>deepseek/news: 14 line(s) added, 0 removed.</title><link rel="alternate" type="application/rss+xml" title="fineprint" href="../feed.xml">
+<style>
+:root{--paper:#f6f3ec;--ink:#1d1b17;--muted:#6f685c;--rule:#d9d2c3;--red:#b3261e;--add:#e3f1e0;--del:#f7e1de;--card:#fffdf8}
+@media (prefers-color-scheme:dark){:root{--paper:#16140f;--ink:#ece6d9;--muted:#9a917f;--rule:#38332a;--red:#ff7a6e;--add:#1d3320;--del:#3d1f1b;--card:#1d1a14}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:40px 24px 80px}
+header.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double var(--ink);padding-bottom:14px;margin-bottom:28px;gap:16px;flex-wrap:wrap}
+.brand{font-size:30px;font-weight:700;letter-spacing:-.5px;text-decoration:none}
+.brand span{color:var(--red)}
+.tag{font:13px/1.4 ui-monospace,"Cascadia Mono",Consolas,monospace;color:var(--muted)}
+h1{font-size:40px;line-height:1.1;margin:0 0 6px;letter-spacing:-.8px}
+.lede{color:var(--muted);margin:0 0 30px;max-width:640px}
+.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:13px}
+.vendors{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:0 0 40px}
+.vendors a{display:block;background:var(--card);border:1px solid var(--rule);padding:14px 16px;text-decoration:none}
+.vendors a:hover{border-color:var(--ink)}
+.vendors b{display:block;font-size:18px}
+.month{font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:34px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+ol.tl{list-style:none;margin:0;padding:0}
+ol.tl li{display:grid;grid-template-columns:92px 1fr;gap:4px 18px;padding:12px 0;border-bottom:1px dotted var(--rule)}
+ol.tl li.minor{opacity:.55}
+.date{font:13px/1.9 ui-monospace,Consolas,monospace;color:var(--muted)}
+.what{font-size:17px}
+.meta{grid-column:2;font:12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+.chip{border:1px solid var(--rule);padding:0 6px;border-radius:2px}
+.plus{color:#2e7d32}.minus{color:var(--red)}
+.note{border-left:3px solid var(--red);padding:8px 14px;background:var(--card);color:var(--muted);font-size:14px;margin:0 0 26px}
+pre.diff{background:var(--card);border:1px solid var(--rule);padding:12px 0;overflow-x:auto;font:12.5px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+pre.diff span{display:block;padding:0 14px}
+pre.diff .a{background:var(--add)}pre.diff .d{background:var(--del)}pre.diff .h{color:var(--muted)}
+footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--rule);padding-top:14px}
+</style></head><body><div class="wrap">
+<header class="top"><a class="brand" href="../index.html">fine<span>print</span></a>
+<span class="tag">what AI companies quietly changed &middot; <a href="../feed.xml">RSS</a></span></header>
+<p class="mono">2026-12-15 14:01 UTC &middot; deepseek/news &middot; <a href="https://api-docs.deepseek.com/updates">live page</a></p>
+<h1 style="font-size:28px">14 line(s) added, 0 removed.</h1>
+<p class="note">Summary by fallback. It may be wrong; the diff below is what actually changed.
+Raw: <a href="19ed88b7e5-deepseek-news.diff">19ed88b7e5-deepseek-news.diff</a> &middot;
+commit <a href="https://github.com/dadwritestech/fineprint/commit/19ed88b7e5aad9da913e427e7d9c46a5bfcdeb97">19ed88b7e5</a></p>
+<pre class="diff"><span class="h">diff --git a/snapshots/deepseek/news.md b/snapshots/deepseek/news.md</span><span class="h">index 532d26d..cbaf424 100644</span><span class="h">--- a/snapshots/deepseek/news.md</span><span class="h">+++ b/snapshots/deepseek/news.md</span><span class="h">@@ -3,4 +3,28 @@</span><span class=""> # Change Log</span><span class=""> </span><span class="a">+DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App &amp; API. The API calling method and pricing remain unchanged — simply use `deepseek-flash` to access the latest model.</span><span class="a">+</span><span class="a">+Performance–time Pareto improvement</span><span class="a">+</span><span class="a">+Compared with DeepSeek-V4.1-Flash-1017, the new model delivers substantial improvements across benchmarks:</span><span class="a">+</span><span class="a">+- Terminal Bench 4.1: 61.1</span><span class="a">+- Terminal Bench Science 0.1: 46.5</span><span class="a">+- SWE-sweep: 13.1</span><span class="a">+- OSWorld V2.1: 83.3*</span><span class="a">+- THU-ResearchMath: 65.7</span><span class="a">+</span><span class="a">+Note: The coding agent scores for v4.1-flash-1214 were obtained using the Claude Code harness; OSWorld V2.1 scores marked with * are evaluated on the official offline subset (82 tasks without internet access) to prevent models from retrieving answers online; THU-ResearchMath is a private test set comprising 65 research-level mathematics problems from Tsinghua University.</span><span class="a">+</span><span class="a">+With total output length similar to the previous version, the new model uses parallel tool calls to significantly reduce the number of waits for tool results and greatly shortens end-to-end task time.</span><span class="a">+</span><span class="a">+Computer Use</span><span class="a">+</span><span class="a">+DeepSeek-V4.1-Flash-1214 substantially improves its ability to autonomously operate a computer for long-horizon tasks. With an agent harness, once granted the required permissions and clear instructions, the model can operate the computer in the background, read screen information and carry out a series of operations to complete the task. It is supported in frameworks including DeepSeek Harness, Codex, Claude Code, and OpenCode, and works with Computer Use backends such as DSH CUA, Trycua, and Codex CUA. See Computer Use for setup.</span><span class="a">+</span><span class="a">+Stronger project building and self-improvement</span><span class="a">+</span><span class="a">+Building complete projects from scratch with fewer prompts and reference materials continues to improve, including 3D modeling and reconstructing dynamic scenes from video. Capabilities needed for model self-training, such as kernel authoring and infrastructure/framework design, are also stronger.</span><span class="a">+</span><span class=""> In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to developers: enable the corresponding parameters in the existing APIs to get conversation features such as web search, file input and URL reading, with the tool calls and context assembly handled by the service.</span><span class=""> </span></pre>
+<p><a href="../deepseek.html">&larr; DeepSeek timeline</a></p>
+<footer>Snapshots of public, logged-out pages, normalized to markdown and committed to git.
+One-line summaries are written by a local LLM and can be wrong: every entry links the raw diff, which is the source of truth.
+History before the first live fetch is reconstructed from Wayback Machine captures sampled about weekly, so dates are "first seen in a capture", not exact change times.</footer>
+</div></body></html>

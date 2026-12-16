@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Tue, 15 Dec 2026 14:05:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:43:28 +0000</lastBuildDate>
+<item><title>DeepSeek news: 14 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/19ed88b7e5-deepseek-news.html</link>
+<guid isPermaLink="false">19ed88b7e5-deepseek-news</guid><pubDate>Tue, 15 Dec 2026 14:01:33 +0000</pubDate>
+<category>deepseek</category><category>changelog</category>
+<description>14 line(s) added, 0 removed. (+14/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/19ed88b7e5-deepseek-news.diff . Page: https://api-docs.deepseek.com/updates</description></item>
+<item><title>GitHub Copilot plans: 48 line(s) added, 44 removed (around &quot;Frequently asked questions&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/9d222d9f94-github-copilot-plans.html</link>
+<guid isPermaLink="false">9d222d9f94-github-copilot-plans</guid><pubDate>Tue, 15 Dec 2026 14:01:33 +0000</pubDate>
+<category>github-copilot</category><category>pricing</category>
+<description>48 line(s) added, 44 removed (around &quot;Frequently asked questions&quot;). (+48/-44 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/9d222d9f94-github-copilot-plans.diff . Page: https://github.com/features/copilot/plans</description></item>
+<item><title>OpenAI chatgpt-pricing: 149 line(s) added, 74 removed (around &quot;Trusted by teams at&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/918dbca490-openai-chatgpt-pricing.html</link>
+<guid isPermaLink="false">918dbca490-openai-chatgpt-pricing</guid><pubDate>Tue, 15 Dec 2026 14:01:33 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>149 line(s) added, 74 removed (around &quot;Trusted by teams at&quot;). (+149/-74 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/918dbca490-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
 <item><title>DeepSeek api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/f2f2e5cafa-deepseek-api-pricing.html</link>
 <guid isPermaLink="false">f2f2e5cafa-deepseek-api-pricing</guid><pubDate>Mon, 14 Dec 2026 14:19:45 +0000</pubDate>
 <category>deepseek</category><category>pricing</category>
@@ -230,16 +242,4 @@
 <guid isPermaLink="false">7a86bf3da5-xai-models-pricing</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
 <category>xai</category><category>pricing</category>
 <description>3 line(s) added, 3 removed (around &quot;Additional information regarding models&quot;). (+3/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7a86bf3da5-xai-models-pricing.diff . Page: https://docs.x.ai/developers/models</description></item>
-<item><title>xAI privacy: 1 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/65e0b1d68a-xai-privacy.html</link>
-<guid isPermaLink="false">65e0b1d68a-xai-privacy</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>xai</category><category>privacy</category>
-<description>1 line(s) added, 0 removed. (+1/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/65e0b1d68a-xai-privacy.diff . Page: https://x.ai/legal/privacy-policy</description></item>
-<item><title>xAI terms-of-service: 1 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/c860232220-xai-terms-of-service.html</link>
-<guid isPermaLink="false">c860232220-xai-terms-of-service</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>xai</category><category>terms</category>
-<description>1 line(s) added, 0 removed. (+1/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/c860232220-xai-terms-of-service.diff . Page: https://x.ai/legal/terms-of-service</description></item>
-<item><title>Mistral models: 0 line(s) added, 4 removed (around &quot;Mistral Multimodal Embed&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/851fdb5f33-mistral-models.html</link>
-<guid isPermaLink="false">851fdb5f33-mistral-models</guid><pubDate>Sat, 28 Nov 2026 20:12:17 +0000</pubDate>
-<category>mistral</category><category>deprecations</category>
-<description>0 line(s) added, 4 removed (around &quot;Mistral Multimodal Embed&quot;). (+0/-4 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/851fdb5f33-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
 </channel></rss>
