@@ -20,8 +20,8 @@ The Batch/Background Rate Limit caps the total input tokens queued for a model. 
 
 Other important things worth noting:
 
-- Rate limits are defined at the organization level and at the project level, not user level.
-- Rate limits vary by the model being used.
+- Model rate limits apply to organizations and projects. Limits vary by model.
+- Requests to the Costs API from the same network can share a rate limit across organizations.
 - For long context models like GPT-5.5, there is a separate rate limit for long context requests. You can view these rate limits in developer console.
 - OpenAI sets an approved monthly usage limit for each organization. This is separate from the spend limits that you can configure for an organization or project.
 - Some model families have shared rate limits. Any models listed under a "shared limit" in your organizations limit page share a rate limit between them. For example, if the listed shared TPM is 3.5M, all calls to any model in the given "shared limit" list will count towards that 3.5M.
@@ -123,7 +123,7 @@ If `Retry-After` is missing, increase the delay between retries and add a small 
 
 A `slow_down` error can occur even when your traffic is within its requests-per-minute and tokens-per-minute limits. It reflects how quickly traffic increased, not whether you exhausted those limits.
 
-As a rule of thumb, once your traffic reaches 1 million input tokens per minute (TPM), increase it by no more than 50% every 15 minutes. The exact point at which the ramp-rate limit applies can vary by model and traffic conditions.
+As a rule of thumb, once your traffic reaches 1 million input tokens per minute (TPM) or 100 concurrent sessions for the Live API, increase it by no more than 50% every 15 minutes. The exact point at which the ramp-rate limit applies can vary by model and traffic conditions.
 
 Enterprise customers whose pay-as-you-go traffic routinely hits ramp-rate limits can consider Scale Tier for more predictable capacity on eligible models. For GPT-5.6 and later models, see Reserved Tier. Capacity tiers don't change how you should handle a `slow_down` response: follow `Retry-After` when it's present, reduce traffic, and ramp gradually.
 
@@ -180,31 +180,7 @@ Limit retries and handle the final error
 TypeScript
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25import OpenAI from "openai";
+import OpenAI from "openai";
 
 const client = new OpenAI({ maxRetries: 1 });
 
@@ -232,27 +208,7 @@ try {
 ```
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21import sys
+import sys
 
 from openai import OpenAI, RateLimitError
 
@@ -276,51 +232,7 @@ print(response.output_text)
 ```
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45package main
+package main
 
 import (
 	"context"
@@ -368,35 +280,7 @@ func main() {
 ```
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29import com.openai.client.okhttp.OpenAIOkHttpClient;
+import com.openai.client.okhttp.OpenAIOkHttpClient;
 import com.openai.errors.RateLimitException;
 import com.openai.models.Reasoning;
 import com.openai.models.ReasoningEffort;
@@ -428,42 +312,7 @@ try {
 ```
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36using System.ClientModel;
+using System.ClientModel;
 using System.ClientModel.Primitives;
 using System.Text.Json.Nodes;
 using OpenAI.Responses;
@@ -502,27 +351,7 @@ catch (ClientResultException error) when (error.Status == 429
 ```
 
 ```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21require "openai"
+require "openai"
 
 client = OpenAI::Client.new(max_retries: 1)
 
@@ -551,11 +380,11 @@ If you use a raw HTTP client or coordinate a queue across workers, you may need 
 
 - Retry a request only if the failure is temporary. For a valid `Retry-After` header, wait at least the specified time. Otherwise, increase the delay exponentially and add a small random delay (jitter) so workers don't all retry at once.
 - Limit both the number of attempts and the total elapsed time. SDK support for long server delays varies by version. If the server delay exceeds your budget, defer the work. The SDK can return the original error when it can't wait that long. A per-attempt timeout doesn't bound the whole operation. Stop when the caller cancels or its deadline expires.
-- For sustained traffic, pace requests across workers or use the Batch API for work that can wait.
+- Pace requests across workers so their combined usage stays within your request and token limits. Use the Batch API for work that can wait.
 
-#### Reduce the `max_tokens` to match the size of your completions
+#### Match the output token limit to your expected response size
 
-Your rate limit is calculated as the maximum of `max_tokens` and the estimated number of tokens based on the character count of your request. Try to set the `max_tokens` value as close to your expected response size as possible.
+An output limit that's too high can cause rate limit errors. Use `max_output_tokens` for Responses, `max_completion_tokens` for Chat Completions, or `max_tokens` for legacy Completions. For reasoning models, allow for reasoning tokens as well as visible output.
 
 #### Batching requests
 
