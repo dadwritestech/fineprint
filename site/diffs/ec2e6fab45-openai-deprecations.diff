@@ -1,0 +1,54 @@
+diff --git a/snapshots/openai/deprecations.md b/snapshots/openai/deprecations.md
+index 02356bd..979bc5c 100644
+--- a/snapshots/openai/deprecations.md
++++ b/snapshots/openai/deprecations.md
+@@ -21,10 +21,4 @@ See feature and endpoint deprecations for other upcoming API shutdowns.
+ | Shutdown date | Affected model | Status | Recommended replacement | Notice date |
+ |---|---|---|---|---|
+-| Dec 11, 2026 | `gpt-5`, `gpt-5-2025-08-07` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 |
+-| Dec 11, 2026 | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | Deprecated | `gpt-6.1-terra` | Jun 11, 2026 |
+-| Dec 11, 2026 | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | Deprecated | `gpt-6-luna` | Jun 11, 2026 |
+-| Dec 11, 2026 | `gpt-5-pro`, `gpt-5-pro-2025-10-06` | Deprecated | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
+-| Dec 11, 2026 | `o3`, `o3-2025-04-16` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 |
+-| Dec 11, 2026 | `o3-pro`, `o3-pro-2025-06-10` | Deprecated | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
+ | Jan 6, 2027 | `tts-1` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
+ | Jan 6, 2027 | `tts-1-hd` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
+@@ -92,5 +86,9 @@ Check which parameters and tools the recommended replacement supports.
+ - In Codex, invoke the OpenAI Docs skill with `$openai-docs` and ask it to migrate your project to the recommended replacement.
+ 
+-Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.
++Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.
++
++Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels. Use the same grader and rubric to score saved and new outputs.
++
++If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.
+ 
+ ## Update to OpenAI's self-serve fine-tuning
+@@ -104,6 +102,7 @@ Save the job and file IDs together so you know which files each job used or prod
+ 1. List your jobs. While `has_more` is `true`, pass the last job's `id` as `after` to get the next page. If you only need one job and know its ID, retrieve that job instead.
+ 2. Save one record per job with `id`, `model` (the base model), `fine_tuned_model`, `training_file`, `validation_file`, and the full `result_files` array. The `fine_tuned_model` and `validation_file` fields can be `null`, and `result_files` can be empty.
+-3. If you use checkpoint models, list the job's checkpoints and save each `fine_tuned_model_checkpoint` with the job's `id`. To get the next page, pass the last checkpoint's `id` as `after`.
+-4. Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
++3. If you need training history, list each job's events and save them with the job's `id`. While `has_more` is `true`, pass the last event's `id` as `after` to get the next page.
++4. If you use checkpoint models, list the job's checkpoints and save each `fine_tuned_model_checkpoint` with the job's `id`. To get the next page, pass the last checkpoint's `id` as `after`.
++5. Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
+ 
+ The following endpoints under `/v1/fine_tuning` will shut down on December 15.
+@@ -116,4 +115,6 @@ The following endpoints under `/v1/fine_tuning` will shut down on December 15.
+ | `/model_limits` | You can no longer retrieve training limits through the API. |
+ 
++To revoke a project's access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.
++
+ Use `GET /v1/models` to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
+ 
+@@ -126,4 +127,10 @@ Use `GET /v1/models` to find fine-tuned models your project can access. You can
+ | Shutdown date | Affected model or feature | Listed replacement | Notice date |
+ |---|---|---|---|
++| Dec 11, 2026 | `gpt-5`, `gpt-5-2025-08-07` | `gpt-6.2-sol` | Jun 11, 2026 |
++| Dec 11, 2026 | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | `gpt-6.1-terra` | Jun 11, 2026 |
++| Dec 11, 2026 | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | `gpt-6-luna` | Jun 11, 2026 |
++| Dec 11, 2026 | `gpt-5-pro`, `gpt-5-pro-2025-10-06` | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
++| Dec 11, 2026 | `o3`, `o3-2025-04-16` | `gpt-6.2-sol` | Jun 11, 2026 |
++| Dec 11, 2026 | `o3-pro`, `o3-pro-2025-06-10` | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
+ | Dec 1, 2026 | `gpt-image-1-mini` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Jun 2, 2026 |
+ | Dec 1, 2026 | `gpt-image-1.5`, `gpt-image-1.5-2025-12-16` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Jun 2, 2026 |
