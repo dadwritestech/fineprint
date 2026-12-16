@@ -486,13 +486,7 @@ Free
 - Anthropic Claude Sonnet 5
 - Anthropic Claude Sonnet 5.5
 - Anthropic Claude Opus 5.5
-- OpenAI GPT-5 mini
-- OpenAI GPT-5.2
-- OpenAI GPT-5.2-Codex
 - OpenAI GPT-5.3-Codex
-- OpenAI GPT-5.4
-- OpenAI GPT-5.4 mini
-- OpenAI GPT-5.5
 - OpenAI GPT-5.6 Sol
 - OpenAI GPT-5.6 Luna
 - OpenAI GPT-6 Astra
@@ -506,16 +500,15 @@ Free
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
-- Google Gemini 3.7 Flash
 - Google Gemini 3.8 Flash
 - Google Gemini 4 Argon
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
-- xAI Grok 4.5
 - xAI Grok 4.6
 - xAI Grok 4.7
 - Kimi K3
+- Kimi K3.1 Pro
 
 Pro
 
@@ -529,13 +522,7 @@ Pro
 - Anthropic Claude Sonnet 5
 - Anthropic Claude Sonnet 5.5
 - Anthropic Claude Opus 5.5
-- OpenAI GPT-5 mini
-- OpenAI GPT-5.2
-- OpenAI GPT-5.2-Codex
 - OpenAI GPT-5.3-Codex
-- OpenAI GPT-5.4
-- OpenAI GPT-5.4 mini
-- OpenAI GPT-5.5
 - OpenAI GPT-5.6 Sol
 - OpenAI GPT-5.6 Luna
 - OpenAI GPT-6 Astra
@@ -549,16 +536,15 @@ Pro
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
-- Google Gemini 3.7 Flash
 - Google Gemini 3.8 Flash
 - Google Gemini 4 Argon
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
-- xAI Grok 4.5
 - xAI Grok 4.6
 - xAI Grok 4.7
 - Kimi K3
+- Kimi K3.1 Pro
 
 Pro+
 
@@ -572,13 +558,7 @@ Pro+
 - Anthropic Claude Sonnet 5
 - Anthropic Claude Sonnet 5.5
 - Anthropic Claude Opus 5.5
-- OpenAI GPT-5 mini
-- OpenAI GPT-5.2
-- OpenAI GPT-5.2-Codex
 - OpenAI GPT-5.3-Codex
-- OpenAI GPT-5.4
-- OpenAI GPT-5.4 mini
-- OpenAI GPT-5.5
 - OpenAI GPT-5.6 Sol
 - OpenAI GPT-5.6 Luna
 - OpenAI GPT-6 Astra
@@ -592,16 +572,15 @@ Pro+
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
-- Google Gemini 3.7 Flash
 - Google Gemini 3.8 Flash
 - Google Gemini 4 Argon
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
-- xAI Grok 4.5
 - xAI Grok 4.6
 - xAI Grok 4.7
 - Kimi K3
+- Kimi K3.1 Pro
 
 Max
 
@@ -615,13 +594,7 @@ Max
 - Anthropic Claude Sonnet 5
 - Anthropic Claude Sonnet 5.5
 - Anthropic Claude Opus 5.5
-- OpenAI GPT-5 mini
-- OpenAI GPT-5.2
-- OpenAI GPT-5.2-Codex
 - OpenAI GPT-5.3-Codex
-- OpenAI GPT-5.4
-- OpenAI GPT-5.4 mini
-- OpenAI GPT-5.5
 - OpenAI GPT-5.6 Sol
 - OpenAI GPT-5.6 Luna
 - OpenAI GPT-6 Astra
@@ -635,16 +608,15 @@ Max
 - Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
-- Google Gemini 3.7 Flash
 - Google Gemini 3.8 Flash
 - Google Gemini 4 Argon
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
-- xAI Grok 4.5
 - xAI Grok 4.6
 - xAI Grok 4.7
 - Kimi K3
+- Kimi K3.1 Pro
 
 Additional features
 
