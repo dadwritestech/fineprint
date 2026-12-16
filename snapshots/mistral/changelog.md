@@ -887,6 +887,6 @@ Migration guides
 
 Previous
 
-Glossary
+FAQ
 
 Next
