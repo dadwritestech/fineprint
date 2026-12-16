@@ -1,5 +1,7 @@
 <!-- fineprint snapshot: openai/api-pricing | source: https://developers.openai.com/api/docs/pricing -->
 
+Use Short for up to 272,000 input tokens. Above that, use Long where available. For GPT‑6.3 Astra, Long rates apply to the entire request.
+
 Speed
 
 Context length
@@ -52,10 +54,13 @@ GPT-Live bills voice sessions per second. To estimate the total cost, add any ba
 | Text | $0.60 | $2.40 | $0.06 |  |
 | Image | $0.80 | - | $0.08 |  |
 
-| Model | Details | Input | Output | Estimated cost |
+| Model | Use case | Audio input | Text input | Text output | Estimated cost |
+|---|---|---|---|---|---|
+| gpt-realtime-translate | Live translation | - | - | - | $0.034 / minute |
+| gpt-live-transcribe | Live transcription | - | - | - | $0.017 / minute |
+
+| Model | Modality | Input | Output | Estimated cost |
 |---|---|---|---|---|
-| gpt-realtime-translate | Live translation | - | - | $0.034 / minute |
-| gpt-live-transcribe | Live transcription | - | - | $0.017 / minute |
 | gpt-audio-1.5 | Audio | $32.00 | $64.00 | - |
 | Text | $2.50 | $10.00 | - |  |
 
@@ -112,7 +117,7 @@ OpenAI models on Amazon Bedrock, Google Cloud Vertex AI, and Microsoft Azure are
 
 Prices per 1M tokens.
 
-Fine-tuning is closed to new users. Existing users can continue training for the coming months. Fine-tuned models remain available for inference until their base models are deprecated. Deprecation timeline.
+Fine-tuning is closed to new users. Starting December 15, 2026, you can't submit new self-serve fine-tuning jobs. Fine-tuned models remain available for inference until their base models shut down. Deprecation timeline.
 
 Speed
 
