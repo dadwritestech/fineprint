@@ -7,6 +7,14 @@
 
 The latest updates, improvements, and fixes from Mistral AI.
 
+December 17, 2026
+
+Studio
+
+Workflows General Availability
+
+Learn more
+
 December 3, 2026
 
 Vibe Work
