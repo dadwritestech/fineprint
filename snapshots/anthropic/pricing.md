@@ -16,7 +16,7 @@ Try Claude
 - Memory across conversations
 - Connect your apps and tools
 - Create Artifacts
-- Claude Design, Slides, Docs
+- Claude Design, Slides, Docs, Sheets and Whiteboards
 
 ### Pro
 
@@ -33,7 +33,7 @@ Everything in Free, plus:
 - More usage than Free, every 5 hours and every week*
 - Fable, paid with usage credits New
 - Hand off and schedule tasks
-- Claude Data, plus Sheets and Whiteboards (beta)
+- Claude Data
 - Claude Code
 - Claude Duet§
 - Claude Science
@@ -109,10 +109,10 @@ Try Claude
 | Claude Data |  |  |  |  |
 | Claude Design |  |  |  |  |
 | Claude Docs |  |  |  |  |
-| Claude Motion (beta) |  |  |  |  |
-| New Claude Sheets (beta) |  |  |  |  |
+| Claude Motion |  |  |  |  |
+| Claude Sheets |  |  |  |  |
 | Claude Slides |  |  |  |  |
-| New Claude Whiteboards (beta) |  |  |  |  |
+| Claude Whiteboards |  |  |  |  |
 | Claude Code |  |  |  |  |
 | New Claude Duet |  |  |  |  |
 | Claude for Google Workspace (beta) |  |  |  |  |
@@ -202,8 +202,7 @@ $100
 Per seat / month if billed annually. $125 if billed monthly.
 
 - Claude Code and Claude Duet§
-- Claude Design, Slides, and Docs
-- Claude Data, plus Motion, Sheets, and Whiteboards (beta)
+- Claude Design, Slides, Docs, Sheets, Whiteboards, Motion, and Data
 - Claude Science
 - Microsoft 365, Claude Tag, and more
 - Enterprise search across your organization
@@ -277,10 +276,10 @@ Contact sales
 | Claude Data |  |  |  |
 | Claude Design |  |  |  |
 | Claude Docs |  |  |  |
-| Claude Motion (beta) |  |  |  |
-| New Claude Sheets (beta) |  |  |  |
+| Claude Motion |  |  |  |
+| Claude Sheets |  |  |  |
 | Claude Slides |  |  |  |
-| New Claude Whiteboards (beta) |  |  |  |
+| Claude Whiteboards |  |  |  |
 | Claude Code |  |  |  |
 | New Claude Duet |  | Private beta | Private beta |
 | Claude for Google Workspace (beta) |  |  |  |
