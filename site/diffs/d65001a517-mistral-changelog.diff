@@ -1,0 +1,11 @@
+diff --git a/snapshots/mistral/changelog.md b/snapshots/mistral/changelog.md
+index 3f3c74e..04d5d29 100644
+--- a/snapshots/mistral/changelog.md
++++ b/snapshots/mistral/changelog.md
+@@ -888,5 +888,5 @@ Migration guides
+ Previous
+ 
+-Glossary
++FAQ
+ 
+ Next
