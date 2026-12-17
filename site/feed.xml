@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Thu, 17 Dec 2026 06:04:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:21:53 +0000</lastBuildDate>
+<item><title>Anthropic api-release-notes: 19 line(s) added, 1 removed (around &quot;December 16, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/b080a9ec9f-anthropic-api-release-notes.html</link>
+<guid isPermaLink="false">b080a9ec9f-anthropic-api-release-notes</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>anthropic</category><category>changelog</category>
+<description>19 line(s) added, 1 removed (around &quot;December 16, 2026&quot;). (+19/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/b080a9ec9f-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
+<item><title>Anthropic pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/54a7a9e174-anthropic-pricing.html</link>
+<guid isPermaLink="false">54a7a9e174-anthropic-pricing</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>anthropic</category><category>pricing</category>
+<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/54a7a9e174-anthropic-pricing.diff . Page: https://claude.com/pricing</description></item>
+<item><title>OpenAI api-pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/4f61b501f7-openai-api-pricing.html</link>
+<guid isPermaLink="false">4f61b501f7-openai-api-pricing</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>openai</category><category>pricing</category>
+<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/4f61b501f7-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
+<item><title>OpenAI deprecations: 5 line(s) added, 11 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/7bbc7d4373-openai-deprecations.html</link>
+<guid isPermaLink="false">7bbc7d4373-openai-deprecations</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>openai</category><category>deprecations</category>
+<description>5 line(s) added, 11 removed. (+5/-11 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7bbc7d4373-openai-deprecations.diff . Page: https://developers.openai.com/api/docs/deprecations</description></item>
+<item><title>Perplexity api-pricing: 3 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/5064296d8b-perplexity-api-pricing.html</link>
+<guid isPermaLink="false">5064296d8b-perplexity-api-pricing</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>perplexity</category><category>pricing</category>
+<description>3 line(s) added, 2 removed. (+3/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/5064296d8b-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
+<item><title>Perplexity rate-limits: 3 line(s) added, 3 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/123d9890d4-perplexity-rate-limits.html</link>
+<guid isPermaLink="false">123d9890d4-perplexity-rate-limits</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
+<category>perplexity</category><category>limits</category>
+<description>3 line(s) added, 3 removed. (+3/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/123d9890d4-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
 <item><title>Cursor privacy: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/2cb9a6d62a-cursor-privacy.html</link>
 <guid isPermaLink="false">2cb9a6d62a-cursor-privacy</guid><pubDate>Wed, 16 Dec 2026 21:09:24 +0000</pubDate>
 <category>cursor</category><category>privacy</category>
@@ -218,28 +242,4 @@
 <guid isPermaLink="false">17a7f4bb39-openai-deprecations</guid><pubDate>Wed, 02 Dec 2026 02:48:31 +0000</pubDate>
 <category>openai</category><category>deprecations</category>
 <description>17 line(s) added, 15 removed. (+17/-15 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/17a7f4bb39-openai-deprecations.diff . Page: https://developers.openai.com/api/docs/deprecations</description></item>
-<item><title>Perplexity api-pricing: 2 line(s) added, 2 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/7d372157b4-perplexity-api-pricing.html</link>
-<guid isPermaLink="false">7d372157b4-perplexity-api-pricing</guid><pubDate>Wed, 02 Dec 2026 02:48:31 +0000</pubDate>
-<category>perplexity</category><category>pricing</category>
-<description>2 line(s) added, 2 removed. (+2/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7d372157b4-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
-<item><title>Perplexity rate-limits: 9 line(s) added, 4 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/7bbe78326c-perplexity-rate-limits.html</link>
-<guid isPermaLink="false">7bbe78326c-perplexity-rate-limits</guid><pubDate>Wed, 02 Dec 2026 02:48:31 +0000</pubDate>
-<category>perplexity</category><category>limits</category>
-<description>9 line(s) added, 4 removed. (+9/-4 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7bbe78326c-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
-<item><title>Anthropic model-deprecations: 4 line(s) added, 3 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/86d4bbd18d-anthropic-model-deprecations.html</link>
-<guid isPermaLink="false">86d4bbd18d-anthropic-model-deprecations</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>anthropic</category><category>deprecations</category>
-<description>4 line(s) added, 3 removed. (+4/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/86d4bbd18d-anthropic-model-deprecations.diff . Page: https://platform.claude.com/docs/en/about-claude/model-deprecations</description></item>
-<item><title>Anthropic pricing: 3 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/cd6c9dd870-anthropic-pricing.html</link>
-<guid isPermaLink="false">cd6c9dd870-anthropic-pricing</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>anthropic</category><category>pricing</category>
-<description>3 line(s) added, 1 removed. (+3/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/cd6c9dd870-anthropic-pricing.diff . Page: https://claude.com/pricing</description></item>
-<item><title>Anthropic rate-limits: 5 line(s) added, 6 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/956e7d8eec-anthropic-rate-limits.html</link>
-<guid isPermaLink="false">956e7d8eec-anthropic-rate-limits</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>anthropic</category><category>limits</category>
-<description>5 line(s) added, 6 removed. (+5/-6 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/956e7d8eec-anthropic-rate-limits.diff . Page: https://platform.claude.com/docs/en/api/rate-limits</description></item>
-<item><title>Cursor pricing: 47 line(s) added, 139 removed (around &quot;Compare features across plans.&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/4f9901147f-cursor-pricing.html</link>
-<guid isPermaLink="false">4f9901147f-cursor-pricing</guid><pubDate>Tue, 01 Dec 2026 02:21:54 +0000</pubDate>
-<category>cursor</category><category>pricing</category>
-<description>47 line(s) added, 139 removed (around &quot;Compare features across plans.&quot;). (+47/-139 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/4f9901147f-cursor-pricing.diff . Page: https://cursor.com/pricing</description></item>
 </channel></rss>

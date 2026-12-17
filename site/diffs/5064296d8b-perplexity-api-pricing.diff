@@ -1,0 +1,22 @@
+diff --git a/snapshots/perplexity/api-pricing.md b/snapshots/perplexity/api-pricing.md
+index 7df190a..1642f7f 100644
+--- a/snapshots/perplexity/api-pricing.md
++++ b/snapshots/perplexity/api-pricing.md
+@@ -7,5 +7,5 @@ This page shows pricing information to help you understand API costs.For billing
+ ## Orchestrator API Pricing
+ 
+-Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model's cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026. Through December 15, 2026, the Orchestrator API bills `perplexity/deepseek-v4.1-flash` and `perplexity/glm-5.3-flash` at $0.00 per million tokens.
++Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model's cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
+ 
+ ## Agent API Pricing
+@@ -121,8 +121,9 @@ The Decisions API answers yes/no, multiple-choice, and scored questions about te
+ | `pplx-decider-v1.3` | $0.02 | Free | None |
+ | `pplx-decider-flash-v1.3` | $0.01 | Free | None |
++| `guardian-1-decider` | $0.02 | Free | None |
+ | `pplx-decider-v1.2` | $0.02 | Free | None |
+ | `pplx-decider-flash-v1.2` | $0.01 | Free | None |
+ 
+-Aliases: `pplx-decider-latest` and `perplexity/pplx-decider-latest` select `pplx-decider-v1.3`. `pplx-decider-flash-latest` and `perplexity/pplx-decider-flash-latest` select `pplx-decider-flash-v1.3`. An alias bills at the rate of the model it selects. `pplx-decider-v1.1-27b` is a legacy alias of `pplx-decider-v1-27b`; both bill at $0.02.Billing unit: you pay for input tokens, plus web searches and URL fetches if you set `mode: "web_grounding"`. The `state`, every question, any images, fetched page text, and any search results added to the `state` count as input; the response reports the exact number as `usage.input_tokens`, so you can compute the token cost of a request from the response you already receive. A request with 600 input tokens costs $0.000012 on `pplx-decider-v1.3` or `pplx-decider-v1.2` and $0.000006 on `pplx-decider-flash-v1.3` or `pplx-decider-flash-v1.2`.
++Aliases: `pplx-decider-latest` and `perplexity/pplx-decider-latest` select `pplx-decider-v1.3`. `pplx-decider-flash-latest` and `perplexity/pplx-decider-flash-latest` select `pplx-decider-flash-v1.3`. `guardian-decider-latest` and `perplexity/guardian-decider-latest` select `guardian-1-decider`. An alias bills at the rate of the model it selects. `pplx-decider-v1.1-27b` is a legacy alias of `pplx-decider-v1-27b`; both bill at $0.02.Billing unit: you pay for input tokens, plus web searches and URL fetches if you set `mode: "web_grounding"`. The `state`, every question, any images, fetched page text, and any search results added to the `state` count as input; the response reports the exact number as `usage.input_tokens`, so you can compute the token cost of a request from the response you already receive. A request with 600 input tokens costs $0.000012 on `pplx-decider-v1.3`, `guardian-1-decider`, or `pplx-decider-v1.2` and $0.000006 on `pplx-decider-flash-v1.3` or `pplx-decider-flash-v1.2`.Batch: Decisions requests in the Batch API bill input tokens at the same prices. There is no separate batch price.
+ 
+ ### Web grounding

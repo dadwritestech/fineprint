@@ -1,0 +1,11 @@
+diff --git a/snapshots/openai/api-pricing.md b/snapshots/openai/api-pricing.md
+index 11eb27c..f23c4bf 100644
+--- a/snapshots/openai/api-pricing.md
++++ b/snapshots/openai/api-pricing.md
+@@ -1,5 +1,5 @@
+ <!-- fineprint snapshot: openai/api-pricing | source: https://developers.openai.com/api/docs/pricing -->
+ 
+-Use Short for up to 272,000 input tokens. Above that, use Long where available. For GPT‑6.3 Astra, Long rates apply to the entire request.
++For models and service tiers with Long rates, use Short for requests with up to 272,000 input tokens, including cached input. Above 272,000 input tokens, Long rates apply to all input and output tokens in that request.
+ 
+ Speed

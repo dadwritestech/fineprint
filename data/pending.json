@@ -1,26 +1,6 @@
 {
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "fa58e10e8c4ddff86c2b26c82b71f72707e770e5c8d4a2c4a17d46e0e7f8fdfa"
- },
- "anthropic/pricing": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "6d069c16381904b9f71fc1135f995a0856acc4f3daf50e7a66dc782dd97a46f1"
- },
- "openai/api-pricing": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "a2c49e8c57ac8f8d922bf5640d7f896fa328d8d8d4c5a3b5daffea33197a1ddd"
- },
- "openai/deprecations": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "721b0501fde265b21f4e3a0ef0e7022ed7085658d57e1fb988aed6b872511277"
- },
- "perplexity/api-pricing": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "b5e7d55b53a50c88e90103708c9728cb63051b212d385b1838b7e45ace9a664f"
- },
- "perplexity/rate-limits": {
-  "first_seen": "2026-12-17T05:59:39+00:00",
-  "sha256": "d63f2bf3df9a699b4cf02b5c3eadef7e4a64b43cf59aa226b9af57302465b2e2"
+ "mistral/changelog": {
+  "first_seen": "2026-12-17T13:17:32+00:00",
+  "sha256": "cf6a35d30a0bb19184ad673a29f002d69954bde2bdeb741124409d58e82176b6"
  }
 }

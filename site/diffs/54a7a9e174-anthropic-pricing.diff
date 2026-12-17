@@ -1,0 +1,11 @@
+diff --git a/snapshots/anthropic/pricing.md b/snapshots/anthropic/pricing.md
+index 2f3b2d8..4870de8 100644
+--- a/snapshots/anthropic/pricing.md
++++ b/snapshots/anthropic/pricing.md
+@@ -218,5 +218,5 @@ Per seat / month if billed annually. $125 if billed monthly.
+ ### Enterprise
+ 
+-For teams of 20+ with security or compliance needs
++For large businesses operating at scale
+ 
+ Get Enterprise planChat about your plan

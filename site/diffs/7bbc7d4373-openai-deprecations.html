@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>openai/deprecations: 5 line(s) added, 11 removed.</title><link rel="alternate" type="application/rss+xml" title="fineprint" href="../feed.xml">
+<style>
+:root{--paper:#f6f3ec;--ink:#1d1b17;--muted:#6f685c;--rule:#d9d2c3;--red:#b3261e;--add:#e3f1e0;--del:#f7e1de;--card:#fffdf8}
+@media (prefers-color-scheme:dark){:root{--paper:#16140f;--ink:#ece6d9;--muted:#9a917f;--rule:#38332a;--red:#ff7a6e;--add:#1d3320;--del:#3d1f1b;--card:#1d1a14}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:40px 24px 80px}
+header.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px double var(--ink);padding-bottom:14px;margin-bottom:28px;gap:16px;flex-wrap:wrap}
+.brand{font-size:30px;font-weight:700;letter-spacing:-.5px;text-decoration:none}
+.brand span{color:var(--red)}
+.tag{font:13px/1.4 ui-monospace,"Cascadia Mono",Consolas,monospace;color:var(--muted)}
+h1{font-size:40px;line-height:1.1;margin:0 0 6px;letter-spacing:-.8px}
+.lede{color:var(--muted);margin:0 0 30px;max-width:640px}
+.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:13px}
+.vendors{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:0 0 40px}
+.vendors a{display:block;background:var(--card);border:1px solid var(--rule);padding:14px 16px;text-decoration:none}
+.vendors a:hover{border-color:var(--ink)}
+.vendors b{display:block;font-size:18px}
+.month{font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:34px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+ol.tl{list-style:none;margin:0;padding:0}
+ol.tl li{display:grid;grid-template-columns:92px 1fr;gap:4px 18px;padding:12px 0;border-bottom:1px dotted var(--rule)}
+ol.tl li.minor{opacity:.55}
+.date{font:13px/1.9 ui-monospace,Consolas,monospace;color:var(--muted)}
+.what{font-size:17px}
+.meta{grid-column:2;font:12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
+.chip{border:1px solid var(--rule);padding:0 6px;border-radius:2px}
+.plus{color:#2e7d32}.minus{color:var(--red)}
+.note{border-left:3px solid var(--red);padding:8px 14px;background:var(--card);color:var(--muted);font-size:14px;margin:0 0 26px}
+pre.diff{background:var(--card);border:1px solid var(--rule);padding:12px 0;overflow-x:auto;font:12.5px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+pre.diff span{display:block;padding:0 14px}
+pre.diff .a{background:var(--add)}pre.diff .d{background:var(--del)}pre.diff .h{color:var(--muted)}
+footer{margin-top:50px;color:var(--muted);font-size:13px;border-top:1px solid var(--rule);padding-top:14px}
+</style></head><body><div class="wrap">
+<header class="top"><a class="brand" href="../index.html">fine<span>print</span></a>
+<span class="tag">what AI companies quietly changed &middot; <a href="../feed.xml">RSS</a></span></header>
+<p class="mono">2026-12-17 05:59 UTC &middot; openai/deprecations &middot; <a href="https://developers.openai.com/api/docs/deprecations">live page</a></p>
+<h1 style="font-size:28px">5 line(s) added, 11 removed.</h1>
+<p class="note">Summary by fallback. It may be wrong; the diff below is what actually changed.
+Raw: <a href="7bbc7d4373-openai-deprecations.diff">7bbc7d4373-openai-deprecations.diff</a> &middot;
+commit <a href="https://github.com/dadwritestech/fineprint/commit/7bbc7d4373262fa007742f2247eabbf6be99680c">7bbc7d4373</a></p>
+<pre class="diff"><span class="h">diff --git a/snapshots/openai/deprecations.md b/snapshots/openai/deprecations.md</span><span class="h">index 979bc5c..5c42eb4 100644</span><span class="h">--- a/snapshots/openai/deprecations.md</span><span class="h">+++ b/snapshots/openai/deprecations.md</span><span class="h">@@ -57,5 +57,4 @@ For speech migrations, see the Realtime API guide, the GPT-Live guide, and the t</span><span class=""> | Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date |</span><span class=""> |---|---|---|---|---|</span><span class="d">-| Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline. | May 7, 2026 |</span><span class=""> | Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and `service_tier: fast` or `priority` | Deprecated | The same models with EU data residency and Standard processing (`service_tier: default`), or the GPT-6.2 model family. | Nov 18, 2026 |</span><span class=""> | Feb 26, 2027 | `/v1/audio/translations` | Deprecated | `/v1/realtime/translations` | Aug 26, 2026 |</span><span class="h">@@ -94,17 +93,11 @@ If you have no saved results or only scores from a different grader, compare the</span><span class=""> ## Update to OpenAI&#x27;s self-serve fine-tuning</span><span class=""> </span><span class="d">-On December 15, 2026, OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.</span><span class="a">+The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026, ahead of the original January 6, 2027 cutoff for new jobs.</span><span class=""> </span><span class="d">-Before December 15, submit any new jobs and save any job details, training events, or checkpoint metrics you&#x27;ll need. After the shutdown, you won&#x27;t be able to check job status or history in the dashboard or through the API.</span><span class="a">+You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.</span><span class=""> </span><span class="d">-Save the job and file IDs together so you know which files each job used or produced.</span><span class="a">+Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.</span><span class=""> </span><span class="d">-1. List your jobs. While `has_more` is `true`, pass the last job&#x27;s `id` as `after` to get the next page. If you only need one job and know its ID, retrieve that job instead.</span><span class="d">-2. Save one record per job with `id`, `model` (the base model), `fine_tuned_model`, `training_file`, `validation_file`, and the full `result_files` array. The `fine_tuned_model` and `validation_file` fields can be `null`, and `result_files` can be empty.</span><span class="d">-3. If you need training history, list each job&#x27;s events and save them with the job&#x27;s `id`. While `has_more` is `true`, pass the last event&#x27;s `id` as `after` to get the next page.</span><span class="d">-4. If you use checkpoint models, list the job&#x27;s checkpoints and save each `fine_tuned_model_checkpoint` with the job&#x27;s `id`. To get the next page, pass the last checkpoint&#x27;s `id` as `after`.</span><span class="d">-5. Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.</span><span class="d">-</span><span class="d">-The following endpoints under `/v1/fine_tuning` will shut down on December 15.</span><span class="a">+These endpoints under `/v1/fine_tuning` return HTTP 410:</span><span class=""> </span><span class=""> | Endpoint | What changes |</span><span class="h">@@ -117,6 +110,4 @@ The following endpoints under `/v1/fine_tuning` will shut down on December 15.</span><span class=""> To revoke a project&#x27;s access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.</span><span class=""> </span><span class="d">-Use `GET /v1/models` to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.</span><span class="d">-</span><span class=""> | Date | Update |</span><span class=""> |---|---|</span><span class="h">@@ -127,4 +118,5 @@ Use `GET /v1/models` to find fine-tuned models your project can access. You can</span><span class=""> | Shutdown date | Affected model or feature | Listed replacement | Notice date |</span><span class=""> |---|---|---|---|</span><span class="a">+| Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Use existing models and manage checkpoint access | May 7, 2026 |</span><span class=""> | Dec 11, 2026 | `gpt-5`, `gpt-5-2025-08-07` | `gpt-6.2-sol` | Jun 11, 2026 |</span><span class=""> | Dec 11, 2026 | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | `gpt-6.1-terra` | Jun 11, 2026 |</span></pre>
+<p><a href="../openai.html">&larr; OpenAI timeline</a></p>
+<footer>Snapshots of public, logged-out pages, normalized to markdown and committed to git.
+One-line summaries are written by a local LLM and can be wrong: every entry links the raw diff, which is the source of truth.
+History before the first live fetch is reconstructed from Wayback Machine captures sampled about weekly, so dates are "first seen in a capture", not exact change times.</footer>
+</div></body></html>
