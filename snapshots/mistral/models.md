@@ -8,6 +8,22 @@ A list of all our available models, helping you explore their capabilities, perf
 
 Compare our models
 
+Mistral 5 Nano
+
+Mistral 5 Nano
+
+v5.0
+
+Compact open-weight MoE model built for high-volume, latency- and cost-sensitive reasoning and agentic tasks.
+
+Mistral 5 Flash
+
+Mistral 5 Flash
+
+v5.0
+
+Open-weight MoE model balancing frontier intelligence, speed, and cost for agentic and coding workloads.
+
 DeepSeek V4.1 Flash 1017
 
 DeepSeek V4.1 Flash 1017
@@ -75,6 +91,18 @@ Hybrid model unifying instruct, reasoning, and coding in a single efficient mode
 ## Generalist models
 
 Text and multimodal models for broad reasoning, coding, tool use, and agentic tasks.
+
+Mistral 5 Nano
+
+### Mistral 5 Nano
+
+Compact open-weight MoE model built for high-volume, latency- and cost-sensitive reasoning and agentic tasks.
+
+Mistral 5 Flash
+
+### Mistral 5 Flash
+
+Open-weight MoE model balancing frontier intelligence, speed, and cost for agentic and coding workloads.
 
 GLM-5.4
 
