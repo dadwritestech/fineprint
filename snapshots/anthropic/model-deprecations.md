@@ -231,3 +231,5 @@ Anthropic occasionally deprecates request parameters that no longer apply to cur
 | `temperature`, `top_p`, `top_k` | Removed in API version `2026-10-21` | Returns a 400 error. Earlier API versions return it when set to a non-default value on Claude 4.7 and later models and Claude Mythos Preview. | Omit and use prompting to guide model behavior. |
 
 For migration steps, see Migration guides.
+
+Discuss with ClaudeOpen as Markdown
