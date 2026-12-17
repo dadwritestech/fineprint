@@ -6,6 +6,10 @@ For release notes on Claude Apps, see the Release notes for Claude Apps in the C
 
 For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` repository.
 
+### December 17, 2026
+
+- Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available.
+
 ### December 16, 2026
 
 - OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the `telemetry-destinations-2026-08-11` beta header. See Migrate from the beta.
@@ -80,6 +84,10 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 - We've removed fast mode for Claude Opus 4.8. Requests to `claude-opus-4-8` with `speed: "fast"` now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove `speed` from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep `speed: "fast"`. See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode.
 - In Claude Managed Agents, update each agent that sets `speed: "fast"` on Claude Opus 4.8 (see Update semantics). To stay on that model, send a `model` object that leaves out `speed` and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired.
 - If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback for fast mode requests says what to set for `speed` with server-side fallback and with the SDK middleware.
+
+### November 24, 2026
+
+- We've added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud's Agent Platform. Setting a key or bucket needs Anthropic's approval. See Set a project's keys and buckets.
 
 ### November 23, 2026
 
@@ -994,3 +1002,5 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 ### May 10, 2024
 
 - Our prompt generator tool is now available in the Developer Console. The prompt generator helps you guide Claude to generate high-quality prompts tailored to your specific tasks. Read more in our prompt generator blog post.
+
+Discuss with ClaudeOpen as Markdown
