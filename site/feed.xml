@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Thu, 17 Dec 2026 13:21:53 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:15:23 +0000</lastBuildDate>
+<item><title>Mistral changelog: 4 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/682c181197-mistral-changelog.html</link>
+<guid isPermaLink="false">682c181197-mistral-changelog</guid><pubDate>Thu, 17 Dec 2026 13:17:32 +0000</pubDate>
+<category>mistral</category><category>changelog</category>
+<description>4 line(s) added, 0 removed. (+4/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/682c181197-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
 <item><title>Anthropic api-release-notes: 19 line(s) added, 1 removed (around &quot;December 16, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/b080a9ec9f-anthropic-api-release-notes.html</link>
 <guid isPermaLink="false">b080a9ec9f-anthropic-api-release-notes</guid><pubDate>Thu, 17 Dec 2026 05:59:39 +0000</pubDate>
 <category>anthropic</category><category>changelog</category>
@@ -238,8 +242,4 @@
 <guid isPermaLink="false">86950e3df2-openai-api-pricing</guid><pubDate>Wed, 02 Dec 2026 02:48:31 +0000</pubDate>
 <category>openai</category><category>pricing</category>
 <description>1 line(s) added, 2 removed. (+1/-2 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/86950e3df2-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
-<item><title>OpenAI deprecations: 17 line(s) added, 15 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/17a7f4bb39-openai-deprecations.html</link>
-<guid isPermaLink="false">17a7f4bb39-openai-deprecations</guid><pubDate>Wed, 02 Dec 2026 02:48:31 +0000</pubDate>
-<category>openai</category><category>deprecations</category>
-<description>17 line(s) added, 15 removed. (+17/-15 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/17a7f4bb39-openai-deprecations.diff . Page: https://developers.openai.com/api/docs/deprecations</description></item>
 </channel></rss>

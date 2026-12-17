@@ -16556,5 +16556,22 @@
   "added": 3,
   "removed": 3,
   "diff": "diffs/123d9890d4-perplexity-rate-limits.diff"
+ },
+ {
+  "id": "682c181197-mistral-changelog",
+  "v": 2,
+  "date": "2026-12-17T13:17:32Z",
+  "sha": "682c1811971f06782d329e556a5cd21503954f4e",
+  "page": "mistral/changelog",
+  "vendor": "mistral",
+  "slug": "changelog",
+  "kind": "changelog",
+  "url": "https://docs.mistral.ai/resources/changelogs",
+  "summary": "4 line(s) added, 0 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 4,
+  "removed": 0,
+  "diff": "diffs/682c181197-mistral-changelog.diff"
  }
 ]
