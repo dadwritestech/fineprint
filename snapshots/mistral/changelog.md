@@ -9,9 +9,97 @@ The latest updates, improvements, and fixes from Mistral AI.
 
 December 17, 2026
 
+Major releaseModelsAPI
+
+Mistral 5 Nano and Mistral 5 Flash in Public Preview
+
+Learn more
+
+December 17, 2026
+
 Studio
 
 Workflows General Availability
+
+Learn more
+
+December 16, 2026
+
+Studio
+
+Evaluation SDK updates (0.11.3 to 0.12.0)
+
+Learn more
+
+December 16, 2026
+
+Studio
+
+Triggers: signal running workflows and pause or resume triggers
+
+Learn more
+
+December 15, 2026
+
+Vibe Code
+
+Vibe security plugin for Vibe Desktop
+
+Learn more
+
+December 14, 2026
+
+StudioVibe Work
+
+Connectors: workspace scoping rollout and Marketplace submissions
+
+Learn more
+
+December 10, 2026
+
+Major releaseVibe WorkVibe Code
+
+Vibe Desktop on Linux
+
+Learn more
+
+December 9, 2026
+
+StudioAPI
+
+Agents SDK v1.2
+
+Learn more
+
+December 8, 2026
+
+Studio
+
+Search Toolkit: workflow-based ingestion
+
+Learn more
+
+December 7, 2026
+
+Major releaseStudio
+
+Knowledge in Studio
+
+Learn more
+
+December 7, 2026
+
+Vibe Code
+
+Vibe CLI 3.1.4 to 3.2.1
+
+Learn more
+
+December 3, 2026
+
+Major releaseModels
+
+Mistral Crash Dynamics (Crashtral) early preview
 
 Learn more
 
@@ -31,11 +119,67 @@ Workflows SDK v4
 
 Learn more
 
+December 2, 2026
+
+Major releaseAPIStudioVibe Work
+
+Output marking and Content Credentials
+
+Learn more
+
+December 2, 2026
+
+Major releaseModelsAPI
+
+Z.ai GLM 5.4 available on Mistral Cloud and the API
+
+Learn more
+
+November 30, 2026
+
+Studio
+
+DataSync in Private Preview
+
+Learn more
+
+November 30, 2026
+
+Major releaseModels
+
+Mistral Multimodal Embed (Clipstral) released
+
+Learn more
+
+November 17, 2026
+
+Major releaseVibe Work
+
+Unified Search in Vibe Work
+
+Learn more
+
 November 17, 2026
 
 Vibe WorkVibe Code
 
 Vibe Desktop: Work and Code in one app
+
+Learn more
+
+November 13, 2026
+
+Major releaseAPI
+
+Responses API in Public Preview
+
+Learn more
+
+November 12, 2026
+
+Major releaseStudioAPI
+
+Spending limits in the Admin Panel
 
 Learn more
 
