@@ -8,15 +8,13 @@ Context length
 
 Prices per 1M tokens.
 
-Standard
-
 |  | Prompt caching |  |  |  |  |
 |---|---|---|---|---|---|
 | Model | Input | Output | Cached input | 30m write | 12h write |
-| gpt-6.3-astra | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
-| gpt-6.2-sol | $2.00 | $10.00 | $0.10 | $2.50 | $5.00 |
-| gpt-6.1-terra | $1.00 | $5.00 | $0.05 | $1.25 | $2.50 |
-| gpt-6-luna | $0.10 | $0.50 | $0.01 | $0.125 | $0.25 |
+| gpt-6.3-astra | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
+| gpt-6.2-sol | $2.00$4.00 | $10.00$15.00 | $0.10$0.20 | $2.50$5.00 | $5.00$10.00 |
+| gpt-6.1-terra | $1.00$2.00 | $5.00$7.50 | $0.05$0.10 | $1.25$2.50 | $2.50$5.00 |
+| gpt-6-luna | $0.10$0.20 | $0.50$0.75 | $0.01$0.02 | $0.125$0.25 | $0.25$0.50 |
 
 For GPT‑6.3 Astra, GPT‑6.2 Astra, GPT‑6.2 Sol, GPT‑6.1 Terra, and GPT‑6 Luna, model token rates for eligible background requests are 30% below Standard for the 2‑hour completion window and 40% below Standard for the 8‑hour completion window.
 
@@ -76,16 +74,14 @@ Context length
 
 Prices per 1M tokens.
 
-Standard
-
 |  | Prompt caching |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | Category | Model | Input | Output | Cached input | 30m write | 12h write |
-| CyberTrusted Access: Daybreak | gpt-6-cyber | $20.00 | $100.00 | $2.00 | $25.00 | $50.00 |
-| Life SciencesTrusted Access: Rosalind | gpt-6-rosalind | $10.00 | $50.00 | $1.00 | $12.50 | $25.00 |
-| Legal model configurations | gpt-6.2-astra-law | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
-| Healthcare model configurations | gpt-6.3-astra-healthcare | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |
-| gpt-6.2-astra-healthcare | $8.00 | $40.00 | $0.40 | $10.00 | $20.00 |  |
+| CyberTrusted Access: Daybreak | gpt-6-cyber | $20.00$40.00 | $100.00$150.00 | $2.00$4.00 | $25.00$50.00 | $50.00$100.00 |
+| Life SciencesTrusted Access: Rosalind | gpt-6-rosalind | $10.00$20.00 | $50.00$75.00 | $1.00$2.00 | $12.50$25.00 | $25.00$50.00 |
+| Legal model configurations | gpt-6.2-astra-law | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
+| Healthcare model configurations | gpt-6.3-astra-healthcare | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
+| gpt-6.2-astra-healthcare | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |  |
 | ChatGPT | chat-latest | $5.00 | $30.00 | $0.50 | - | - |
 
 For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.  Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. For standalone FedRAMP endpoints, GPT-6 Rosalind rates are 10% above the corresponding global rates.
