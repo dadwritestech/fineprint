@@ -6,6 +6,12 @@ For release notes on Claude Apps, see the Release notes for Claude Apps in the C
 
 For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` repository.
 
+### December 18, 2026
+
+- We've launched images from MCP tools in beta for the MCP connector. With the `mcp-client-2026-11-21` beta header, Claude receives the images that a tool returns, and the response includes them in the `mcp_tool_result` block. See Get images from MCP tools.
+- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors.
+- Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version.
+
 ### December 17, 2026
 
 - Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available.
@@ -535,7 +541,7 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 
 ### May 12, 2026
 
-- Fast mode (research preview) now supports Claude Opus 4.7. Set `speed: "fast"` with `model: "claude-opus-4-7"` and the `fast-mode-2026-02-01` beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and access are the same as for Opus 4.6 fast mode; interested customers should join the waitlist.
+- Fast mode (research preview) now supports Claude Opus 4.7. Set `speed: "fast"` with `model: "claude-opus-4-7"` and the `fast-mode-2026-02-01` beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode.
 
 ### May 11, 2026
 
@@ -633,7 +639,7 @@ For updates to Claude Code, see the complete CHANGELOG.md in the `claude-code` r
 
 ### February 7, 2026
 
-- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the `speed` parameter. Fast mode is up to 2.5x as fast at premium pricing. Interested customers should join the fast mode waitlist.
+- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the `speed` parameter. Fast mode is up to 2.5x as fast at premium pricing. Access at launch is through a waitlist.
 
 ### February 5, 2026
 
