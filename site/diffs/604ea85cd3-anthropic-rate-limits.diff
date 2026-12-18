@@ -1,0 +1,9 @@
+diff --git a/snapshots/anthropic/rate-limits.md b/snapshots/anthropic/rate-limits.md
+index 6d1f754..7c0b71d 100644
+--- a/snapshots/anthropic/rate-limits.md
++++ b/snapshots/anthropic/rate-limits.md
+@@ -299,2 +299,4 @@ The following headers are returned:
+ 
+ The `anthropic-ratelimit-tokens-*` headers display the values for the most restrictive limit currently in effect. For instance, if you have exceeded the workspace per-minute token limit, the headers contain the workspace per-minute token rate limit values. If workspace limits do not apply, the headers return the total tokens remaining, where total is the sum of input and output tokens. To see which workspace a request counted against, read the `anthropic-workspace-id` response header, which carries the ID of the workspace that your API key or access token resolved to.
++
++Discuss with ClaudeOpen as Markdown

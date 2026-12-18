@@ -1,0 +1,9 @@
+diff --git a/snapshots/anthropic/api-pricing.md b/snapshots/anthropic/api-pricing.md
+index dbb89b8..a77a22a 100644
+--- a/snapshots/anthropic/api-pricing.md
++++ b/snapshots/anthropic/api-pricing.md
+@@ -561,2 +561,4 @@ Major credit cards are accepted for standard accounts. To buy credits or manage
+ 
+ For additional questions about pricing, contact support@anthropic.com.
++
++Discuss with ClaudeOpen as Markdown

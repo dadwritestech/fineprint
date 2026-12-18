@@ -1,0 +1,9 @@
+diff --git a/snapshots/anthropic/model-deprecations.md b/snapshots/anthropic/model-deprecations.md
+index 28fe2d1..30a4796 100644
+--- a/snapshots/anthropic/model-deprecations.md
++++ b/snapshots/anthropic/model-deprecations.md
+@@ -232,2 +232,4 @@ Anthropic occasionally deprecates request parameters that no longer apply to cur
+ 
+ For migration steps, see Migration guides.
++
++Discuss with ClaudeOpen as Markdown

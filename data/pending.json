@@ -1,30 +1,6 @@
 {
- "anthropic/api-pricing": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "615507e15d3bc1e66d2c99c3e3b6be4db2de780b5cd062b6922af574e8cfc71f"
- },
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "88ac14afecf6463260572366195bc3f6434bd4f0be435870a6f4f5a7b73ea08d"
- },
- "anthropic/model-deprecations": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "2c7ca107fdf26d57e596f712392b13021ef58e7c4f26082486b33e35392f455c"
- },
- "anthropic/pricing": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "33f1ee0e46ab08317f77464e6063a5247537977fec17e51969c3803ed14a7ba8"
- },
- "anthropic/rate-limits": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "38e2711b23675c3bce91b7ed38ad47cee4239c715ba1a9522e3351a47a42e894"
- },
- "mistral/models": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "66a5db91e37ca55fb309d7a83ab6aabc5b17be7f0497ecce8ef24ae78f348d85"
- },
- "openai/usage-policies": {
-  "first_seen": "2026-12-17T22:11:02+00:00",
-  "sha256": "88212906b01225f87bb74c86bbb7cc11b9ac0a14e84d7d0c108ed12bfc986474"
+ "openai/api-pricing": {
+  "first_seen": "2026-12-18T05:30:15+00:00",
+  "sha256": "ca6687fead3845659fc722ae4da73e927343bd0972f507ab3716e45545292259"
  }
 }
