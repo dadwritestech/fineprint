@@ -67,6 +67,7 @@ Everything in Go and:
 - Expanded projects and scheduled tasks
 - Expanded access to Codex on desktop, web, and mobile
 - Agentic actions across apps and files
+- Voice with live video
 
 Limits apply.
 
@@ -286,7 +287,7 @@ Expanded
 
 Expanded
 
-Voice with video
+Voice with live video
 
 Skills
 
