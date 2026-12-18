@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Fri, 18 Dec 2026 12:59:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:10:22 +0000</lastBuildDate>
+<item><title>Anthropic pricing: 1 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/eb6ecc15f6-anthropic-pricing.html</link>
+<guid isPermaLink="false">eb6ecc15f6-anthropic-pricing</guid><pubDate>Fri, 18 Dec 2026 12:54:40 +0000</pubDate>
+<category>anthropic</category><category>pricing</category>
+<description>1 line(s) added, 1 removed. (+1/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/eb6ecc15f6-anthropic-pricing.diff . Page: https://claude.com/pricing</description></item>
 <item><title>OpenAI api-pricing: 9 line(s) added, 11 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/e0861df8fd-openai-api-pricing.html</link>
 <guid isPermaLink="false">e0861df8fd-openai-api-pricing</guid><pubDate>Fri, 18 Dec 2026 05:30:15 +0000</pubDate>
 <category>openai</category><category>pricing</category>
@@ -238,8 +242,4 @@
 <guid isPermaLink="false">5e5496b63e-openai-chatgpt-pricing</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
 <category>openai</category><category>pricing</category>
 <description>10 line(s) added, 9 removed (around &quot;ChatGPT Work&quot;). (+10/-9 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/5e5496b63e-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
-<item><title>Perplexity rate-limits: 7 line(s) added, 1 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/9b24e67270-perplexity-rate-limits.html</link>
-<guid isPermaLink="false">9b24e67270-perplexity-rate-limits</guid><pubDate>Fri, 04 Dec 2026 07:59:25 +0000</pubDate>
-<category>perplexity</category><category>limits</category>
-<description>7 line(s) added, 1 removed. (+7/-1 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/9b24e67270-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
 </channel></rss>
