@@ -497,7 +497,6 @@ Free
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
 - OpenAI GPT-6.3 Astra
-- Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
 - Google Gemini 3.8 Flash
@@ -505,9 +504,9 @@ Free
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
+- Google Gemini Helium
 - xAI Grok 4.6
 - xAI Grok 4.7
-- Kimi K3
 - Kimi K3.1 Pro
 
 Pro
@@ -533,7 +532,6 @@ Pro
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
 - OpenAI GPT-6.3 Astra
-- Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
 - Google Gemini 3.8 Flash
@@ -541,9 +539,9 @@ Pro
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
+- Google Gemini Helium
 - xAI Grok 4.6
 - xAI Grok 4.7
-- Kimi K3
 - Kimi K3.1 Pro
 
 Pro+
@@ -569,7 +567,6 @@ Pro+
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
 - OpenAI GPT-6.3 Astra
-- Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
 - Google Gemini 3.8 Flash
@@ -577,9 +574,9 @@ Pro+
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
+- Google Gemini Helium
 - xAI Grok 4.6
 - xAI Grok 4.7
-- Kimi K3
 - Kimi K3.1 Pro
 
 Max
@@ -605,7 +602,6 @@ Max
 - OpenAI GPT-6.2 Astra
 - OpenAI GPT-6.2 Sol
 - OpenAI GPT-6.3 Astra
-- Microsoft MAI-Code-1.1-Flash
 - Microsoft MAI Code 2
 - Microsoft MAI Code 2 Flash
 - Google Gemini 3.8 Flash
@@ -613,9 +609,9 @@ Max
 - Google Gemini 4 Carbon
 - Google Gemini 4 Hydrogen
 - Google Gemini 4 Neon
+- Google Gemini Helium
 - xAI Grok 4.6
 - xAI Grok 4.7
-- Kimi K3
 - Kimi K3.1 Pro
 
 Additional features
