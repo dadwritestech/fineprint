@@ -16692,5 +16692,22 @@
   "added": 6,
   "removed": 2,
   "diff": "diffs/cdfc763e7c-openai-usage-policies.diff"
+ },
+ {
+  "id": "e0861df8fd-openai-api-pricing",
+  "v": 2,
+  "date": "2026-12-18T05:30:15Z",
+  "sha": "e0861df8fda4e3a4f576994975aeca649f81a493",
+  "page": "openai/api-pricing",
+  "vendor": "openai",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://developers.openai.com/api/docs/pricing",
+  "summary": "9 line(s) added, 11 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 9,
+  "removed": 11,
+  "diff": "diffs/e0861df8fd-openai-api-pricing.diff"
  }
 ]
