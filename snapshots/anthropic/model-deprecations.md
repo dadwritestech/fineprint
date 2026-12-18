@@ -104,7 +104,7 @@ This retirement includes `claude-opus-4-5`, the same model's ID without a date.
 
 To migrate, see Migrating from Claude Opus 4.5 or earlier in the Claude Opus 5.5 migration guide.
 
-If you use a platform other than the Claude API, see Overview for which dates apply. For what to change, see Migrating to replacements.
+If you use a platform other than the Claude API, see which retirement dates apply.
 
 ### 2026-09-30: Claude Sonnet 4.5 model
 
@@ -120,7 +120,7 @@ This retirement includes `claude-sonnet-4-5`, the same model's ID without a date
 
 To migrate, see Migrating from Claude Sonnet 4.5 or earlier in the Claude Sonnet 5.5 migration guide.
 
-If you use a platform other than the Claude API, see Overview for which dates apply.
+If you use a platform other than the Claude API, see which retirement dates apply.
 
 ### 2026-06-05: Claude Opus 4.1 model
 
