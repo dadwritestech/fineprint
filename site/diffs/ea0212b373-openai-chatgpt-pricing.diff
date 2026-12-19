@@ -1,0 +1,17 @@
+diff --git a/snapshots/openai/chatgpt-pricing.md b/snapshots/openai/chatgpt-pricing.md
+index 576ffa1..a163cec 100644
+--- a/snapshots/openai/chatgpt-pricing.md
++++ b/snapshots/openai/chatgpt-pricing.md
+@@ -68,4 +68,5 @@ Everything in Go and:
+ - Expanded access to Codex on desktop, web, and mobile
+ - Agentic actions across apps and files
++- Voice with live video
+ 
+ Limits apply.
+@@ -287,5 +288,5 @@ Expanded
+ Expanded
+ 
+-Voice with video
++Voice with live video
+ 
+ Skills

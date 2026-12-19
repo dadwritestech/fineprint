@@ -1,0 +1,64 @@
+diff --git a/snapshots/github-copilot/plans.md b/snapshots/github-copilot/plans.md
+index c4da91d..1e3fe8a 100644
+--- a/snapshots/github-copilot/plans.md
++++ b/snapshots/github-copilot/plans.md
+@@ -498,5 +498,4 @@ Free
+ - OpenAI GPT-6.2 Sol
+ - OpenAI GPT-6.3 Astra
+-- Microsoft MAI-Code-1.1-Flash
+ - Microsoft MAI Code 2
+ - Microsoft MAI Code 2 Flash
+@@ -506,7 +505,7 @@ Free
+ - Google Gemini 4 Hydrogen
+ - Google Gemini 4 Neon
++- Google Gemini Helium
+ - xAI Grok 4.6
+ - xAI Grok 4.7
+-- Kimi K3
+ - Kimi K3.1 Pro
+ 
+@@ -534,5 +533,4 @@ Pro
+ - OpenAI GPT-6.2 Sol
+ - OpenAI GPT-6.3 Astra
+-- Microsoft MAI-Code-1.1-Flash
+ - Microsoft MAI Code 2
+ - Microsoft MAI Code 2 Flash
+@@ -542,7 +540,7 @@ Pro
+ - Google Gemini 4 Hydrogen
+ - Google Gemini 4 Neon
++- Google Gemini Helium
+ - xAI Grok 4.6
+ - xAI Grok 4.7
+-- Kimi K3
+ - Kimi K3.1 Pro
+ 
+@@ -570,5 +568,4 @@ Pro+
+ - OpenAI GPT-6.2 Sol
+ - OpenAI GPT-6.3 Astra
+-- Microsoft MAI-Code-1.1-Flash
+ - Microsoft MAI Code 2
+ - Microsoft MAI Code 2 Flash
+@@ -578,7 +575,7 @@ Pro+
+ - Google Gemini 4 Hydrogen
+ - Google Gemini 4 Neon
++- Google Gemini Helium
+ - xAI Grok 4.6
+ - xAI Grok 4.7
+-- Kimi K3
+ - Kimi K3.1 Pro
+ 
+@@ -606,5 +603,4 @@ Max
+ - OpenAI GPT-6.2 Sol
+ - OpenAI GPT-6.3 Astra
+-- Microsoft MAI-Code-1.1-Flash
+ - Microsoft MAI Code 2
+ - Microsoft MAI Code 2 Flash
+@@ -614,7 +610,7 @@ Max
+ - Google Gemini 4 Hydrogen
+ - Google Gemini 4 Neon
++- Google Gemini Helium
+ - xAI Grok 4.6
+ - xAI Grok 4.7
+-- Kimi K3
+ - Kimi K3.1 Pro
+ 

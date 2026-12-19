@@ -1,34 +1,6 @@
 {
- "anthropic/api-pricing": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "85b5f2f26b3d470eeacc567f12e50d32a092e1a4c70f87c02a296cf6df10e802"
- },
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "bd697deed32f2a67bc1a3caeb0374e19b2b1d76d609beb57a05707659ac2e3dc"
- },
- "anthropic/model-deprecations": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "a11423d490bb7782cfd16ff4aa8464119ed95cdbbe703d014eb548464cc95db2"
- },
  "anthropic/rate-limits": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "522c76f54235a2d241c7eb7b19d22b4465a910470b3a965f1ed6add5898919be"
- },
- "github-copilot/plans": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "a4b0aabe826cc7fae59a56475cb174ea644ffec5b23d0697c442adef51f26b33"
- },
- "mistral/changelog": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "85e619605914b8312f311de28f641f8f036702a6c33f3f862003ef0e94d284af"
- },
- "openai/api-pricing": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "1514399688fa19b11c04711cd465b89ce688caedc612dc75526cb7749406e08d"
- },
- "openai/chatgpt-pricing": {
-  "first_seen": "2026-12-18T22:06:02+00:00",
-  "sha256": "0d0adaff899f0b84e98164db25352caca2a81763a7f144d9bb8b83d85d6ec0e4"
+  "first_seen": "2026-12-19T05:22:06+00:00",
+  "sha256": "dda4916c1ff6c0ad6860adcf36bff3f8f2e081423cdae0fa3bf0b0ba669abde7"
  }
 }
