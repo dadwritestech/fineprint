@@ -216,7 +216,7 @@ Per seat / month if billed annually. $125 if billed monthly.
 
 ### Enterprise
 
-For teams of 20+ with security or compliance needs
+For large businesses operating at scale
 
 Get Enterprise planChat about your plan
 
