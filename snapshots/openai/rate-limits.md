@@ -380,7 +380,7 @@ If you use a raw HTTP client or coordinate a queue across workers, you may need 
 
 - Retry a request only if the failure is temporary. For a valid `Retry-After` header, wait at least the specified time. Otherwise, increase the delay exponentially and add a small random delay (jitter) so workers don't all retry at once.
 - Limit both the number of attempts and the total elapsed time. SDK support for long server delays varies by version. If the server delay exceeds your budget, defer the work. The SDK can return the original error when it can't wait that long. A per-attempt timeout doesn't bound the whole operation. Stop when the caller cancels or its deadline expires.
-- Pace requests across workers so their combined usage stays within your request and token limits. Use the Batch API for work that can wait.
+- Pace requests across workers so their combined usage stays within your request and token limits. For workers sharing one queue in a single process, try the offline Python examples for Responses or Embeddings. Use the Batch API for work that can wait.
 
 #### Match the output token limit to your expected response size
 
