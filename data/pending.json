@@ -1,14 +1,10 @@
 {
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-21T05:48:55+00:00",
-  "sha256": "27abe374ea64f198f67411c9440cc9b75505e3f6faf2ad6eec294488172abaa2"
+ "mistral/changelog": {
+  "first_seen": "2026-12-21T15:37:01+00:00",
+  "sha256": "cee55677ac5f7c435675a852bde0b8fa23f3848d9208ea2a12f1214b9158ed9b"
  },
- "anthropic/pricing": {
-  "first_seen": "2026-12-21T05:48:55+00:00",
-  "sha256": "e5220b8f8e40b69e44ef2ce90b7a7deceb594f79b88fe278943d2e4bdfac8e61"
- },
- "openai/deprecations": {
-  "first_seen": "2026-12-21T05:48:55+00:00",
-  "sha256": "e5b252ca2c3a05bbb2da092ffc6383c48f3cdf5b410d6becc65212c2b58f2e5c"
+ "mistral/models": {
+  "first_seen": "2026-12-21T15:37:01+00:00",
+  "sha256": "bcfbc9275a5e6d47000103fb5b3d772a1be3d0421029b3ecb4aa5d23a42e015b"
  }
 }
