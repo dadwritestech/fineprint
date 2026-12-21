@@ -7,6 +7,14 @@
 
 The latest updates, improvements, and fixes from Mistral AI.
 
+December 21, 2026
+
+Major releaseModelsAPI
+
+Voxtral 3.1 audio model family in Public Preview
+
+Learn more
+
 December 17, 2026
 
 Major releaseModelsAPI
