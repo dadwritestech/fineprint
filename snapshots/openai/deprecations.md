@@ -18,6 +18,8 @@ See feature and endpoint deprecations for other upcoming API shutdowns.
 
 ## Upcoming deprecations
 
+The listed text-to-speech replacement can't run on `/v1/audio/speech`. If you choose this replacement, use the Realtime API. Check the voice, audio format, and data retention requirements. The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.
+
 | Shutdown date | Affected model | Status | Recommended replacement | Notice date |
 |---|---|---|---|---|
 | Jan 6, 2027 | `tts-1` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
@@ -78,6 +80,8 @@ These notice periods give customers time to evaluate recommended replacement mod
 
 ## Migration guidance
 
+A `model_not_found` error alone doesn't confirm retirement. Check model availability. If the API confirms that the model has retired, stop retrying that ID.
+
 Check which parameters and tools the recommended replacement supports.
 
 - For `gpt-6.2-sol`, check the API and model parameters.
@@ -85,6 +89,12 @@ Check which parameters and tools the recommended replacement supports.
 - In Codex, invoke the OpenAI Docs skill with `$openai-docs` and ask it to migrate your project to the recommended replacement.
 
 Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.
+
+For jobs that send requests in parallel, test the replacement before resuming the queue.
+
+1. Choose a replacement model explicitly and check its pricing.
+2. Run one pending item with the credentials, organization, project, endpoint, and settings the updated job will use. If the job lacks access to that model, leave the remaining items queued.
+3. Wait for a complete, usable result. Keep the result and resume only the unfinished items.
 
 Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels. Use the same grader and rubric to score saved and new outputs.
 
