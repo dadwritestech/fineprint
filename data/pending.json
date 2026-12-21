@@ -1,6 +1,14 @@
 {
- "openai/rate-limits": {
-  "first_seen": "2026-12-20T21:41:59+00:00",
-  "sha256": "54dca21a59317b8ce780833918293a78c0d9a7ac5c699f3114f5b6f907926152"
+ "anthropic/api-release-notes": {
+  "first_seen": "2026-12-21T05:48:55+00:00",
+  "sha256": "27abe374ea64f198f67411c9440cc9b75505e3f6faf2ad6eec294488172abaa2"
+ },
+ "anthropic/pricing": {
+  "first_seen": "2026-12-21T05:48:55+00:00",
+  "sha256": "e5220b8f8e40b69e44ef2ce90b7a7deceb594f79b88fe278943d2e4bdfac8e61"
+ },
+ "openai/deprecations": {
+  "first_seen": "2026-12-21T05:48:55+00:00",
+  "sha256": "e5b252ca2c3a05bbb2da092ffc6383c48f3cdf5b410d6becc65212c2b58f2e5c"
  }
 }
