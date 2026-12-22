@@ -108,7 +108,7 @@ GLM-5.4
 
 ### GLM-5.4
 
-GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.
+A third-party model from Z.ai built on the Loop Transformer architecture, with a 1M-token context window for agentic workflows.
 
 Clipstral
 
