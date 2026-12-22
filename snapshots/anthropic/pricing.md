@@ -113,6 +113,7 @@ Try Claude
 | Claude Sheets |  |  |  |  |
 | Claude Slides |  |  |  |  |
 | Claude Whiteboards |  |  |  |  |
+| Claude 3D Builds (beta) |  |  |  |  |
 | Claude Code |  |  |  |  |
 | New Claude Duet |  |  |  |  |
 | Claude for Google Workspace (beta) |  |  |  |  |
@@ -391,9 +392,9 @@ Output
 
 $40 / MTok
 
-### Opus 5.5
+### Opus 5.6
 
-Daily driver for agentic coding and enterprise work
+Daily driver for complex coding and enterprise work
 
 Prompt caching
 
@@ -413,9 +414,9 @@ Output
 
 $20 / MTok
 
-### Sonnet 5.5
+### Sonnet 5.6
 
-High-performance model for coding and agents
+High-performance model for everyday coding and knowledge work
 
 Prompt caching
 
@@ -534,6 +535,50 @@ Learn moreContact sales
 
 Learn moreExplore detailed pricing
 
+### Opus 5.5
+
+Prompt caching
+
+Read
+
+$0.20 / MTok
+
+Write
+
+$5 / MTok
+
+Input
+
+$4 / MTok
+
+Output
+
+$20 / MTok
+
+### Sonnet 5.5
+
+Prompt caching
+
+Read
+
+$0.10 / MTok
+
+Write
+
+$2.50 / MTok
+
+Input
+
+$2 / MTok
+
+Output
+
+$10 / MTok
+
+Save 50% with batch processing. Learn more
+
+Batch processing
+
 ### Fable 5.1
 
 Prompt caching
@@ -573,10 +618,6 @@ $1 / MTok
 Output
 
 $5 / MTok
-
-Save 50% with batch processing. Learn more
-
-Batch processing
 
 ### Sonnet 5
 
