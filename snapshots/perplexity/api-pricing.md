@@ -6,7 +6,7 @@ This page shows pricing information to help you understand API costs.For billing
 
 ## Orchestrator API Pricing
 
-Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Every model has its own input and output rate, with cache reads billed at the model's cache-read rate and reasoning tokens billed at the output rate. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
+Orchestrator API usage is billed per token at each model's published rates, with no per-request fees. Two models are the exception: `bytedance/seedream-5` is billed per image and `bytedance/seedance-2-5` per second of video. Every other model has its own input and output rate, with cache reads billed at the model's cache-read rate. Reasoning tokens are billed at the model's reasoning rate where the Orchestrator Models & Pricing tables list one (the Nano Banana rows), and at the output rate otherwise. Some models also charge for cache writes; see Orchestrator billing. You are billed at the requested model's rates regardless of which deployment serves the request; with `perplexity/auto`, at the rates of the model that served it. See Orchestrator Models & Pricing for the full per-model rate card, including cache-read rates and usage tiers. For supported OpenAI models, service tiers scale token rates by 0.5× for `flex` and 2× for `priority`. The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
 
 ## Agent API Pricing
 
@@ -41,7 +41,7 @@ Most tool costs are per invocation. `sandbox` is billed per started 20-minute bl
 
 | API | Price per 1K requests | Description |
 |---|---|---|
-| Search API | $5.00 | Ranked web results as JSON, with page text extracted into each result's `snippet`. No model, no generated answer, no token billing. Filter by domain, language, and date, and bias results by country. |
+| Search API | $5.00 | Ranked web results as JSON, with page text extracted into each result's `snippet`. No model, no generated answer, no token billing. Filter by domain, language, and date, and bias results by country. People Search (`search_type: "people"`) has the same price. |
 | Search API with Fast Search | $1.00 | Lower-latency results in the same response format. Set `search_type: "fast"` |
 
 Billing unit: Search API charges for each successful `POST /search` request, not for each query in the request. A successful request containing an array of up to five queries is one billing unit. Invalid requests, rate-limited requests, and upstream failures are not billed. A successful response is billed even when it returns no results. There are no additional token-based charges.
