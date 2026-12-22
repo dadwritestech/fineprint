@@ -77,14 +77,15 @@ Prices per 1M tokens.
 |  | Prompt caching |  |  |  |  |  |
 |---|---|---|---|---|---|---|
 | Category | Model | Input | Output | Cached input | 30m write | 12h write |
-| CyberTrusted Access: Daybreak | gpt-6-cyber | $20.00$40.00 | $100.00$150.00 | $2.00$4.00 | $25.00$50.00 | $50.00$100.00 |
+| CyberTrusted Access: Daybreak | gpt-6.2-cyber | $40.00$80.00 | $200.00$300.00 | $2.00$4.00 | $50.00$100.00 | $100.00$200.00 |
+| gpt-6-cyber | $20.00$40.00 | $100.00$150.00 | $2.00$4.00 | $25.00$50.00 | $50.00$100.00 |  |
 | Life SciencesTrusted Access: Rosalind | gpt-6-rosalind | $10.00$20.00 | $50.00$75.00 | $1.00$2.00 | $12.50$25.00 | $25.00$50.00 |
-| Legal model configurations | gpt-6.2-astra-law | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
+| Legal model configurations | gpt-6.3-astra-law | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
 | Healthcare model configurations | gpt-6.3-astra-healthcare | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |
 | gpt-6.2-astra-healthcare | $8.00$16.00 | $40.00$60.00 | $0.40$0.80 | $10.00$20.00 | $20.00$40.00 |  |
 | ChatGPT | chat-latest | $5.00 | $30.00 | $0.50 | - | - |
 
-For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.  Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. For standalone FedRAMP endpoints, GPT-6 Rosalind rates are 10% above the corresponding global rates.
+For GPT-6.3 Astra for Law, promotional pricing is available through March 31, 2027.  For GPT-6 Astra for Law, GPT-6.2 Astra for Law, GPT-6 Rosalind, and the Healthcare model configurations listed here, promotional pricing is available at least through December 31, 2026.  Regional processing (data residency) endpoints are charged a 10% uplift for models released on or after March 5, 2026. For standalone FedRAMP endpoints, GPT-6 Rosalind rates are 10% above the corresponding global rates.
 
 | Tool | Details | Pricing |
 |---|---|---|
