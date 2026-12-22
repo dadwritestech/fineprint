@@ -1,34 +1,10 @@
 {
- "anthropic/api-pricing": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "f905972dc8728cff16cd8b1df52a3b54a0917e47320bf158b1729f88615c9949"
- },
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "9e0e4c85e4fd7b0515d654e2e1d0b7c4f8979cc69bae42dff25b8ef804d2b108"
- },
- "anthropic/model-deprecations": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "9d6dd66515ed3a068a7068f3b8644807deca58fe6c38d399dea391d9f2c70285"
- },
- "anthropic/pricing": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "2fefcee5b37cb418090ed4b961ca2376e99fd9e11e613f6206fe716d48416ba9"
- },
- "anthropic/rate-limits": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "b24c8ce6c8a4ced84b9d9b5f5ecd3bc5eb9bf982403209020656f726d8b851ca"
- },
- "openai/api-pricing": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "f2b5619915f4810d8f5ec928988e469752c813023fe64f5f888876e7ae6e8f0e"
+ "openai/rate-limits": {
+  "first_seen": "2026-12-22T14:12:42+00:00",
+  "sha256": "17cfb62eae4c41bb35177b7778fd3ab0acafb46fff64129c73e89caa112ae656"
  },
  "perplexity/api-pricing": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "9f777cad2e192c61967bf95226f8d44545a828861acffbc155a7a35d76150903"
- },
- "perplexity/rate-limits": {
-  "first_seen": "2026-12-22T00:43:17+00:00",
-  "sha256": "806c55126b68e96c8802326b41171ae40bb6da818e9799400c5d7e6e41ab0522"
+  "first_seen": "2026-12-22T14:12:42+00:00",
+  "sha256": "474619115dbea61dcec798c02e047f7d18c3f71d40547c7a33c9b40e601a2450"
  }
 }
