@@ -29,6 +29,7 @@ Excluding taxes
 
 Including taxes
 
+- Mistral 5 Flash and Nano, our newest models.
 - More access and usage.
 - More messages and web searches.
 - Faster responses.
@@ -38,6 +39,25 @@ Including taxes
 - Chat and email support.
 
 Get Pro
+
+Max
+
+For heavy, all-day use of Vibe.
+
+$74.99
+
+/mo
+
+Excluding taxes
+
+Including taxes
+
+- Mistral 5 Flash and Nano, our newest models.
+- Everything in Pro.
+- Faster responses and priority access at peak times.
+- 5x Pro's usage in Vibe, in the CLI, IDE, or on web.
+
+Upgrade to Max
 
 Team
 
@@ -51,6 +71,7 @@ Excluding taxes
 
 Including taxes
 
+- Mistral 5 Flash and Nano, our newest models.
 - Even higher limits.
 - Even faster responses.
 - Up to 30GB of storage /user.
@@ -65,26 +86,13 @@ Users
 
 Get Team
 
-Enterprise
-
-Private deployments powered by custom models, UI, and tools.
-
-- Custom models.
-- Custom agents.
-- Custom workflows.
-- Audit logs.
-- SAML SSO.
-- White label.
-
-Contact Sales
-
 ## API Pricing
 
 Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
 
 View API pricing
 
-|  | FreeStart Free | ProGet Pro | TeamGet Team | EnterpriseContact Sales |
+|  | FreeStart Free | ProGet Pro | MaxUpgrade to Max | TeamGet Team |
 |---|---|---|---|---|
 | Interfaces. |  |  |  |  |
 | Vibe on web |  |  |  |  |
@@ -92,20 +100,20 @@ View API pricing
 | Vibe for IDE |  |  |  |  |
 | Vibe on mobile (iOS and Android) |  |  |  |  |
 | Features and tools. |  |  |  |  |
-| Messages |  | Up to 6x free | Up to 6x free |  |
+| Messages |  | Up to 6x free | Up to 6x free | Up to 6x free |
 | Voice mode |  |  |  |  |
 | Skills |  |  |  |  |
-| Web searches |  | Up to 5x free | Up to 5x free |  |
-| Libraries and document upload | Limited | Up to 15GB | Up to 30GB / user |  |
-| Task scheduling | Up to 5 | Unlimited | Unlimited |  |
+| Web searches |  | Up to 5x free | Up to 5x free | Up to 5x free |
+| Libraries and document upload | Limited | Up to 15GB | Up to 15GB | Up to 30GB / user |
+| Task scheduling | Up to 5 | Unlimited | Unlimited | Unlimited |
 | Spreadsheets |  |  |  |  |
 | Slides |  |  |  |  |
 | Workflows |  |  |  |  |
 | Connectors (beta) |  |  |  |  |
 | Custom MCP connectors (beta) |  |  |  |  |
 | Canvas |  |  |  |  |
-| Project folders | 2 | 100 | 100 |  |
-| Image generation |  | Up to 40x free | Up to 40x free |  |
+| Project folders | 2 | 100 | 100 | 100 |
+| Image generation |  | Up to 40x free | Up to 40x free | Up to 40x free |
 | Verified news |  |  |  |  |
 | Coding features. |  |  |  |  |
 | Use Vibe in the CLI, IDE, and remotely. |  |  |  |  |
@@ -125,7 +133,7 @@ View API pricing
 | White label |  |  |  |  |
 | Usage and data. |  |  |  |  |
 | Extend usage with PAYG credits |  |  |  |  |
-| Model training | Opt-out available | Opt-out available | Opt-out available | Opt-out |
+| Model training | Opt-out available | Opt-out available | Opt-out available | Opt-out available |
 | Customer service. |  |  |  |  |
 | Help center |  |  |  |  |
 | Chat and email support |  |  |  |  |
