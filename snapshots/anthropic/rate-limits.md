@@ -116,10 +116,10 @@ Start tier
 |---|---|---|---|
 | Claude Fable 5.2 | 4,000 | 500,000 | 100,000 |
 | Claude Fable 5.1 and Claude Fable 51 | 4,000 | 500,000 | 100,000 |
-| Claude Opus 5.5 | 4,000 | 2,000,000 | 400,000 |
+| Claude Opus 5.6 and Claude Opus 5.5 | 4,000 | 2,000,000 | 400,000 |
 | Claude Opus 5 | 1,000 | 2,000,000 | 400,000 |
 | Claude Opus 4.x2 | 1,000 | 2,000,000 | 400,000 |
-| Claude Sonnet 5.5 | 4,000 | 2,000,000 | 400,000 |
+| Claude Sonnet 5.6 and Claude Sonnet 5.5 | 4,000 | 2,000,000 | 400,000 |
 | Claude Sonnet 5 | 1,000 | 2,000,000 | 400,000 |
 | Claude Sonnet 4.6 | 1,000 | 2,000,000 | 400,000 |
 | Claude Haiku 5.5 | 4,000 | 2,000,000 | 400,000 |
@@ -131,10 +131,10 @@ Build tier
 |---|---|---|---|
 | Claude Fable 5.2 | 10,000 | 1,500,000 | 300,000 |
 | Claude Fable 5.1 and Claude Fable 51 | 10,000 | 1,500,000 | 300,000 |
-| Claude Opus 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+| Claude Opus 5.6 and Claude Opus 5.5 | 10,000 | 5,000,000 | 1,000,000 |
 | Claude Opus 5 | 5,000 | 5,000,000 | 1,000,000 |
 | Claude Opus 4.x2 | 5,000 | 5,000,000 | 1,000,000 |
-| Claude Sonnet 5.5 | 10,000 | 5,000,000 | 1,000,000 |
+| Claude Sonnet 5.6 and Claude Sonnet 5.5 | 10,000 | 5,000,000 | 1,000,000 |
 | Claude Sonnet 5 | 5,000 | 5,000,000 | 1,000,000 |
 | Claude Sonnet 4.6 | 5,000 | 5,000,000 | 1,000,000 |
 | Claude Haiku 5.5 | 10,000 | 5,000,000 | 1,000,000 |
@@ -146,10 +146,10 @@ Scale tier
 |---|---|---|---|
 | Claude Fable 5.2 | 13,000 | 4,000,000 | 800,000 |
 | Claude Fable 5.1 and Claude Fable 51 | 13,000 | 4,000,000 | 800,000 |
-| Claude Opus 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+| Claude Opus 5.6 and Claude Opus 5.5 | 13,000 | 10,000,000 | 2,000,000 |
 | Claude Opus 5 | 10,000 | 10,000,000 | 2,000,000 |
 | Claude Opus 4.x2 | 10,000 | 10,000,000 | 2,000,000 |
-| Claude Sonnet 5.5 | 13,000 | 10,000,000 | 2,000,000 |
+| Claude Sonnet 5.6 and Claude Sonnet 5.5 | 13,000 | 10,000,000 | 2,000,000 |
 | Claude Sonnet 5 | 10,000 | 10,000,000 | 2,000,000 |
 | Claude Sonnet 4.6 | 10,000 | 10,000,000 | 2,000,000 |
 | Claude Haiku 5.5 | 13,000 | 10,000,000 | 2,000,000 |
@@ -228,9 +228,11 @@ Files API requests have their own per-organization limit, shared across upload, 
 
 ### Fast mode rate limits
 
-Fast mode requests (`speed: "fast"`) have their own rate limits, separate from standard rate limits. These limits apply to Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, and Claude Opus 5. Fast mode is in research preview for Claude Opus 5. When you exceed a fast mode rate limit, the API returns a 429 error with a `retry-after` header.
+Fast mode requests (`speed: "fast"`) have their own rate limits, separate from standard rate limits. These limits apply to every model with fast mode. Fast mode is in research preview for Claude Opus 5. When you exceed a fast mode rate limit, the API returns a 429 error with a `retry-after` header.
 
 Claude Fable 5.2, Claude Mythos 5.2, and Claude Opus 5.5 have a default fast mode rate limit. The default limit applies in the Start, Build, and Scale tiers. You don't need to request fast mode access for these models. Organizations in the Evaluation tier can use fast mode with these models once they move to the Start, Build, or Scale tier.
+
+Claude Opus 5.6 and Claude Opus 5.5 share one fast mode rate limit on platforms where both have fast mode.
 
 To see your limits, go to the Rate limits page in the Claude Console. To track your usage against them, read the `anthropic-fast-*` response headers.
 
