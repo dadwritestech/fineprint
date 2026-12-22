@@ -17100,5 +17100,22 @@
   "added": 13,
   "removed": 13,
   "diff": "diffs/5216f38367-perplexity-rate-limits.diff"
+ },
+ {
+  "id": "f277c62fb0-perplexity-api-pricing",
+  "v": 2,
+  "date": "2026-12-22T14:12:42Z",
+  "sha": "f277c62fb06ac10f99d7434a65c85ebaa9f9343f",
+  "page": "perplexity/api-pricing",
+  "vendor": "perplexity",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://docs.perplexity.ai/docs/getting-started/pricing",
+  "summary": "2 line(s) added, 2 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 2,
+  "removed": 2,
+  "diff": "diffs/f277c62fb0-perplexity-api-pricing.diff"
  }
 ]
