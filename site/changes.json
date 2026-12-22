@@ -16947,5 +16947,39 @@
   "added": 6,
   "removed": 0,
   "diff": "diffs/4a23cded9a-openai-deprecations.diff"
+ },
+ {
+  "id": "237b7835f4-mistral-changelog",
+  "v": 2,
+  "date": "2026-12-21T15:37:01Z",
+  "sha": "237b7835f4b571a1f0a142e13759a2db3ac00145",
+  "page": "mistral/changelog",
+  "vendor": "mistral",
+  "slug": "changelog",
+  "kind": "changelog",
+  "url": "https://docs.mistral.ai/resources/changelogs",
+  "summary": "4 line(s) added, 0 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 4,
+  "removed": 0,
+  "diff": "diffs/237b7835f4-mistral-changelog.diff"
+ },
+ {
+  "id": "7cac44f29b-mistral-models",
+  "v": 2,
+  "date": "2026-12-21T15:37:01Z",
+  "sha": "7cac44f29b3918ee178c8f60076f14a477e82391",
+  "page": "mistral/models",
+  "vendor": "mistral",
+  "slug": "models",
+  "kind": "deprecations",
+  "url": "https://docs.mistral.ai/models",
+  "summary": "20 line(s) added, 8 removed (around \"Voxtral Mini Transcribe 3.1\").",
+  "minor": false,
+  "by": "fallback",
+  "added": 20,
+  "removed": 8,
+  "diff": "diffs/7cac44f29b-mistral-models.diff"
  }
 ]

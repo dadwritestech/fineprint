@@ -1,0 +1,17 @@
+diff --git a/snapshots/mistral/changelog.md b/snapshots/mistral/changelog.md
+index dbbb787..b04250c 100644
+--- a/snapshots/mistral/changelog.md
++++ b/snapshots/mistral/changelog.md
+@@ -8,4 +8,12 @@
+ The latest updates, improvements, and fixes from Mistral AI.
+ 
++December 21, 2026
++
++Major releaseModelsAPI
++
++Voxtral 3.1 audio model family in Public Preview
++
++Learn more
++
+ December 17, 2026
+ 

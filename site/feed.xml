@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Mon, 21 Dec 2026 15:41:21 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:47:37 +0000</lastBuildDate>
+<item><title>Mistral changelog: 4 line(s) added, 0 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/237b7835f4-mistral-changelog.html</link>
+<guid isPermaLink="false">237b7835f4-mistral-changelog</guid><pubDate>Mon, 21 Dec 2026 15:37:01 +0000</pubDate>
+<category>mistral</category><category>changelog</category>
+<description>4 line(s) added, 0 removed. (+4/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/237b7835f4-mistral-changelog.diff . Page: https://docs.mistral.ai/resources/changelogs</description></item>
+<item><title>Mistral models: 20 line(s) added, 8 removed (around &quot;Voxtral Mini Transcribe 3.1&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/7cac44f29b-mistral-models.html</link>
+<guid isPermaLink="false">7cac44f29b-mistral-models</guid><pubDate>Mon, 21 Dec 2026 15:37:01 +0000</pubDate>
+<category>mistral</category><category>deprecations</category>
+<description>20 line(s) added, 8 removed (around &quot;Voxtral Mini Transcribe 3.1&quot;). (+20/-8 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/7cac44f29b-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
 <item><title>Anthropic api-release-notes: 5 line(s) added, 5 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/738af2bc08-anthropic-api-release-notes.html</link>
 <guid isPermaLink="false">738af2bc08-anthropic-api-release-notes</guid><pubDate>Mon, 21 Dec 2026 05:48:55 +0000</pubDate>
 <category>anthropic</category><category>changelog</category>
@@ -234,12 +242,4 @@
 <guid isPermaLink="false">6834d2bfe6-anthropic-usage-policy</guid><pubDate>Tue, 08 Dec 2026 18:39:24 +0000</pubDate>
 <category>anthropic</category><category>policy</category>
 <description>5 line(s) added, 0 removed (around &quot;Do Not Develop Cryptographic Attacks&quot;). (+5/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/6834d2bfe6-anthropic-usage-policy.diff . Page: https://www.anthropic.com/legal/aup</description></item>
-<item><title>Mistral models: 4 line(s) added, 0 removed (around &quot;Crashstral&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/515456a4c8-mistral-models.html</link>
-<guid isPermaLink="false">515456a4c8-mistral-models</guid><pubDate>Tue, 08 Dec 2026 18:39:24 +0000</pubDate>
-<category>mistral</category><category>deprecations</category>
-<description>4 line(s) added, 0 removed (around &quot;Crashstral&quot;). (+4/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/515456a4c8-mistral-models.diff . Page: https://docs.mistral.ai/models</description></item>
-<item><title>OpenAI chatgpt-pricing: 9 line(s) added, 8 removed (around &quot;Dots are available on ChatGPT Business&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/de30fd49bc-openai-chatgpt-pricing.html</link>
-<guid isPermaLink="false">de30fd49bc-openai-chatgpt-pricing</guid><pubDate>Tue, 08 Dec 2026 18:39:24 +0000</pubDate>
-<category>openai</category><category>pricing</category>
-<description>9 line(s) added, 8 removed (around &quot;Dots are available on ChatGPT Business&quot;). (+9/-8 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/de30fd49bc-openai-chatgpt-pricing.diff . Page: https://openai.com/chatgpt/pricing/</description></item>
 </channel></rss>
