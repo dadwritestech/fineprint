@@ -147,22 +147,22 @@ A `POST /search` request with `snapshot_as_of` uses the Time Machine limits inst
 
 ## Monitor API limits
 
-All API keys in an organization share the HTTP request budget for Monitor API. This budget is separate from the Agent API budget.
+All API keys in an organization share the HTTP request budgets for Monitor API. These budgets are separate from the Agent API budget.
 
 ### HTTP request limits
 
-Each Monitor API HTTP operation uses one request from the budget. This applies when you create, list, get, update, delete, pause, resume, or run monitors on request. It also applies when you list runs, get a run, or test a webhook. Requests to poll or manage monitors share the same budget.
+Each Monitor API HTTP operation uses one request. Read operations and write operations use separate budgets, so requests to poll monitors do not use the budget for requests to manage them. You use the read budget when you list or get monitors or runs. You use the write budget when you create, update, delete, pause, resume, or run a monitor, or test a webhook.
 
-| Usage tier | Standard requests per second |
-|---|---|
-| Tier 0 | 1 |
-| Tier 1 | 3 |
-| Tier 2 | 8 |
-| Tier 3 | 17 |
-| Tier 4 | 33 |
-| Tier 5 | 33 |
+| Usage tier | Standard read requests per second | Standard write requests per second |
+|---|---|---|
+| Tier 0 | 50 | 1 |
+| Tier 1 | 50 | 3 |
+| Tier 2 | 50 | 8 |
+| Tier 3 | 50 | 17 |
+| Tier 4 | 50 | 33 |
+| Tier 5 | 50 | 33 |
 
-The table shows the standard limits for an organization. The limits can differ if your organization has custom limits. If a request exceeds the limit, the service returns `429` with `error.type: "request_rate_limit_exceeded"` and a `Retry-After` header. Wait at least as long as the interval in `Retry-After`. Then retry with backoff and jitter. Do not poll so often that no capacity remains for other requests.
+The table shows the standard limits for an organization. The limits can differ if your organization has custom limits. If a request exceeds the limit, the service returns `429` with `error.type: "request_rate_limit_exceeded"` and a `Retry-After` header. Wait at least as long as the interval in `Retry-After`. Then retry with backoff and jitter. Do not poll so often that no capacity remains for other read requests.
 
 ### Active monitor limits
 
@@ -209,8 +209,8 @@ Your organization's usage tier sets two Context API limits: requests per second 
 
 | Tier | Requests per second | URLs per request |
 |---|---|---|
-| Tier 0 | 1 | 10 |
-| Tiers 1–3 | 3 | 15 |
+| Tier 0 | 4 | 10 |
+| Tiers 1 to 3 | 4 | 15 |
 | Tiers 4–5 | 5 | 25 |
 
 Over the requests-per-second limit, the request fails with `429` and error type `request_rate_limit_exceeded`, and no URLs are fetched. Wait for the number of seconds in the `Retry-After` header, then retry. A request with more URLs than your tier allows fails with `400`, error type `invalid_request`, and `param` `urls`, without counting against your rate limit. Split it into smaller requests. No request can carry more than 50 URLs. Responses that went through rate limiting include `x-ratelimit-limit`, `x-ratelimit-remaining`, `x-ratelimit-used`, and `x-ratelimit-reset` (Unix seconds) headers, counted in requests. A request with `snapshot_as_of` uses the Time Machine limits instead. If you need a higher limit, fill out our rate limit increase request form.
