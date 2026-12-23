@@ -1,0 +1,96 @@
+diff --git a/snapshots/mistral/pricing.md b/snapshots/mistral/pricing.md
+index ac57dde..2f112ca 100644
+--- a/snapshots/mistral/pricing.md
++++ b/snapshots/mistral/pricing.md
+@@ -30,4 +30,5 @@ Excluding taxes
+ Including taxes
+ 
++- Mistral 5 Flash and Nano, our newest models.
+ - More access and usage.
+ - More messages and web searches.
+@@ -40,4 +41,23 @@ Including taxes
+ Get Pro
+ 
++Max
++
++For heavy, all-day use of Vibe.
++
++$74.99
++
++/mo
++
++Excluding taxes
++
++Including taxes
++
++- Mistral 5 Flash and Nano, our newest models.
++- Everything in Pro.
++- Faster responses and priority access at peak times.
++- 5x Pro's usage in Vibe, in the CLI, IDE, or on web.
++
++Upgrade to Max
++
+ Team
+ 
+@@ -52,4 +72,5 @@ Excluding taxes
+ Including taxes
+ 
++- Mistral 5 Flash and Nano, our newest models.
+ - Even higher limits.
+ - Even faster responses.
+@@ -66,17 +87,4 @@ Users
+ Get Team
+ 
+-Enterprise
+-
+-Private deployments powered by custom models, UI, and tools.
+-
+-- Custom models.
+-- Custom agents.
+-- Custom workflows.
+-- Audit logs.
+-- SAML SSO.
+-- White label.
+-
+-Contact Sales
+-
+ ## API Pricing
+ 
+@@ -85,5 +93,5 @@ Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge
+ View API pricing
+ 
+-|  | FreeStart Free | ProGet Pro | TeamGet Team | EnterpriseContact Sales |
++|  | FreeStart Free | ProGet Pro | MaxUpgrade to Max | TeamGet Team |
+ |---|---|---|---|---|
+ | Interfaces. |  |  |  |  |
+@@ -93,10 +101,10 @@ View API pricing
+ | Vibe on mobile (iOS and Android) |  |  |  |  |
+ | Features and tools. |  |  |  |  |
+-| Messages |  | Up to 6x free | Up to 6x free |  |
++| Messages |  | Up to 6x free | Up to 6x free | Up to 6x free |
+ | Voice mode |  |  |  |  |
+ | Skills |  |  |  |  |
+-| Web searches |  | Up to 5x free | Up to 5x free |  |
+-| Libraries and document upload | Limited | Up to 15GB | Up to 30GB / user |  |
+-| Task scheduling | Up to 5 | Unlimited | Unlimited |  |
++| Web searches |  | Up to 5x free | Up to 5x free | Up to 5x free |
++| Libraries and document upload | Limited | Up to 15GB | Up to 15GB | Up to 30GB / user |
++| Task scheduling | Up to 5 | Unlimited | Unlimited | Unlimited |
+ | Spreadsheets |  |  |  |  |
+ | Slides |  |  |  |  |
+@@ -105,6 +113,6 @@ View API pricing
+ | Custom MCP connectors (beta) |  |  |  |  |
+ | Canvas |  |  |  |  |
+-| Project folders | 2 | 100 | 100 |  |
+-| Image generation |  | Up to 40x free | Up to 40x free |  |
++| Project folders | 2 | 100 | 100 | 100 |
++| Image generation |  | Up to 40x free | Up to 40x free | Up to 40x free |
+ | Verified news |  |  |  |  |
+ | Coding features. |  |  |  |  |
+@@ -126,5 +134,5 @@ View API pricing
+ | Usage and data. |  |  |  |  |
+ | Extend usage with PAYG credits |  |  |  |  |
+-| Model training | Opt-out available | Opt-out available | Opt-out available | Opt-out |
++| Model training | Opt-out available | Opt-out available | Opt-out available | Opt-out available |
+ | Customer service. |  |  |  |  |
+ | Help center |  |  |  |  |

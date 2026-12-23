@@ -1,0 +1,11 @@
+diff --git a/snapshots/mistral/models.md b/snapshots/mistral/models.md
+index f4f9778..47ad650 100644
+--- a/snapshots/mistral/models.md
++++ b/snapshots/mistral/models.md
+@@ -109,5 +109,5 @@ GLM-5.4
+ ### GLM-5.4
+ 
+-GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.
++A third-party model from Z.ai built on the Loop Transformer architecture, with a 1M-token context window for agentic workflows.
+ 
+ Clipstral
