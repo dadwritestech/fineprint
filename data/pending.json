@@ -1,1 +1,14 @@
-{}
+{
+ "anthropic/pricing": {
+  "first_seen": "2026-12-23T23:06:00+00:00",
+  "sha256": "ae262762458d120d0ad187f7ef6060d86f50c8feb289377100423ec763f3be9f"
+ },
+ "perplexity/api-pricing": {
+  "first_seen": "2026-12-23T23:06:00+00:00",
+  "sha256": "bfb89858be0b68fc770612057bd87c087dfa6ae9697781370c9f14f7c986662a"
+ },
+ "perplexity/rate-limits": {
+  "first_seen": "2026-12-23T23:06:00+00:00",
+  "sha256": "e84e0160e2f2ba5d0947c2125e6edfde3190d2792b4c8f71c4863615c1d0e534"
+ }
+}
