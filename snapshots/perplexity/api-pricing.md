@@ -18,7 +18,7 @@ The Agent API charges for model tokens and tool calls. The catalog includes mode
 
 Compare model rates, cache rates, and supported service tiers.
 
-The `flex` and `priority` service tiers scale token rates by 0.5× and 2×, respectively, on models that list those tiers.  The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
+When the API serves a request on the `flex` or `priority` service tier, it multiplies the listed token rates by 0.5 or 2, respectively. Some models list a tier that the API does not serve; that section names them. The response's `service_tier` field reports the tier that served the request.  The listed rates for `google/gemini-3.7-flash` and `google/gemini-3.8-flash` apply through December 31, 2026.
 
 ### Tool Pricing
 
