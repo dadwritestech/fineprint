@@ -1,10 +1,1 @@
-{
- "anthropic/api-release-notes": {
-  "first_seen": "2026-12-23T06:09:10+00:00",
-  "sha256": "11524f599c967a553d90fec3e8ace1671ff1579cd7814492443f1843b35050c5"
- },
- "perplexity/api-pricing": {
-  "first_seen": "2026-12-23T06:09:10+00:00",
-  "sha256": "fd6e76e403d5a144f1bebe5918b0dc517732d19a4fb4329a7bc185431673e7c1"
- }
-}
+{}
