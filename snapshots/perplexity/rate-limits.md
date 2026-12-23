@@ -25,14 +25,7 @@ Your usage tier also determines which Orchestrator models you can call. Orchestr
 
 Requests rejected with a `429` are not billed.
 
-These are the default token limits for each API organization on `perplexity/deepseek-v4.1-flash` and `perplexity/glm-5.3-flash`:
-
-| Model | TPM (Tokens per Minute) | TPH (Tokens per Hour) |
-|---|---|---|
-| `perplexity/deepseek-v4.1-flash` | 1,000,000 | 5,000,000 |
-| `perplexity/glm-5.3-flash` | 1,000,000 | 5,000,000 |
-
-The limits for `perplexity/glm-5.3-flash` also apply to Agent API requests. Each model has its own limits, and cached input tokens count toward them. When your organization reaches a limit, requests to that model return `429`. The API does not bill these requests. Which `429` did you get? To tell these `429` responses apart, read `error.message` in the body:
+Token limits on `perplexity/deepseek-v4.1-flash` and `perplexity/glm-5.3-flash` depend on your usage tier and match the Agent API token limits. For example, at Tier 0 each API organization can use 5,000,000 TPM and 300,000,000 TPH on each of the two models. The limits for `perplexity/glm-5.3-flash` also apply to Agent API requests. Each model has its own limits, and cached input tokens count toward them. When your organization reaches a limit, requests to that model return `429`. The API does not bill these requests. Which `429` did you get? To tell these `429` responses apart, read `error.message` in the body:
 
 | `error.message` | Cause |
 |---|---|
@@ -87,7 +80,7 @@ Token limits apply per organization and per model. Each model has its own budget
 | Tier 4 | 13,000,000 | 780,000,000 |
 | Tier 5 | 16,000,000 | 960,000,000 |
 
-For `perplexity/glm-5.3-flash`, the default limits are 1,000,000 TPM and 5,000,000 TPH on all tiers. See Orchestrator API Rate Limits. Token usage includes all input tokens (uncached, cached, and cache write) and all output tokens, including reasoning tokens. A request can make several model calls while it uses tools, including helper models used inside tools such as `fetch_url` content extraction and `sandbox`. All of them count toward the limit for the model you requested. Which model's budget: if you set `models`, the budget is the first entry's; otherwise it is `model`'s. Tokens used by fallback models are charged to that budget. If you name only an effort level, usage counts against a budget keyed on the effort level name you send (an alias such as `pro-search` has a separate budget from `low`). If you name only a profile, the budget is the one for the profile's first model. Before a request starts: if you are over a token limit, the API returns `429` and does not start the request. The `Retry-After` header gives the number of seconds to wait, and the message says which limit you hit:
+Token usage includes all input tokens (uncached, cached, and cache write) and all output tokens, including reasoning tokens. A request can make several model calls while it uses tools, including helper models used inside tools such as `fetch_url` content extraction and `sandbox`. All of them count toward the limit for the model you requested. Which model's budget: if you set `models`, the budget is the first entry's; otherwise it is `model`'s. Tokens used by fallback models are charged to that budget. If you name only an effort level, usage counts against a budget keyed on the effort level name you send (an alias such as `pro-search` has a separate budget from `low`). If you name only a profile, the budget is the one for the profile's first model. Before a request starts: if you are over a token limit, the API returns `429` and does not start the request. The `Retry-After` header gives the number of seconds to wait, and the message says which limit you hit:
 
 ```
 {"error":{"message":"Token rate limit exceeded (TPM). Retry after the Retry-After interval.","type":"token_rate_limit_exceeded","code":429}}
@@ -144,6 +137,21 @@ Search Rate Limiter Behavior:
 Billing and rate limiting use different units. A successful request containing five queries is one billable Search API request, but it consumes five rate-limit units. Search rate limits are independent of your usage tier and apply consistently across all accounts using the same leaky bucket algorithm. See Search API pricing for billing details.
 
 A `POST /search` request with `snapshot_as_of` uses the Time Machine limits instead. If you need a higher limit, fill out our rate limit increase request form.
+
+### Image and video search
+
+The image and video search endpoints have their own request limits, which apply to all usage tiers:
+
+| Endpoint | Rate Limit |
+|---|---|
+| POST `/v1/search/images` | 5 requests per second |
+| POST `/v1/search/videos` | 5 requests per second |
+
+- Each limit is for your organization. All API keys in the organization share it.
+- The two endpoints do not share a limit, and they do not use the `POST /search` limit.
+- A request rejected during validation does not count.
+- Over the limit, the request fails with `429` and error type `request_rate_limit_exceeded`, and is not billed. Wait for the number of seconds in the `Retry-After` header, then retry.
+- A successful response includes the `x-ratelimit-limit`, `x-ratelimit-remaining`, `x-ratelimit-used`, and `x-ratelimit-reset` (Unix seconds) headers. A `429` response has `Retry-After` and no `x-ratelimit-*` headers.
 
 ## Monitor API limits
 
