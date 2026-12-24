@@ -17202,5 +17202,39 @@
   "added": 1,
   "removed": 1,
   "diff": "diffs/fc144aa532-perplexity-api-pricing.diff"
+ },
+ {
+  "id": "60ab22d7f2-perplexity-api-pricing",
+  "v": 2,
+  "date": "2026-12-23T23:06:00Z",
+  "sha": "60ab22d7f27caa5568d8d7334d58c97bf4f601ca",
+  "page": "perplexity/api-pricing",
+  "vendor": "perplexity",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://docs.perplexity.ai/docs/getting-started/pricing",
+  "summary": "3 line(s) added, 3 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 3,
+  "removed": 3,
+  "diff": "diffs/60ab22d7f2-perplexity-api-pricing.diff"
+ },
+ {
+  "id": "cc9dd8e711-perplexity-rate-limits",
+  "v": 2,
+  "date": "2026-12-23T23:06:00Z",
+  "sha": "cc9dd8e711a53e8082940d0f15783272bb648050",
+  "page": "perplexity/rate-limits",
+  "vendor": "perplexity",
+  "slug": "rate-limits",
+  "kind": "limits",
+  "url": "https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers",
+  "summary": "13 line(s) added, 7 removed (around \"Image and video search\").",
+  "minor": false,
+  "by": "fallback",
+  "added": 13,
+  "removed": 7,
+  "diff": "diffs/cc9dd8e711-perplexity-rate-limits.diff"
  }
 ]

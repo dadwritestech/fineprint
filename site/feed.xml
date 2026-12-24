@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>fineprint: what AI companies quietly changed</title>
 <link>https://dadwritestech.github.io/fineprint/</link><description>Diffs of AI vendors' pricing, limits, policies, terms and deprecation pages. Minor wording changes are excluded.</description>
-<lastBuildDate>Wed, 23 Dec 2026 23:11:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:20:14 +0000</lastBuildDate>
+<item><title>Perplexity api-pricing: 3 line(s) added, 3 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/60ab22d7f2-perplexity-api-pricing.html</link>
+<guid isPermaLink="false">60ab22d7f2-perplexity-api-pricing</guid><pubDate>Wed, 23 Dec 2026 23:06:00 +0000</pubDate>
+<category>perplexity</category><category>pricing</category>
+<description>3 line(s) added, 3 removed. (+3/-3 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/60ab22d7f2-perplexity-api-pricing.diff . Page: https://docs.perplexity.ai/docs/getting-started/pricing</description></item>
+<item><title>Perplexity rate-limits: 13 line(s) added, 7 removed (around &quot;Image and video search&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/cc9dd8e711-perplexity-rate-limits.html</link>
+<guid isPermaLink="false">cc9dd8e711-perplexity-rate-limits</guid><pubDate>Wed, 23 Dec 2026 23:06:00 +0000</pubDate>
+<category>perplexity</category><category>limits</category>
+<description>13 line(s) added, 7 removed (around &quot;Image and video search&quot;). (+13/-7 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/cc9dd8e711-perplexity-rate-limits.diff . Page: https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers</description></item>
 <item><title>Anthropic api-release-notes: 6 line(s) added, 1 removed (around &quot;December 22, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/3501b3271c-anthropic-api-release-notes.html</link>
 <guid isPermaLink="false">3501b3271c-anthropic-api-release-notes</guid><pubDate>Wed, 23 Dec 2026 06:09:10 +0000</pubDate>
 <category>anthropic</category><category>changelog</category>
@@ -234,12 +242,4 @@
 <guid isPermaLink="false">0822794235-openai-deprecations</guid><pubDate>Sun, 13 Dec 2026 04:34:37 +0000</pubDate>
 <category>openai</category><category>deprecations</category>
 <description>28 line(s) added, 12 removed. (+28/-12 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/0822794235-openai-deprecations.diff . Page: https://developers.openai.com/api/docs/deprecations</description></item>
-<item><title>Anthropic api-release-notes: 2 line(s) added, 0 removed (around &quot;December 11, 2026&quot;).</title><link>https://dadwritestech.github.io/fineprint/diffs/91e7122ff9-anthropic-api-release-notes.html</link>
-<guid isPermaLink="false">91e7122ff9-anthropic-api-release-notes</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
-<category>anthropic</category><category>changelog</category>
-<description>2 line(s) added, 0 removed (around &quot;December 11, 2026&quot;). (+2/-0 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/91e7122ff9-anthropic-api-release-notes.diff . Page: https://platform.claude.com/docs/en/release-notes/overview</description></item>
-<item><title>OpenAI api-pricing: 20 line(s) added, 14 removed.</title><link>https://dadwritestech.github.io/fineprint/diffs/2ac674cd73-openai-api-pricing.html</link>
-<guid isPermaLink="false">2ac674cd73-openai-api-pricing</guid><pubDate>Sat, 12 Dec 2026 09:40:58 +0000</pubDate>
-<category>openai</category><category>pricing</category>
-<description>20 line(s) added, 14 removed. (+20/-14 lines). Raw diff: https://dadwritestech.github.io/fineprint/diffs/2ac674cd73-openai-api-pricing.diff . Page: https://developers.openai.com/api/docs/pricing</description></item>
 </channel></rss>
