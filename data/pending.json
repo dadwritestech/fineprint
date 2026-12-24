@@ -1,1 +1,6 @@
-{}
+{
+ "anthropic/pricing": {
+  "first_seen": "2026-12-24T14:05:31+00:00",
+  "sha256": "ae262762458d120d0ad187f7ef6060d86f50c8feb289377100423ec763f3be9f"
+ }
+}
