@@ -37,10 +37,10 @@ The Search and Fetch APIs are billed per use.
 
 | Item | Unit | Price |
 |---|---|---|
-| Search API (text) | Per 1,000 successful requests | $0.75 |
+| Search API (text and image search) | Per 1,000 successful requests | $0.75 |
 | Fetch API | Per 1,000 successful requests | $0.75 |
 
-For the billing rules, see Search & Fetch.
+For the billing rules, see Web Search and Web Fetch.
 
 Starting 12:00 on November 18, 2026 (Beijing Time, UTC+8), the server-side search and web fetch tool calls triggered when calling the model are no longer billed; the results they return are appended to the model context and billed as model token usage. Server-side search is triggered when you use the web tools, the `web_search` tool in the Anthropic API or the `web_search` tool in the Responses API.
 
