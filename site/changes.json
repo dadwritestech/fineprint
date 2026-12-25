@@ -17253,5 +17253,39 @@
   "added": 1,
   "removed": 1,
   "diff": "diffs/3043beac6e-anthropic-pricing.diff"
+ },
+ {
+  "id": "51482800f9-deepseek-api-pricing",
+  "v": 2,
+  "date": "2026-12-25T14:01:43Z",
+  "sha": "51482800f9aedaf6c86dd33c3738242823b85cee",
+  "page": "deepseek/api-pricing",
+  "vendor": "deepseek",
+  "slug": "api-pricing",
+  "kind": "pricing",
+  "url": "https://api-docs.deepseek.com/quick_start/pricing",
+  "summary": "2 line(s) added, 2 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 2,
+  "removed": 2,
+  "diff": "diffs/51482800f9-deepseek-api-pricing.diff"
+ },
+ {
+  "id": "1165bb686c-deepseek-news",
+  "v": 2,
+  "date": "2026-12-25T14:01:43Z",
+  "sha": "1165bb686cdea5b1b9f85db5847aaec9f65dc261",
+  "page": "deepseek/news",
+  "vendor": "deepseek",
+  "slug": "news",
+  "kind": "changelog",
+  "url": "https://api-docs.deepseek.com/updates",
+  "summary": "1 line(s) added, 0 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 1,
+  "removed": 0,
+  "diff": "diffs/1165bb686c-deepseek-news.diff"
  }
 ]
