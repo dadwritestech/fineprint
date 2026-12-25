@@ -17236,5 +17236,22 @@
   "added": 13,
   "removed": 7,
   "diff": "diffs/cc9dd8e711-perplexity-rate-limits.diff"
+ },
+ {
+  "id": "3043beac6e-anthropic-pricing",
+  "v": 2,
+  "date": "2026-12-25T06:14:54Z",
+  "sha": "3043beac6e9178ffd4e1ab95e8b3f69730188364",
+  "page": "anthropic/pricing",
+  "vendor": "anthropic",
+  "slug": "pricing",
+  "kind": "pricing",
+  "url": "https://claude.com/pricing",
+  "summary": "1 line(s) added, 1 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 1,
+  "removed": 1,
+  "diff": "diffs/3043beac6e-anthropic-pricing.diff"
  }
 ]
