@@ -17321,5 +17321,22 @@
   "added": 1,
   "removed": 1,
   "diff": "diffs/d67a7addac-anthropic-pricing.diff"
+ },
+ {
+  "id": "4276734695-anthropic-pricing",
+  "v": 2,
+  "date": "2026-12-28T06:48:39Z",
+  "sha": "4276734695a1905179f44db1e22d84427abe22b7",
+  "page": "anthropic/pricing",
+  "vendor": "anthropic",
+  "slug": "pricing",
+  "kind": "pricing",
+  "url": "https://claude.com/pricing",
+  "summary": "1 line(s) added, 1 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 1,
+  "removed": 1,
+  "diff": "diffs/4276734695-anthropic-pricing.diff"
  }
 ]
