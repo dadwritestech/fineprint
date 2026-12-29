@@ -1,0 +1,13 @@
+diff --git a/snapshots/perplexity/api-pricing.md b/snapshots/perplexity/api-pricing.md
+index 37093ed..304938d 100644
+--- a/snapshots/perplexity/api-pricing.md
++++ b/snapshots/perplexity/api-pricing.md
+@@ -123,7 +123,6 @@ The Decisions API answers yes/no, multiple-choice, and scored questions about te
+ | `guardian-1-decider` | $0.02 | Free | None |
+ | `pplx-decider-v1.2` | $0.02 | Free | None |
+-| `pplx-decider-flash-v1.2` | $0.01 | Free | None |
+ 
+-Aliases: `pplx-decider-latest` and `perplexity/pplx-decider-latest` select `pplx-decider-v1.3`. `pplx-decider-flash-latest` and `perplexity/pplx-decider-flash-latest` select `pplx-decider-flash-v1.3`. `guardian-decider-latest` and `perplexity/guardian-decider-latest` select `guardian-1-decider`. An alias bills at the rate of the model it selects. `pplx-decider-v1.1-27b` is a legacy alias of `pplx-decider-v1-27b`; both bill at $0.02.Billing unit: you pay for input tokens, plus web searches and URL fetches if you set `mode: "web_grounding"`. The `state`, every question, any images, fetched page text, and any search results added to the `state` count as input; the response reports the exact number as `usage.input_tokens`, so you can compute the token cost of a request from the response you already receive. A request with 600 input tokens costs $0.000012 on `pplx-decider-v1.3`, `guardian-1-decider`, or `pplx-decider-v1.2` and $0.000006 on `pplx-decider-flash-v1.3` or `pplx-decider-flash-v1.2`.Batch: Decisions requests in the Batch API bill input tokens at the same prices. There is no separate batch price.
++Aliases: `pplx-decider-latest` and `perplexity/pplx-decider-latest` select `pplx-decider-v1.3`. `pplx-decider-flash-latest` and `perplexity/pplx-decider-flash-latest` select `pplx-decider-flash-v1.3`. `guardian-decider-latest` and `perplexity/guardian-decider-latest` select `guardian-1-decider`. An alias bills at the rate of the model it selects. `pplx-decider-v1.1-27b` is a legacy alias of `pplx-decider-v1-27b`; both bill at $0.02.Billing unit: you pay for input tokens, plus web searches and URL fetches if you set `mode: "web_grounding"`. The `state`, every question, any images, fetched page text, and any search results added to the `state` count as input; the response reports the exact number as `usage.input_tokens`, so you can compute the token cost of a request from the response you already receive. A request with 600 input tokens costs $0.000012 on `pplx-decider-v1.3`, `guardian-1-decider`, or `pplx-decider-v1.2` and $0.000006 on `pplx-decider-flash-v1.3`.Batch: Decisions requests in the Batch API bill input tokens at the same prices. There is no separate batch price.
+ 
+ ### Web grounding
