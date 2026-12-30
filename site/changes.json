@@ -17355,5 +17355,22 @@
   "added": 1,
   "removed": 2,
   "diff": "diffs/e896a9cc9f-perplexity-api-pricing.diff"
+ },
+ {
+  "id": "205c083204-openai-rate-limits",
+  "v": 2,
+  "date": "2026-12-30T06:40:24Z",
+  "sha": "205c083204abf368cdac6bd68a3dab033d088e00",
+  "page": "openai/rate-limits",
+  "vendor": "openai",
+  "slug": "rate-limits",
+  "kind": "limits",
+  "url": "https://developers.openai.com/api/docs/guides/rate-limits",
+  "summary": "3 line(s) added, 3 removed.",
+  "minor": false,
+  "by": "fallback",
+  "added": 3,
+  "removed": 3,
+  "diff": "diffs/205c083204-openai-rate-limits.diff"
  }
 ]

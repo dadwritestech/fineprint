@@ -1,6 +1,6 @@
 {
- "openai/rate-limits": {
-  "first_seen": "2026-12-30T06:40:24+00:00",
-  "sha256": "39120516ee73dd6b40eb143a54e5d91d48cb480644fcdadbed6ac3e1fce5d69b"
+ "anthropic/pricing": {
+  "first_seen": "2026-12-30T19:38:31+00:00",
+  "sha256": "ae262762458d120d0ad187f7ef6060d86f50c8feb289377100423ec763f3be9f"
  }
 }
