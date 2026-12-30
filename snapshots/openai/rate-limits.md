@@ -311,11 +311,11 @@ var params =
         .build();
 try {
   var response = client.responses().create(params);
-  response.output().stream()
+  response.outputOrThrow().stream()
       .flatMap(item -> item.message().stream())
-      .flatMap(message -> message.content().stream())
+      .flatMap(message -> message.contentOrThrow().stream())
       .flatMap(content -> content.outputText().stream())
-      .forEach(text -> System.out.println(text.text()));
+      .forEach(text -> System.out.println(text.textOrThrow()));
 } catch (RateLimitException error) {
   switch (error.code().orElse("")) {
     case "credit_balance_exhausted" ->
