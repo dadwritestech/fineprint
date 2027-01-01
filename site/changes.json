@@ -17372,5 +17372,22 @@
   "added": 3,
   "removed": 3,
   "diff": "diffs/205c083204-openai-rate-limits.diff"
+ },
+ {
+  "id": "44bc602e84-xai-models-pricing",
+  "v": 2,
+  "date": "2027-01-01T07:04:27Z",
+  "sha": "44bc602e84050328c9177d82e39442c4c1f52c2e",
+  "page": "xai/models-pricing",
+  "vendor": "xai",
+  "slug": "models-pricing",
+  "kind": "pricing",
+  "url": "https://docs.x.ai/developers/models",
+  "summary": "8 line(s) added, 10 removed (around \"Grok 5\").",
+  "minor": false,
+  "by": "fallback",
+  "added": 8,
+  "removed": 10,
+  "diff": "diffs/44bc602e84-xai-models-pricing.diff"
  }
 ]
