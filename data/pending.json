@@ -1,6 +1,6 @@
 {
- "anthropic/pricing": {
-  "first_seen": "2026-12-31T19:56:05+00:00",
-  "sha256": "ae262762458d120d0ad187f7ef6060d86f50c8feb289377100423ec763f3be9f"
+ "xai/models-pricing": {
+  "first_seen": "2027-01-01T07:04:27+00:00",
+  "sha256": "3f36fa18534cdb5094e03a92d01b7a241b2bbb7a0393df43b2ad13f2f10b7097"
  }
 }
